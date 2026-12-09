@@ -328,6 +328,7 @@ private fun LearnCard(vm: VocabVM, speaker: Speaker, word: Word) {
                 ) { Icon(if (dx < 0) Icons.Default.Check else Icons.Default.Refresh, null, Modifier.size(80.dp), tint = Color.White) }
             }
         }
+        if (word.hasExample) ExampleCard(vm, speaker, word)
         Text("החלק שמאלה = ידעתי · החלק ימינה = עוד פעם", color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodySmall)
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             OutlinedButton(onClick = { vm.toggleFav(word) }) {
@@ -347,6 +348,34 @@ private fun LearnCard(vm: VocabVM, speaker: Speaker, word: Word) {
                 onClick = { answer(true) }, Modifier.weight(1f).height(54.dp), shape = RoundedCornerShape(18.dp),
                 colors = ButtonDefaults.buttonColors(containerColor = Success, contentColor = Color.White)
             ) { Icon(Icons.Default.Check, null); Spacer(Modifier.width(6.dp)); Text("ידעתי", fontWeight = FontWeight.Bold) }
+        }
+    }
+}
+
+/** משפט לדוגמה: המילה מודגשת בתוך המשפט; התרגום לעברית מופיע אחרי הפיכת הכרטיס */
+@Composable
+private fun ExampleCard(vm: VocabVM, speaker: Speaker, word: Word) {
+    val hl = MaterialTheme.colorScheme.primary
+    val text = androidx.compose.ui.text.buildAnnotatedString {
+        val s = word.example
+        val m = Regex("\\b" + Regex.escape(word.en) + "\\b", RegexOption.IGNORE_CASE).find(s)
+        if (m == null) append(s) else {
+            append(s.substring(0, m.range.first))
+            pushStyle(androidx.compose.ui.text.SpanStyle(color = hl, fontWeight = FontWeight.ExtraBold))
+            append(s.substring(m.range.first, m.range.last + 1)); pop()
+            append(s.substring(m.range.last + 1))
+        }
+    }
+    Surface(shape = RoundedCornerShape(18.dp), color = MaterialTheme.colorScheme.surfaceContainerHigh, modifier = Modifier.fillMaxWidth()) {
+        Row(Modifier.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                Text("💬 משפט לדוגמה", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text(text, style = MaterialTheme.typography.titleMedium, textAlign = TextAlign.Start,
+                    modifier = Modifier.fillMaxWidth(), fontSize = 18.sp)
+                if (vm.flipped && word.exampleHe.isNotBlank())
+                    Text(word.exampleHe, color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodyMedium)
+            }
+            IconButton(onClick = { speaker.speak(word.example, vm.rate) }) { Icon(Icons.Default.VolumeUp, "השמע משפט") }
         }
     }
 }
@@ -412,6 +441,7 @@ fun QuizScreen(vm: VocabVM, speaker: Speaker) {
 }
 
 private val modeColors = mapOf(
+    QuizMode.CLOZE to listOf(Color(0xFF0D9488), Color(0xFF2563EB)),
     QuizMode.EN_HE to listOf(Color(0xFF4F46E5), Color(0xFF7C3AED)),
     QuizMode.HE_EN to listOf(Color(0xFF0EA5E9), Color(0xFF2563EB)),
     QuizMode.LISTEN to listOf(Color(0xFFEC4899), Color(0xFFF43F5E)),
@@ -509,6 +539,13 @@ private fun QuizQuestion(vm: VocabVM, speaker: Speaker, quizMode: QuizMode, q: Q
                         Text("איך אומרים באנגלית?", style = MaterialTheme.typography.labelLarge, color = Color.White.copy(alpha = 0.85f))
                         Text(w.he, fontSize = 32.sp, fontWeight = FontWeight.ExtraBold, textAlign = TextAlign.Center, color = Color.White)
                     }
+                    QuizMode.CLOZE -> {
+                        Text("השלם את המשפט", style = MaterialTheme.typography.labelLarge, color = Color.White.copy(alpha = 0.85f))
+                        Text(if (vm.answered) w.example else w.cloze, fontSize = 26.sp, fontWeight = FontWeight.ExtraBold, textAlign = TextAlign.Center, color = Color.White,
+                            style = LocalTextStyle.current.copy(textDirection = TextDirection.Ltr))
+                        if (w.exampleHe.isNotBlank()) Text(w.exampleHe, color = Color.White.copy(alpha = 0.9f), textAlign = TextAlign.Center)
+                        IconButton(onClick = { speaker.speak(w.example, vm.rate) }) { Icon(Icons.Default.VolumeUp, "השמע", tint = Color.White) }
+                    }
                     QuizMode.LISTEN -> {
                         Text("הקשב ובחר את התרגום", style = MaterialTheme.typography.labelLarge, color = Color.White.copy(alpha = 0.85f))
                         FilledIconButton(
@@ -562,7 +599,7 @@ private fun QuizQuestion(vm: VocabVM, speaker: Speaker, quizMode: QuizMode, q: Q
                 val isAnswer = o.en == w.en
                 val isPicked = vm.pickedEn == o.en
                 val st = when { !vm.answered -> 0; isAnswer -> 1; isPicked -> 2; else -> 3 }
-                OptionButton(if (mode == QuizMode.HE_EN) o.en else o.he, st) {
+                OptionButton(if (mode == QuizMode.HE_EN || mode == QuizMode.CLOZE) o.en else o.he, st) {
                     if (!vm.answered) { haptic.performHapticFeedback(HapticFeedbackType.LongPress); vm.answerChoice(o) }
                 }
             }

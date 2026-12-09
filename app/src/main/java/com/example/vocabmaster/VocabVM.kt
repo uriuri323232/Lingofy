@@ -12,6 +12,7 @@ enum class Screen { HOME, LEARN, QUIZ, SEARCH, FAVORITES, STATS, SETTINGS }
 enum class QuizMode(val title: String, val desc: String, val emoji: String) {
     EN_HE("אנגלית ← עברית", "רואים מילה באנגלית ובוחרים תרגום", "🇬🇧"),
     HE_EN("עברית ← אנגלית", "רואים מילה בעברית ובוחרים באנגלית", "🇮🇱"),
+    CLOZE("השלמת משפט", "משפט באנגלית עם מילה חסרה – בוחרים את המילה המתאימה", "🧩"),
     LISTEN("האזנה", "שומעים את המילה ובוחרים את התרגום", "🎧"),
     TYPE("כתיבה", "רואים תרגום וכותבים את המילה באנגלית", "⌨️"),
     TF("נכון / לא נכון", "האם התרגום שמוצג מתאים למילה?", "✅"),
@@ -133,15 +134,19 @@ class VocabVM : ViewModel() {
         quizMode = mode
         var src = sourceList()
         if (src.size < 4) src = pool()
+        if (mode == QuizMode.CLOZE) {
+            val ex = src.filter { it.hasExample }
+            src = if (ex.size >= 4) ex else repo.withExamples
+        }
         val picks = store.sample(src, quizLen)
         val all = repo.words
-        val kinds = listOf(QuizMode.EN_HE, QuizMode.HE_EN, QuizMode.LISTEN, QuizMode.TYPE, QuizMode.TF)
+        val baseKinds = listOf(QuizMode.EN_HE, QuizMode.HE_EN, QuizMode.LISTEN, QuizMode.TYPE, QuizMode.TF)
         questions = picks.map { w ->
             val same = all.filter { it.category == w.category && it.heMain != w.heMain && it.en != w.en }.shuffled()
             val other = all.filter { it.category != w.category && it.heMain != w.heMain }.shuffled()
             val d = mutableListOf<Word>()
             for (c in same + other) { if (d.size == 3) break; if (d.none { it.heMain == c.heMain }) d += c }
-            val m = if (mode == QuizMode.MIX) kinds.random() else mode
+            val m = if (mode == QuizMode.MIX) (if (w.hasExample) baseKinds + QuizMode.CLOZE + QuizMode.CLOZE else baseKinds).random() else mode
             // נכון/לא־נכון: חצי מהשאלות מציגות תרגום שגוי
             val shown = if (m == QuizMode.TF && d.isNotEmpty() && Random.nextBoolean()) d.first() else w
             Question(w, (d + w).shuffled(), m, shown)
