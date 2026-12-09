@@ -5,12 +5,21 @@ plugins {
 }
 
 android { namespace = "com.example.vocabmaster"; compileSdk = 35
-    defaultConfig { applicationId = "com.example.vocabmaster"; minSdk = 26; targetSdk = 35; versionCode = 6; versionName = "2.4.0"; resourceConfigurations += listOf("he", "en") }
+    defaultConfig { applicationId = "com.example.vocabmaster"; minSdk = 26; targetSdk = 35; versionCode = 7; versionName = "2.5.0"; resourceConfigurations += listOf("he", "en") }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
     kotlinOptions { jvmTarget = "17" }
+    // חתימה קבועה: כל בנייה (גם ב-GitHub Actions) נחתמת באותו מפתח, ולכן מותקנת כעדכון מעל הגרסה הקודמת
+    signingConfigs {
+        getByName("debug") {
+            storeFile = file("lingofy-debug.keystore")
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+        }
+    }
     buildFeatures { compose = true }
     buildTypes {
         release {
