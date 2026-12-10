@@ -267,12 +267,12 @@ fun LearnScreen(vm: VocabVM, speaker: Speaker) {
 
 @Composable
 private fun LearnCard(vm: VocabVM, speaker: Speaker, word: Word) {
-    val rot by animateFloatAsState(if (vm.flipped) 180f else 0f, tween(450), label = "flip")
+    val isNew = vm.store.tries(word.en) == 0
+    val rot by animateFloatAsState(if (vm.flipped && !isNew) 180f else 0f, tween(450), label = "flip")
     val dens = LocalDensity.current.density
     val threshold = 90f * dens
     val haptic = LocalHapticFeedback.current
     var dx by remember(word.en, vm.learnIndex) { mutableFloatStateOf(0f) }
-    val isNew = vm.store.tries(word.en) == 0
     LaunchedEffect(word.en, vm.heFirst) { if (vm.autoSpeak && (!vm.heFirst || isNew)) speaker.speak(word.en, vm.rate) }
     LaunchedEffect(vm.flipped) { if (vm.flipped && vm.heFirst && vm.autoSpeak) speaker.speak(word.en, vm.rate) }
     val frontText = if (vm.heFirst) word.he else word.en
@@ -312,10 +312,13 @@ private fun LearnCard(vm: VocabVM, speaker: Speaker, word: Word) {
             Box(
                 Modifier.fillMaxSize()
                     .graphicsLayer { rotationY = rot; cameraDistance = 14f * dens }
-                    .clickable { vm.flipped = !vm.flipped }
+                    .clickable {
+                        if (isNew) { haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove); speaker.speak(word.en, vm.rate) }
+                        else vm.flipped = !vm.flipped
+                    }
             ) {
                 if (isNew) {
-                    FlipFace(word.en, "🆕 מילה חדשה", null, Brush.linearGradient(catGradient(word.category)), Color.Transparent, Color.White, emoji, sub = word.he)
+                    FlipFace(word.en, "🆕 מילה חדשה", "🔊 הקש על הכרטיס כדי לשמוע", Brush.linearGradient(catGradient(word.category)), Color.Transparent, Color.White, emoji, sub = word.he)
                 } else if (rot <= 90f) {
                     FlipFace(frontText, if (vm.heFirst) "עברית" else "English", "הקש כדי לראות תרגום", null, MaterialTheme.colorScheme.surfaceContainerLow, MaterialTheme.colorScheme.onSurface, emoji)
                 } else {
@@ -327,11 +330,11 @@ private fun LearnCard(vm: VocabVM, speaker: Speaker, word: Word) {
             val a = (abs(dx) / (threshold * 2f)).coerceIn(0f, 0.6f)
             if (a > 0.03f) {
                 Box(
-                    Modifier.fillMaxSize().clip(RoundedCornerShape(32.dp)).background((if (dx < 0) Success else Danger).copy(alpha = a)),
+                    Modifier.fillMaxSize().clip(RoundedCornerShape(32.dp)).background((if (isNew || dx < 0) Success else Danger).copy(alpha = a)),
                     contentAlignment = Alignment.Center
                 ) {
                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                        Icon(if (dx < 0) Icons.Default.Check else Icons.Default.Refresh, null, Modifier.size(72.dp), tint = Color.White)
+                        Icon(if (isNew || dx < 0) Icons.Default.Check else Icons.Default.Refresh, null, Modifier.size(72.dp), tint = Color.White)
                         if (isNew) Text("הבנתי", color = Color.White, fontWeight = FontWeight.Bold)
                         else Text(if (dx < 0) "ידעתי" else "עוד פעם", color = Color.White, fontWeight = FontWeight.Bold)
                     }
@@ -339,7 +342,7 @@ private fun LearnCard(vm: VocabVM, speaker: Speaker, word: Word) {
             }
         }
         if (word.hasExample) ExampleCard(vm, speaker, word)
-        Text(if (isNew) "מילה חדשה: קרא, האזן וחזור עליה בקול. עוד כמה כרטיסים תיבדק עליה" else "← החלק שמאלה: ידעתי   ·   החלק ימינה: עוד פעם →", color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodySmall)
+        Text(if (isNew) "מילה חדשה: האזן וחזור עליה בקול, ואז החלק לכל כיוון או לחץ \"הבנתי\". עוד כמה כרטיסים תיבדק עליה" else "← החלק שמאלה: ידעתי   ·   החלק ימינה: עוד פעם →", color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodySmall)
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             OutlinedButton(onClick = { vm.toggleFav(word) }) {
                 Icon(if (fav) Icons.Default.Favorite else Icons.Default.FavoriteBorder, null, tint = if (fav) Danger else MaterialTheme.colorScheme.onSurface)

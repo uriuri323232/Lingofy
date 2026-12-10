@@ -293,7 +293,7 @@ fun SettingsScreen(vm: VocabVM) {
                 }
                 Text("הכול נשמר רק במכשיר ועובד בלי אינטרנט.", color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodySmall)
             }
-            Text("Lingofy · גרסה 2.3", Modifier.fillMaxWidth(), color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodySmall, textAlign = androidx.compose.ui.text.style.TextAlign.Center)
+            Text("Lingofy · גרסה 2.7", Modifier.fillMaxWidth(), color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodySmall, textAlign = androidx.compose.ui.text.style.TextAlign.Center)
         }
     }
     if (confirm) AlertDialog(
