@@ -8086,5 +8086,4025 @@
  "measuring tape": {
   "s": "Use a {measuring tape} to measure the wall.",
   "he": "השתמש במטר מדידה כדי למדוד את הקיר."
+ },
+ "training": {
+  "s": "The new workers get {training} first.",
+  "he": "העובדים החדשים מקבלים הדרכה קודם."
+ },
+ "manager": {
+  "s": "The {manager} called a meeting.",
+  "he": "המנהל כינס ישיבה."
+ },
+ "professional": {
+  "s": "He is a very {professional} worker.",
+  "he": "הוא עובד מקצועי מאוד."
+ },
+ "position": {
+  "s": "She has a good {position} in the firm.",
+  "he": "יש לה תפקיד טוב בחברה."
+ },
+ "colleague": {
+  "s": "My {colleague} helped me today.",
+  "he": "העמית שלי עזר לי היום."
+ },
+ "coworker": {
+  "s": "My {coworker} brought cake.",
+  "he": "העמית שלי לעבודה הביא עוגה."
+ },
+ "interview": {
+  "s": "I have a job {interview} tomorrow.",
+  "he": "יש לי מחר ראיון עבודה."
+ },
+ "resume": {
+  "s": "I sent my {resume} by email.",
+  "he": "שלחתי את קורות החיים שלי במייל."
+ },
+ "application": {
+  "s": "His {application} was accepted.",
+  "he": "המועמדות שלו התקבלה."
+ },
+ "qualification": {
+  "s": "A license is a good {qualification}.",
+  "he": "רישיון הוא הסמכה טובה."
+ },
+ "resign": {
+  "s": "He decided to {resign} from his job.",
+  "he": "הוא החליט להתפטר מעבודתו."
+ },
+ "retire": {
+  "s": "My uncle will {retire} next year.",
+  "he": "הדוד שלי יצא לפנסיה בשנה הבאה."
+ },
+ "promotion": {
+  "s": "She got a {promotion} at work.",
+  "he": "היא קיבלה קידום בעבודה."
+ },
+ "contract": {
+  "s": "Please read the {contract} carefully.",
+  "he": "בבקשה קרא את החוזה בעיון."
+ },
+ "agreement": {
+  "s": "We reached an {agreement}.",
+  "he": "הגענו להסכם."
+ },
+ "strategy": {
+  "s": "We need a new {strategy}.",
+  "he": "אנחנו צריכים אסטרטגיה חדשה."
+ },
+ "presentation": {
+  "s": "The {presentation} starts at ten.",
+  "he": "המצגת מתחילה בעשר."
+ },
+ "staff": {
+  "s": "The {staff} meets every Monday.",
+  "he": "צוות העובדים נפגש בכל יום שני."
+ },
+ "department": {
+  "s": "He works in the sales {department}.",
+  "he": "הוא עובד במחלקת המכירות."
+ },
+ "headquarters": {
+  "s": "The {headquarters} is in the city center.",
+  "he": "המטה נמצא במרכז העיר."
+ },
+ "supplier": {
+  "s": "Our {supplier} delivers on Sunday.",
+  "he": "הספק שלנו מספק ביום ראשון."
+ },
+ "product": {
+  "s": "This {product} is very popular.",
+  "he": "המוצר הזה פופולרי מאוד."
+ },
+ "service": {
+  "s": "The {service} in this shop is great.",
+  "he": "השירות בחנות הזאת נהדר."
+ },
+ "competition": {
+  "s": "There is strong {competition} here.",
+  "he": "יש כאן תחרות חזקה."
+ },
+ "partner": {
+  "s": "My business {partner} is honest.",
+  "he": "השותף העסקי שלי ישר."
+ },
+ "owner": {
+  "s": "The {owner} of the shop is nice.",
+  "he": "בעל החנות נחמד."
+ },
+ "leader": {
+  "s": "A good {leader} listens.",
+  "he": "מנהיג טוב מקשיב."
+ },
+ "labor": {
+  "s": "The {labor} on the farm is hard.",
+  "he": "כוח העבודה בחווה קשה."
+ },
+ "shift": {
+  "s": "He works the night {shift}.",
+  "he": "הוא עובד במשמרת לילה."
+ },
+ "overtime": {
+  "s": "We worked {overtime} this week.",
+  "he": "עבדנו שעות נוספות השבוע."
+ },
+ "pension": {
+  "s": "My grandfather gets a {pension}.",
+  "he": "סבא שלי מקבל פנסיה."
+ },
+ "license": {
+  "s": "You need a {license} to drive.",
+  "he": "אתה צריך רישיון כדי לנהוג."
+ },
+ "permit": {
+  "s": "We need a {permit} to build.",
+  "he": "אנחנו צריכים אישור כדי לבנות."
+ },
+ "approve": {
+  "s": "The manager will {approve} the plan.",
+  "he": "המנהל יאשר את התוכנית."
+ },
+ "submit": {
+  "s": "Please {submit} the form today.",
+  "he": "בבקשה הגש את הטופס היום."
+ },
+ "review": {
+  "s": "I will write a {review} of the book.",
+  "he": "אכתוב סקירה על הספר."
+ },
+ "organize": {
+  "s": "She will {organize} the meeting.",
+  "he": "היא תארגן את הפגישה."
+ },
+ "negotiate": {
+  "s": "We will {negotiate} the price.",
+  "he": "ננהל משא ומתן על המחיר."
+ },
+ "priority": {
+  "s": "Safety is our first {priority}.",
+  "he": "בטיחות היא העדיפות הראשונה שלנו."
+ },
+ "responsibility": {
+  "s": "It is your {responsibility}.",
+  "he": "זו האחריות שלך."
+ },
+ "efficient": {
+  "s": "She is a very {efficient} worker.",
+  "he": "היא עובדת יעילה מאוד."
+ },
+ "reliable": {
+  "s": "He is a {reliable} friend.",
+  "he": "הוא חבר אמין."
+ },
+ "experienced": {
+  "s": "We need an {experienced} driver.",
+  "he": "אנחנו צריכים נהג מנוסה."
+ },
+ "available": {
+  "s": "Is the manager {available} now?",
+  "he": "האם המנהל זמין עכשיו?"
+ },
+ "urgent": {
+  "s": "This letter is {urgent}.",
+  "he": "המכתב הזה דחוף."
+ },
+ "mandatory": {
+  "s": "The meeting is {mandatory}.",
+  "he": "הישיבה היא חובה."
+ },
+ "profession": {
+  "s": "Teaching is a noble {profession}.",
+  "he": "הוראה היא מקצוע אציל."
+ },
+ "craftsman": {
+  "s": "The {craftsman} made a wooden chair.",
+  "he": "בעל המלאכה עשה כיסא מעץ."
+ },
+ "plumber": {
+  "s": "The {plumber} fixed the pipe.",
+  "he": "השרברב תיקן את הצינור."
+ },
+ "electrician": {
+  "s": "Call an {electrician} to fix the light.",
+  "he": "התקשר לחשמלאי כדי לתקן את האור."
+ },
+ "mechanic": {
+  "s": "The {mechanic} checked the engine.",
+  "he": "המכונאי בדק את המנוע."
+ },
+ "accountant": {
+  "s": "The {accountant} checks the numbers.",
+  "he": "רואה החשבון בודק את המספרים."
+ },
+ "lawyer": {
+  "s": "He asked a {lawyer} for advice.",
+  "he": "הוא ביקש עצה מעורך דין."
+ },
+ "architect": {
+  "s": "The {architect} drew the plans.",
+  "he": "האדריכל צייר את התוכניות."
+ },
+ "pilot": {
+  "s": "The {pilot} landed the plane.",
+  "he": "הטייס נחת עם המטוס."
+ },
+ "baker": {
+  "s": "The {baker} wakes up at four.",
+  "he": "האופה קם בארבע."
+ },
+ "butcher": {
+  "s": "The {butcher} cuts the meat.",
+  "he": "הקצב חותך את הבשר."
+ },
+ "tailor": {
+  "s": "The {tailor} made me a new suit.",
+  "he": "החייט תפר לי חליפה חדשה."
+ },
+ "secretary": {
+  "s": "The {secretary} answers the phone.",
+  "he": "המזכיר עונה לטלפון."
+ },
+ "clerk": {
+  "s": "The {clerk} gave me a form.",
+  "he": "הפקיד נתן לי טופס."
+ },
+ "salesman": {
+  "s": "The {salesman} showed us a car.",
+  "he": "איש המכירות הראה לנו מכונית."
+ },
+ "cleaner": {
+  "s": "The {cleaner} comes on Fridays.",
+  "he": "המנקה מגיעה בימי שישי."
+ },
+ "painter": {
+  "s": "The {painter} painted the wall.",
+  "he": "הצבע צבע את הקיר."
+ },
+ "builder": {
+  "s": "The {builder} built a small house.",
+  "he": "הבנאי בנה בית קטן."
+ },
+ "technician": {
+  "s": "The {technician} fixed the machine.",
+  "he": "הטכנאי תיקן את המכונה."
+ },
+ "designer": {
+  "s": "The {designer} drew a new logo.",
+  "he": "המעצב צייר לוגו חדש."
+ },
+ "translator": {
+  "s": "The {translator} knows five languages.",
+  "he": "המתרגם יודע חמש שפות."
+ },
+ "journalist": {
+  "s": "The {journalist} wrote an article.",
+  "he": "העיתונאי כתב מאמר."
+ },
+ "researcher": {
+  "s": "The {researcher} studies insects.",
+  "he": "החוקר חוקר חרקים."
+ },
+ "workplace": {
+  "s": "My {workplace} is near my home.",
+  "he": "מקום העבודה שלי קרוב לבית."
+ },
+ "workshop": {
+  "s": "He fixes bikes in his {workshop}.",
+  "he": "הוא מתקן אופניים בסדנה שלו."
+ },
+ "apprentice": {
+  "s": "The {apprentice} learns from the baker.",
+  "he": "המתמחה לומד מהאופה."
+ },
+ "freelancer": {
+  "s": "A {freelancer} works from home.",
+  "he": "עצמאי עובד מהבית."
+ },
+ "unemployed": {
+  "s": "He has been {unemployed} for a month.",
+  "he": "הוא מובטל כבר חודש."
+ },
+ "memo": {
+  "s": "He sent a short {memo}.",
+  "he": "הוא שלח תזכיר קצר."
+ },
+ "minutes": {
+  "s": "Please write the {minutes} of the meeting.",
+  "he": "בבקשה כתוב את הפרוטוקול של הישיבה."
+ },
+ "proposal": {
+  "s": "We sent a {proposal} to the client.",
+  "he": "שלחנו הצעה עסקית ללקוח."
+ },
+ "quotation": {
+  "s": "Please send me a {quotation}.",
+  "he": "בבקשה שלח לי הצעת מחיר."
+ },
+ "customer service": {
+  "s": "Call {customer service} for help.",
+  "he": "התקשר לשירות לקוחות לעזרה."
+ },
+ "complaint": {
+  "s": "I want to make a {complaint}.",
+  "he": "אני רוצה להגיש תלונה."
+ },
+ "performance": {
+  "s": "His {performance} was excellent.",
+  "he": "הביצועים שלו היו מצוינים."
+ },
+ "workforce": {
+  "s": "The {workforce} is growing.",
+  "he": "כוח האדם גדל."
+ },
+ "human resources": {
+  "s": "She works in {human resources}.",
+  "he": "היא עובדת במשאבי אנוש."
+ },
+ "recruit": {
+  "s": "We want to {recruit} new workers.",
+  "he": "אנחנו רוצים לגייס עובדים חדשים."
+ },
+ "applicant": {
+  "s": "The {applicant} came on time.",
+  "he": "המועמד הגיע בזמן."
+ },
+ "candidate": {
+  "s": "The best {candidate} will get the job.",
+  "he": "המועמד הטוב ביותר יקבל את העבודה."
+ },
+ "reference": {
+  "s": "He gave me a good {reference}.",
+  "he": "הוא נתן לי המלצה טובה."
+ },
+ "cover letter": {
+  "s": "Write a short {cover letter}.",
+  "he": "כתוב מכתב מקדים קצר."
+ },
+ "vacancy": {
+  "s": "There is a {vacancy} in our office.",
+  "he": "יש משרה פנויה במשרד שלנו."
+ },
+ "full-time": {
+  "s": "She has a {full-time} job.",
+  "he": "יש לה משרה מלאה."
+ },
+ "part-time": {
+  "s": "He works {part-time} at the shop.",
+  "he": "הוא עובד במשרה חלקית בחנות."
+ },
+ "freelance": {
+  "s": "He does {freelance} work.",
+  "he": "הוא עושה עבודה עצמאית."
+ },
+ "self-employed": {
+  "s": "My brother is {self-employed}.",
+  "he": "אחי עצמאי."
+ },
+ "payroll": {
+  "s": "The {payroll} is done on the first.",
+  "he": "השכר מחושב בראשון לחודש."
+ },
+ "payslip": {
+  "s": "I got my {payslip} today.",
+  "he": "קיבלתי היום את תלוש השכר."
+ },
+ "net": {
+  "s": "My {net} salary is lower.",
+  "he": "השכר נטו שלי נמוך יותר."
+ },
+ "benefits": {
+  "s": "The job has good {benefits}.",
+  "he": "בעבודה יש הטבות טובות."
+ },
+ "holiday pay": {
+  "s": "He got {holiday pay}.",
+  "he": "הוא קיבל דמי חופשה."
+ },
+ "sick leave": {
+  "s": "She took {sick leave} for two days.",
+  "he": "היא לקחה חופשת מחלה ליומיים."
+ },
+ "dismiss": {
+  "s": "They had to {dismiss} him.",
+  "he": "הם נאלצו לפטר אותו."
+ },
+ "layoff": {
+  "s": "There was a big {layoff} last year.",
+  "he": "היו פיטורים גדולים בשנה שעברה."
+ },
+ "unemployment": {
+  "s": "{Unemployment} is falling.",
+  "he": "האבטלה יורדת."
+ },
+ "union": {
+  "s": "The workers joined the {union}.",
+  "he": "העובדים הצטרפו לארגון העובדים."
+ },
+ "trade union": {
+  "s": "He is in a {trade union}.",
+  "he": "הוא חבר בארגון עובדים."
+ },
+ "negotiation": {
+  "s": "The {negotiation} took two days.",
+  "he": "המשא ומתן נמשך יומיים."
+ },
+ "conditions": {
+  "s": "The working {conditions} are good.",
+  "he": "תנאי העבודה טובים."
+ },
+ "clause": {
+  "s": "Read the last {clause}.",
+  "he": "קרא את הסעיף האחרון."
+ },
+ "sign": {
+  "s": "Please {sign} here.",
+  "he": "בבקשה חתום כאן."
+ },
+ "signature": {
+  "s": "I need your {signature}.",
+  "he": "אני צריך את החתימה שלך."
+ },
+ "target": {
+  "s": "We reached our {target}.",
+  "he": "הגענו ליעד שלנו."
+ },
+ "forecast": {
+  "s": "The {forecast} looks good.",
+  "he": "התחזית נראית טובה."
+ },
+ "survey": {
+  "s": "We made a {survey} of the customers.",
+  "he": "ערכנו סקר בקרב הלקוחות."
+ },
+ "spreadsheet": {
+  "s": "I keep the numbers in a {spreadsheet}.",
+  "he": "אני שומר את המספרים בגיליון אלקטרוני."
+ },
+ "filing cabinet": {
+  "s": "The papers are in the {filing cabinet}.",
+  "he": "הניירות בארון התיוק."
+ },
+ "stationery": {
+  "s": "We buy {stationery} for the office.",
+  "he": "אנחנו קונים ציוד משרדי למשרד."
+ },
+ "stapler": {
+  "s": "Pass me the {stapler}.",
+  "he": "העבר לי את המהדק."
+ },
+ "paper clip": {
+  "s": "Put a {paper clip} on the pages.",
+  "he": "שים מהדק נייר על הדפים."
+ },
+ "photocopier": {
+  "s": "The {photocopier} is broken.",
+  "he": "מכונת הצילום מקולקלת."
+ },
+ "photocopy": {
+  "s": "Please make a {photocopy}.",
+  "he": "בבקשה עשה צילום."
+ },
+ "fax": {
+  "s": "Please send a {fax}.",
+  "he": "בבקשה שלח פקס."
+ },
+ "scanner": {
+  "s": "Put the page in the {scanner}.",
+  "he": "שים את הדף בסורק."
+ },
+ "postcard": {
+  "s": "He sent me a {postcard}.",
+  "he": "הוא שלח לי גלויה."
+ },
+ "parcel": {
+  "s": "A {parcel} arrived today.",
+  "he": "חבילה הגיעה היום."
+ },
+ "courier": {
+  "s": "The {courier} brought the package.",
+  "he": "השליח הביא את החבילה."
+ },
+ "shipment": {
+  "s": "The {shipment} arrives on Monday.",
+  "he": "המשלוח מגיע ביום שני."
+ },
+ "purchase": {
+  "s": "This {purchase} was a good idea.",
+  "he": "הרכישה הזאת הייתה רעיון טוב."
+ },
+ "sales": {
+  "s": "{Sales} grew this year.",
+  "he": "המכירות עלו השנה."
+ },
+ "marketing": {
+  "s": "She works in {marketing}.",
+  "he": "היא עובדת בשיווק."
+ },
+ "campaign": {
+  "s": "The {campaign} starts next week.",
+  "he": "הקמפיין מתחיל בשבוע הבא."
+ },
+ "consumer": {
+  "s": "Every {consumer} wants a good price.",
+  "he": "כל צרכן רוצה מחיר טוב."
+ },
+ "revenue": {
+  "s": "The shop's {revenue} went up.",
+  "he": "הכנסות החנות עלו."
+ },
+ "expenses": {
+  "s": "We must cut our {expenses}.",
+  "he": "אנחנו חייבים לצמצם את ההוצאות."
+ },
+ "investment": {
+  "s": "A shop is a good {investment}.",
+  "he": "חנות היא השקעה טובה."
+ },
+ "investor": {
+  "s": "The {investor} gave us money.",
+  "he": "המשקיע נתן לנו כסף."
+ },
+ "shareholder": {
+  "s": "Every {shareholder} got a letter.",
+  "he": "כל בעל מניות קיבל מכתב."
+ },
+ "stock market": {
+  "s": "The {stock market} fell today.",
+  "he": "הבורסה ירדה היום."
+ },
+ "accounting": {
+  "s": "He studies {accounting}.",
+  "he": "הוא לומד הנהלת חשבונות."
+ },
+ "audit": {
+  "s": "There will be an {audit} next month.",
+  "he": "תהיה ביקורת בחודש הבא."
+ },
+ "tax return": {
+  "s": "I filed my {tax return}.",
+  "he": "הגשתי את דוח המס שלי."
+ },
+ "bankruptcy": {
+  "s": "The firm went into {bankruptcy}.",
+  "he": "החברה נכנסה לפשיטת רגל."
+ },
+ "interest rate": {
+  "s": "The {interest rate} is low.",
+  "he": "הריבית נמוכה."
+ },
+ "entrepreneur": {
+  "s": "The {entrepreneur} opened a new shop.",
+  "he": "היזם פתח חנות חדשה."
+ },
+ "venture": {
+  "s": "It is a new {venture}.",
+  "he": "זה מיזם חדש."
+ },
+ "enterprise": {
+  "s": "It is a small {enterprise}.",
+  "he": "זה מפעל קטן."
+ },
+ "corporation": {
+  "s": "It is a big {corporation}.",
+  "he": "זה תאגיד גדול."
+ },
+ "assembly line": {
+  "s": "He works on the {assembly line}.",
+  "he": "הוא עובד בפס הייצור."
+ },
+ "production": {
+  "s": "The {production} starts in May.",
+  "he": "הייצור מתחיל במאי."
+ },
+ "manufacture": {
+  "s": "They {manufacture} chairs.",
+  "he": "הם מייצרים כיסאות."
+ },
+ "manufacturer": {
+  "s": "The {manufacturer} is in Italy.",
+  "he": "היצרן באיטליה."
+ },
+ "raw materials": {
+  "s": "The factory buys {raw materials}.",
+  "he": "המפעל קונה חומרי גלם."
+ },
+ "merchandise": {
+  "s": "The shop sells good {merchandise}.",
+  "he": "החנות מוכרת סחורה טובה."
+ },
+ "warehouse": {
+  "s": "The boxes are in the {warehouse}.",
+  "he": "הארגזים במחסן."
+ },
+ "inventory": {
+  "s": "We count the {inventory} every month.",
+  "he": "אנחנו סופרים את המלאי בכל חודש."
+ },
+ "dealer": {
+  "s": "He is a car {dealer}.",
+  "he": "הוא סוחר מכוניות."
+ },
+ "merchant": {
+  "s": "The {merchant} sells cloth.",
+  "he": "הסוחר מוכר בד."
+ },
+ "vendor": {
+  "s": "The {vendor} sells fruit.",
+  "he": "המוכר מוכר פירות."
+ },
+ "salesperson": {
+  "s": "The {salesperson} was very kind.",
+  "he": "איש המכירות היה אדיב מאוד."
+ },
+ "assistant": {
+  "s": "My {assistant} sends the letters.",
+  "he": "העוזר שלי שולח את המכתבים."
+ },
+ "director": {
+  "s": "The {director} spoke to the staff.",
+  "he": "המנהל דיבר עם הצוות."
+ },
+ "chairman": {
+  "s": "The {chairman} opened the meeting.",
+  "he": "יושב הראש פתח את הישיבה."
+ },
+ "ceo": {
+  "s": "The {CEO} spoke to everyone.",
+  "he": "המנכ\"ל דיבר עם כולם."
+ },
+ "supervisor": {
+  "s": "My {supervisor} is strict.",
+  "he": "המפקח שלי קפדן."
+ },
+ "foreman": {
+  "s": "The {foreman} checks the work.",
+  "he": "מנהל העבודה בודק את העבודה."
+ },
+ "trainee": {
+  "s": "The {trainee} learns fast.",
+  "he": "החניך לומד מהר."
+ },
+ "mentor": {
+  "s": "He is my {mentor}.",
+  "he": "הוא המנטור שלי."
+ },
+ "consultant": {
+  "s": "We asked a {consultant}.",
+  "he": "שאלנו יועץ."
+ },
+ "adviser": {
+  "s": "The {adviser} gave us good advice.",
+  "he": "היועץ נתן לנו עצה טובה."
+ },
+ "amateur": {
+  "s": "He is an {amateur} painter.",
+  "he": "הוא צייר חובבן."
+ },
+ "skilled": {
+  "s": "He is a {skilled} worker.",
+  "he": "הוא עובד מיומן."
+ },
+ "unskilled": {
+  "s": "This is an {unskilled} job.",
+  "he": "זו עבודה בלתי מיומנת."
+ },
+ "qualified": {
+  "s": "She is a {qualified} teacher.",
+  "he": "היא מורה מוסמכת."
+ },
+ "training course": {
+  "s": "He took a {training course}.",
+  "he": "הוא למד בקורס הכשרה."
+ },
+ "teamwork": {
+  "s": "{Teamwork} is important.",
+  "he": "עבודת צוות חשובה."
+ },
+ "cooperation": {
+  "s": "We thank you for your {cooperation}.",
+  "he": "אנחנו מודים לך על שיתוף הפעולה."
+ },
+ "communication": {
+  "s": "Good {communication} helps us.",
+  "he": "תקשורת טובה עוזרת לנו."
+ },
+ "initiative": {
+  "s": "She showed {initiative}.",
+  "he": "היא גילתה יוזמה."
+ },
+ "creativity": {
+  "s": "The job needs {creativity}.",
+  "he": "העבודה דורשת יצירתיות."
+ },
+ "punctuality": {
+  "s": "{Punctuality} is important here.",
+  "he": "דייקנות חשובה כאן."
+ },
+ "reliability": {
+  "s": "We value {reliability}.",
+  "he": "אנחנו מעריכים אמינות."
+ },
+ "motivation": {
+  "s": "He lost his {motivation}.",
+  "he": "הוא איבד את המוטיבציה שלו."
+ },
+ "burnout": {
+  "s": "Long hours can cause {burnout}.",
+  "he": "שעות ארוכות יכולות לגרום לשחיקה."
+ },
+ "workload": {
+  "s": "His {workload} is heavy.",
+  "he": "עומס העבודה שלו כבד."
+ },
+ "working hours": {
+  "s": "The {working hours} are from nine to five.",
+  "he": "שעות העבודה הן משמונה עד חמש."
+ },
+ "lunch break": {
+  "s": "We have a {lunch break} at noon.",
+  "he": "יש לנו הפסקת צהריים בצהריים."
+ },
+ "coffee break": {
+  "s": "Let us take a {coffee break}.",
+  "he": "בוא ניקח הפסקת קפה."
+ },
+ "retirement": {
+  "s": "He enjoys his {retirement}.",
+  "he": "הוא נהנה מהפרישה שלו."
+ },
+ "pensioner": {
+  "s": "The {pensioner} walks every day.",
+  "he": "הפנסיונר הולך בכל יום."
+ },
+ "career path": {
+  "s": "He chose a new {career path}.",
+  "he": "הוא בחר מסלול קריירה חדש."
+ },
+ "demotion": {
+  "s": "The {demotion} surprised him.",
+  "he": "ההורדה בדרגה הפתיעה אותו."
+ },
+ "relocate": {
+  "s": "The firm will {relocate} next year.",
+  "he": "החברה תעבור דירה בשנה הבאה."
+ },
+ "luggage": {
+  "s": "Please carry your {luggage}.",
+  "he": "בבקשה שאת את המזוודות שלך."
+ },
+ "suitcase": {
+  "s": "My {suitcase} is heavy.",
+  "he": "המזוודה שלי כבדה."
+ },
+ "boarding": {
+  "s": "{Boarding} starts at six.",
+  "he": "העלייה למטוס מתחילה בשש."
+ },
+ "departure": {
+  "s": "The {departure} is at noon.",
+  "he": "ההמראה בצהריים."
+ },
+ "arrival": {
+  "s": "We wait for his {arrival}.",
+  "he": "אנחנו מחכים להגעתו."
+ },
+ "passenger": {
+  "s": "Every {passenger} has a ticket.",
+  "he": "לכל נוסע יש כרטיס."
+ },
+ "captain": {
+  "s": "The {captain} spoke to us.",
+  "he": "הקברניט דיבר אלינו."
+ },
+ "route": {
+  "s": "Which {route} do we take?",
+  "he": "איזה מסלול ניקח?"
+ },
+ "ship": {
+  "s": "The {ship} left the port.",
+  "he": "הספינה עזבה את הנמל."
+ },
+ "boat": {
+  "s": "We rowed a small {boat}.",
+  "he": "חתרנו בסירה קטנה."
+ },
+ "subway": {
+  "s": "We take the {subway} to work.",
+  "he": "אנחנו נוסעים ברכבת התחתית לעבודה."
+ },
+ "tram": {
+  "s": "The {tram} stops here.",
+  "he": "החשמלית עוצרת כאן."
+ },
+ "motorcycle": {
+  "s": "He rides a {motorcycle}.",
+  "he": "הוא רוכב על אופנוע."
+ },
+ "car": {
+  "s": "My father bought a new {car}.",
+  "he": "אבא שלי קנה מכונית חדשה."
+ },
+ "truck": {
+  "s": "The {truck} brought the boxes.",
+  "he": "המשאית הביאה את הארגזים."
+ },
+ "tire": {
+  "s": "The {tire} is flat.",
+  "he": "הצמיג מפונצ'ר."
+ },
+ "fuel": {
+  "s": "The car needs {fuel}.",
+  "he": "המכונית צריכה דלק."
+ },
+ "gas station": {
+  "s": "Stop at the {gas station}.",
+  "he": "עצור בתחנת הדלק."
+ },
+ "seat": {
+  "s": "Please take a {seat}.",
+  "he": "בבקשה שב."
+ },
+ "seatbelt": {
+  "s": "Fasten your {seatbelt}.",
+  "he": "חגור את חגורת הבטיחות."
+ },
+ "customs": {
+  "s": "We passed {customs} quickly.",
+  "he": "עברנו את המכס מהר."
+ },
+ "currency": {
+  "s": "What is the local {currency}?",
+  "he": "מהו המטבע המקומי?"
+ },
+ "reservation": {
+  "s": "I made a {reservation} for dinner.",
+  "he": "הזמנתי מקום לארוחת ערב."
+ },
+ "sightseeing": {
+  "s": "We went {sightseeing} in the old city.",
+  "he": "יצאנו לתיור בעיר העתיקה."
+ },
+ "souvenir": {
+  "s": "I bought a {souvenir}.",
+  "he": "קניתי מזכרת."
+ },
+ "camp": {
+  "s": "We set up a {camp} near the lake.",
+  "he": "הקמנו מחנה ליד האגם."
+ },
+ "hike": {
+  "s": "We went on a long {hike}.",
+  "he": "יצאנו לטיול רגלי ארוך."
+ },
+ "abroad": {
+  "s": "My cousin lives {abroad}.",
+  "he": "הדוד שלי גר בחו\"ל."
+ },
+ "land": {
+  "s": "The plane will {land} soon.",
+  "he": "המטוס ינחת בקרוב."
+ },
+ "tourist": {
+  "s": "The {tourist} took many photos.",
+  "he": "התייר צילם הרבה תמונות."
+ },
+ "travel agent": {
+  "s": "The {travel agent} booked our trip.",
+  "he": "סוכן הנסיעות הזמין את הנסיעה שלנו."
+ },
+ "guidebook": {
+  "s": "I read the {guidebook} on the train.",
+  "he": "קראתי את ספר המדריך ברכבת."
+ },
+ "jet lag": {
+  "s": "I have {jet lag} after the flight.",
+  "he": "יש לי הפרשי זמן אחרי הטיסה."
+ },
+ "stopover": {
+  "s": "We had a {stopover} in Rome.",
+  "he": "הייתה לנו עצירת ביניים ברומא."
+ },
+ "layover": {
+  "s": "The {layover} was five hours.",
+  "he": "ההמתנה בין הטיסות הייתה חמש שעות."
+ },
+ "one-way": {
+  "s": "I need a {one-way} ticket.",
+  "he": "אני צריך כרטיס כיוון אחד."
+ },
+ "round trip": {
+  "s": "A {round trip} costs more.",
+  "he": "הלוך ושוב עולה יותר."
+ },
+ "baggage claim": {
+  "s": "Wait at the {baggage claim}.",
+  "he": "חכה באיסוף המזוודות."
+ },
+ "security check": {
+  "s": "Everyone passes a {security check}.",
+  "he": "כולם עוברים בדיקה ביטחונית."
+ },
+ "carry-on": {
+  "s": "My {carry-on} is small.",
+  "he": "תיק היד שלי קטן."
+ },
+ "rental car": {
+  "s": "We took a {rental car}.",
+  "he": "לקחנו רכב שכור."
+ },
+ "driver's license": {
+  "s": "Show me your {driver's license}.",
+  "he": "הראה לי את רישיון הנהיגה שלך."
+ },
+ "lost": {
+  "s": "I am {lost} in the city.",
+  "he": "אני אבוד בעיר."
+ },
+ "get lost": {
+  "s": "We may {get lost} here.",
+  "he": "אנחנו עלולים ללכת לאיבוד כאן."
+ },
+ "shortcut": {
+  "s": "Let us take a {shortcut}.",
+  "he": "בוא ניקח קיצור דרך."
+ },
+ "detour": {
+  "s": "We made a {detour} because of the road work.",
+  "he": "עשינו עקיפה בגלל עבודות בכביש."
+ },
+ "petrol": {
+  "s": "The car needs {petrol}.",
+  "he": "המכונית צריכה בנזין."
+ },
+ "lane": {
+  "s": "Stay in your {lane}.",
+  "he": "הישאר בנתיב שלך."
+ },
+ "speed limit": {
+  "s": "Respect the {speed limit}.",
+  "he": "כבד את הגבלת המהירות."
+ },
+ "steering wheel": {
+  "s": "Hold the {steering wheel}.",
+  "he": "החזק את ההגה."
+ },
+ "brake": {
+  "s": "Press the {brake}.",
+  "he": "לחץ על הבלם."
+ },
+ "headlight": {
+  "s": "One {headlight} is broken.",
+  "he": "פנס קדמי אחד שבור."
+ },
+ "trunk": {
+  "s": "Put the bags in the {trunk}.",
+  "he": "שים את התיקים בתא המטען."
+ },
+ "license plate": {
+  "s": "I wrote down the {license plate}.",
+  "he": "רשמתי את לוחית הרישוי."
+ },
+ "helmet": {
+  "s": "Wear a {helmet} on a bike.",
+  "he": "לבש קסדה על אופניים."
+ },
+ "ferry": {
+  "s": "We took the {ferry} to the island.",
+  "he": "לקחנו את המעבורת לאי."
+ },
+ "anchor": {
+  "s": "The ship dropped its {anchor}.",
+  "he": "הספינה הטילה עוגן."
+ },
+ "sail": {
+  "s": "We will {sail} across the lake.",
+  "he": "נפליג על פני האגם."
+ },
+ "lifeguard": {
+  "s": "The {lifeguard} watches the sea.",
+  "he": "המציל משגיח על הים."
+ },
+ "hostel": {
+  "s": "We slept in a {hostel}.",
+  "he": "ישנו באכסניה."
+ },
+ "campsite": {
+  "s": "The {campsite} is near the river.",
+  "he": "אתר הקמפינג ליד הנהר."
+ },
+ "summit": {
+  "s": "We reached the {summit}.",
+  "he": "הגענו לפסגה."
+ },
+ "binoculars": {
+  "s": "He looked through the {binoculars}.",
+  "he": "הוא הסתכל דרך המשקפת."
+ },
+ "airline": {
+  "s": "Which {airline} do you use?",
+  "he": "באיזו חברת תעופה אתה משתמש?"
+ },
+ "airplane": {
+  "s": "The {airplane} is on time.",
+  "he": "המטוס בזמן."
+ },
+ "helicopter": {
+  "s": "A {helicopter} flew over us.",
+  "he": "מסוק עף מעלינו."
+ },
+ "jet": {
+  "s": "The {jet} is very fast.",
+  "he": "מטוס הסילון מהיר מאוד."
+ },
+ "balloon": {
+  "s": "They flew in a {balloon}.",
+  "he": "הם עפו בבלון."
+ },
+ "parachute": {
+  "s": "He jumped with a {parachute}.",
+  "he": "הוא קפץ עם מצנח."
+ },
+ "crew": {
+  "s": "The {crew} welcomed us.",
+  "he": "הצוות קיבל אותנו."
+ },
+ "flight attendant": {
+  "s": "The {flight attendant} gave us water.",
+  "he": "הדייל נתן לנו מים."
+ },
+ "steward": {
+  "s": "The {steward} helped us.",
+  "he": "הדייל עזר לנו."
+ },
+ "stewardess": {
+  "s": "The {stewardess} smiled.",
+  "he": "הדיילת חייכה."
+ },
+ "check-in": {
+  "s": "{Check-in} opens at nine.",
+  "he": "הרישום לטיסה נפתח בתשע."
+ },
+ "check-in desk": {
+  "s": "Go to the {check-in desk}.",
+  "he": "לך לדלפק הרישום."
+ },
+ "boarding pass": {
+  "s": "Show your {boarding pass}.",
+  "he": "הראה את כרטיס העלייה למטוס."
+ },
+ "departures": {
+  "s": "Look at the {departures} board.",
+  "he": "הסתכל בלוח היציאות."
+ },
+ "arrivals": {
+  "s": "He waits in {arrivals}.",
+  "he": "הוא מחכה בהגעות."
+ },
+ "cancelled": {
+  "s": "The flight was {cancelled}.",
+  "he": "הטיסה בוטלה."
+ },
+ "landing": {
+  "s": "The {landing} was smooth.",
+  "he": "הנחיתה הייתה חלקה."
+ },
+ "turbulence": {
+  "s": "We felt {turbulence}.",
+  "he": "הרגשנו טלטולים."
+ },
+ "aisle seat": {
+  "s": "I prefer an {aisle seat}.",
+  "he": "אני מעדיף מושב מעבר."
+ },
+ "window seat": {
+  "s": "I like a {window seat}.",
+  "he": "אני אוהב מושב חלון."
+ },
+ "overhead locker": {
+  "s": "Put the bag in the {overhead locker}.",
+  "he": "שים את התיק בתא המטען העילי."
+ },
+ "life jacket": {
+  "s": "Wear a {life jacket} on the boat.",
+  "he": "לבש אפודת הצלה בסירה."
+ },
+ "emergency exit": {
+  "s": "The {emergency exit} is on the left.",
+  "he": "יציאת החירום משמאל."
+ },
+ "duty-free": {
+  "s": "We bought gifts at the {duty-free} shop.",
+  "he": "קנינו מתנות בחנות הדיוטי פרי."
+ },
+ "customs officer": {
+  "s": "The {customs officer} checked my bag.",
+  "he": "פקיד המכס בדק את התיק שלי."
+ },
+ "passport control": {
+  "s": "We waited at {passport control}.",
+  "he": "חיכינו בביקורת הדרכונים."
+ },
+ "foreigner": {
+  "s": "He is a {foreigner} here.",
+  "he": "הוא זר כאן."
+ },
+ "native": {
+  "s": "She is a {native} of this town.",
+  "he": "היא ילידת העיירה הזאת."
+ },
+ "nationality": {
+  "s": "What is your {nationality}?",
+  "he": "מה הלאום שלך?"
+ },
+ "tourist visa": {
+  "s": "He got a {tourist visa}.",
+  "he": "הוא קיבל אשרת תייר."
+ },
+ "travel insurance": {
+  "s": "We bought {travel insurance}.",
+  "he": "קנינו ביטוח נסיעות."
+ },
+ "exchange office": {
+  "s": "Go to the {exchange office}.",
+  "he": "לך למשרד להמרת מטבע."
+ },
+ "traveler's check": {
+  "s": "He paid with a {traveler's check}.",
+  "he": "הוא שילם בהמחאת נוסעים."
+ },
+ "atlas": {
+  "s": "Look in the {atlas}.",
+  "he": "הסתכל באטלס."
+ },
+ "gps": {
+  "s": "The {GPS} shows the road.",
+  "he": "הג'י פי אס מראה את הדרך."
+ },
+ "navigation": {
+  "s": "The {navigation} app is helpful.",
+  "he": "אפליקציית הניווט מועילה."
+ },
+ "expedition": {
+  "s": "They went on an {expedition}.",
+  "he": "הם יצאו למסע חקר."
+ },
+ "excursion": {
+  "s": "We took an {excursion} to the lake.",
+  "he": "יצאנו לטיול קצר לאגם."
+ },
+ "day trip": {
+  "s": "We went on a {day trip}.",
+  "he": "יצאנו לטיול יום."
+ },
+ "road trip": {
+  "s": "We planned a {road trip}.",
+  "he": "תכננו טיול כביש."
+ },
+ "sightseeing tour": {
+  "s": "We joined a {sightseeing tour}.",
+  "he": "הצטרפנו לסיור תיור."
+ },
+ "guided tour": {
+  "s": "The {guided tour} was interesting.",
+  "he": "הסיור המודרך היה מעניין."
+ },
+ "tour guide": {
+  "s": "The {tour guide} knows the city.",
+  "he": "מדריך הטיולים מכיר את העיר."
+ },
+ "package holiday": {
+  "s": "We booked a {package holiday}.",
+  "he": "הזמנו חופשה מאורגנת."
+ },
+ "youth hostel": {
+  "s": "We stayed in a {youth hostel}.",
+  "he": "התארחנו באכסניית נוער."
+ },
+ "guesthouse": {
+  "s": "We slept in a small {guesthouse}.",
+  "he": "ישנו בבית הארחה קטן."
+ },
+ "bed and breakfast": {
+  "s": "We chose a {bed and breakfast}.",
+  "he": "בחרנו לינה וארוחת בוקר."
+ },
+ "resort": {
+  "s": "The {resort} has a big pool.",
+  "he": "באתר הנופש יש בריכה גדולה."
+ },
+ "campground": {
+  "s": "The {campground} is full.",
+  "he": "אתר הקמפינג מלא."
+ },
+ "sleeping bag": {
+  "s": "Take a {sleeping bag} to the camp.",
+  "he": "קח שק שינה למחנה."
+ },
+ "backpacking": {
+  "s": "He loves {backpacking}.",
+  "he": "הוא אוהב טיולי תרמילאים."
+ },
+ "reception": {
+  "s": "Ask at the {reception}.",
+  "he": "שאל בקבלה."
+ },
+ "receptionist": {
+  "s": "The {receptionist} gave us the key.",
+  "he": "פקיד הקבלה נתן לנו את המפתח."
+ },
+ "room service": {
+  "s": "We ordered {room service}.",
+  "he": "הזמנו שירות חדרים."
+ },
+ "single room": {
+  "s": "I booked a {single room}.",
+  "he": "הזמנתי חדר יחיד."
+ },
+ "double room": {
+  "s": "We need a {double room}.",
+  "he": "אנחנו צריכים חדר זוגי."
+ },
+ "key card": {
+  "s": "Use the {key card} to open the door.",
+  "he": "השתמש בכרטיס המפתח כדי לפתוח את הדלת."
+ },
+ "check out": {
+  "s": "We {check out} at noon.",
+  "he": "אנחנו משתחררים מהמלון בצהריים."
+ },
+ "booking": {
+  "s": "I changed my {booking}.",
+  "he": "שיניתי את ההזמנה שלי."
+ },
+ "fare": {
+  "s": "The bus {fare} is two dollars.",
+  "he": "מחיר הנסיעה באוטובוס הוא שני דולר."
+ },
+ "single ticket": {
+  "s": "I need a {single ticket}.",
+  "he": "אני צריך כרטיס לכיוון אחד."
+ },
+ "return ticket": {
+  "s": "I bought a {return ticket}.",
+  "he": "קניתי כרטיס הלוך ושוב."
+ },
+ "season ticket": {
+  "s": "He has a {season ticket} for the train.",
+  "he": "יש לו כרטיס חודשי לרכבת."
+ },
+ "first class": {
+  "s": "We sat in {first class}.",
+  "he": "ישבנו במחלקה ראשונה."
+ },
+ "economy class": {
+  "s": "I flew in {economy class}.",
+  "he": "טסתי במחלקה תיירותית."
+ },
+ "business class": {
+  "s": "He flies {business class}.",
+  "he": "הוא טס במחלקת עסקים."
+ },
+ "local train": {
+  "s": "The {local train} stops often.",
+  "he": "הרכבת המקומית עוצרת הרבה."
+ },
+ "night train": {
+  "s": "We took the {night train}.",
+  "he": "לקחנו את רכבת הלילה."
+ },
+ "carriage": {
+  "s": "Our {carriage} is at the front.",
+  "he": "הקרון שלנו בחזית."
+ },
+ "locomotive": {
+  "s": "The {locomotive} is very old.",
+  "he": "הקטר ישן מאוד."
+ },
+ "railway": {
+  "s": "The {railway} goes through the hills.",
+  "he": "מסילת הברזל עוברת בגבעות."
+ },
+ "level crossing": {
+  "s": "Stop at the {level crossing}.",
+  "he": "עצור במפגש המסילה."
+ },
+ "conductor": {
+  "s": "The {conductor} checked our tickets.",
+  "he": "הכרטיסן בדק את הכרטיסים שלנו."
+ },
+ "inspector": {
+  "s": "The {inspector} asked for tickets.",
+  "he": "המפקח ביקש כרטיסים."
+ },
+ "cyclist": {
+  "s": "The {cyclist} wears a helmet.",
+  "he": "רוכב האופניים חובש קסדה."
+ },
+ "motorist": {
+  "s": "The {motorist} stopped at the light.",
+  "he": "הנהג עצר ברמזור."
+ },
+ "hitchhike": {
+  "s": "It is not safe to {hitchhike}.",
+  "he": "לא בטוח לעשות טרמפ."
+ },
+ "give a lift": {
+  "s": "Can you {give a lift} to my brother?",
+  "he": "אתה יכול להסיע את אחי?"
+ },
+ "drop off": {
+  "s": "Please {drop off} the kids at school.",
+  "he": "בבקשה הורד את הילדים בבית הספר."
+ },
+ "fasten seatbelt": {
+  "s": "Please {fasten seatbelt} now.",
+  "he": "בבקשה חגור חגורה עכשיו."
+ },
+ "accelerate": {
+  "s": "Do not {accelerate} near the school.",
+  "he": "אל תאיץ ליד בית הספר."
+ },
+ "steer": {
+  "s": "He can {steer} the boat.",
+  "he": "הוא יכול להגות את הסירה."
+ },
+ "reverse": {
+  "s": "Please {reverse} slowly.",
+  "he": "בבקשה סע אחורה לאט."
+ },
+ "stall": {
+  "s": "The engine may {stall}.",
+  "he": "המנוע עלול להיתקע."
+ },
+ "breakdown": {
+  "s": "We had a {breakdown} on the road.",
+  "he": "הייתה לנו תקלה בדרך."
+ },
+ "flat tire": {
+  "s": "I have a {flat tire}.",
+  "he": "יש לי פנצ'ר."
+ },
+ "spare tire": {
+  "s": "The {spare tire} is in the trunk.",
+  "he": "גלגל החילוף בתא המטען."
+ },
+ "tow": {
+  "s": "They will {tow} the car.",
+  "he": "הם יגררו את המכונית."
+ },
+ "tow truck": {
+  "s": "The {tow truck} came quickly.",
+  "he": "הגרר הגיע מהר."
+ },
+ "accident": {
+  "s": "There was an {accident} on the road.",
+  "he": "הייתה תאונה בכביש."
+ },
+ "fine": {
+  "s": "He paid a {fine}.",
+  "he": "הוא שילם קנס."
+ },
+ "insurance policy": {
+  "s": "Read the {insurance policy}.",
+  "he": "קרא את פוליסת הביטוח."
+ },
+ "road sign": {
+  "s": "The {road sign} says stop.",
+  "he": "התמרור אומר עצור."
+ },
+ "traffic sign": {
+  "s": "Read the {traffic sign}.",
+  "he": "קרא את התמרור."
+ },
+ "red light": {
+  "s": "Stop at the {red light}.",
+  "he": "עצור באור האדום."
+ },
+ "green light": {
+  "s": "Go on the {green light}.",
+  "he": "סע באור הירוק."
+ },
+ "yellow light": {
+  "s": "Slow down at a {yellow light}.",
+  "he": "האט באור צהוב."
+ },
+ "stop sign": {
+  "s": "Stop at the {stop sign}.",
+  "he": "עצור בתמרור עצור."
+ },
+ "pedestrian crossing": {
+  "s": "Cross at the {pedestrian crossing}.",
+  "he": "חצה במעבר החציה."
+ },
+ "motorway": {
+  "s": "The {motorway} is wide.",
+  "he": "הכביש המהיר רחב."
+ },
+ "dual carriageway": {
+  "s": "The road is a {dual carriageway}.",
+  "he": "הכביש הוא כביש דו נתיבי."
+ },
+ "bypass": {
+  "s": "Take the {bypass}.",
+  "he": "קח את הכביש העוקף."
+ },
+ "ring road": {
+  "s": "The {ring road} is busy.",
+  "he": "כביש הטבעת עמוס."
+ },
+ "slip road": {
+  "s": "Take the {slip road}.",
+  "he": "פנה לכביש הגישה."
+ },
+ "hard shoulder": {
+  "s": "Do not stop on the {hard shoulder}.",
+  "he": "אל תעצור בשול."
+ },
+ "petrol station": {
+  "s": "There is a {petrol station} ahead.",
+  "he": "יש תחנת דלק קדימה."
+ },
+ "fill up": {
+  "s": "Let us {fill up} the tank.",
+  "he": "בוא נמלא את המיכל."
+ },
+ "unleaded": {
+  "s": "This car uses {unleaded} fuel.",
+  "he": "המכונית הזאת משתמשת בדלק נטול עופרת."
+ },
+ "diesel": {
+  "s": "The truck runs on {diesel}.",
+  "he": "המשאית פועלת על סולר."
+ },
+ "electric car": {
+  "s": "He bought an {electric car}.",
+  "he": "הוא קנה רכב חשמלי."
+ },
+ "charging point": {
+  "s": "There is a {charging point} here.",
+  "he": "יש כאן עמדת טעינה."
+ },
+ "hybrid": {
+  "s": "My car is a {hybrid}.",
+  "he": "המכונית שלי היברידית."
+ },
+ "desert": {
+  "s": "The {desert} is hot and dry.",
+  "he": "המדבר חם ויבש."
+ },
+ "earth": {
+  "s": "The {earth} goes around the sun.",
+  "he": "כדור הארץ סובב סביב השמש."
+ },
+ "grass": {
+  "s": "The {grass} is green.",
+  "he": "הדשא ירוק."
+ },
+ "air": {
+  "s": "The {air} here is fresh.",
+  "he": "האוויר כאן צח."
+ },
+ "wind": {
+  "s": "The {wind} is strong today.",
+  "he": "הרוח חזקה היום."
+ },
+ "storm": {
+  "s": "A big {storm} is coming.",
+  "he": "סערה גדולה מגיעה."
+ },
+ "thunder": {
+  "s": "We heard {thunder} at night.",
+  "he": "שמענו רעם בלילה."
+ },
+ "fog": {
+  "s": "The {fog} is thick this morning.",
+  "he": "הערפל סמיך הבוקר."
+ },
+ "ice": {
+  "s": "The lake is covered with {ice}.",
+  "he": "האגם מכוסה בקרח."
+ },
+ "fire": {
+  "s": "We made a {fire} at the camp.",
+  "he": "הדלקנו אש במחנה."
+ },
+ "smoke": {
+  "s": "There is {smoke} in the air.",
+  "he": "יש עשן באוויר."
+ },
+ "moon": {
+  "s": "The {moon} is bright tonight.",
+  "he": "הירח בהיר הלילה."
+ },
+ "star": {
+  "s": "I see a {star} in the sky.",
+  "he": "אני רואה כוכב בשמיים."
+ },
+ "planet": {
+  "s": "Mars is a {planet}.",
+  "he": "מאדים הוא כוכב לכת."
+ },
+ "ocean": {
+  "s": "The {ocean} is very deep.",
+  "he": "האוקיינוס עמוק מאוד."
+ },
+ "island": {
+  "s": "We sailed to an {island}.",
+  "he": "הפלגנו לאי."
+ },
+ "valley": {
+  "s": "The village is in a green {valley}.",
+  "he": "הכפר בעמק ירוק."
+ },
+ "hill": {
+  "s": "We climbed the {hill}.",
+  "he": "טיפסנו על הגבעה."
+ },
+ "cave": {
+  "s": "Bats live in the {cave}.",
+  "he": "עטלפים חיים במערה."
+ },
+ "sand": {
+  "s": "The {sand} is warm.",
+  "he": "החול חם."
+ },
+ "mud": {
+  "s": "The road is full of {mud}.",
+  "he": "הכביש מלא בוץ."
+ },
+ "soil": {
+  "s": "The {soil} is good for tomatoes.",
+  "he": "הקרקע טובה לעגבניות."
+ },
+ "field": {
+  "s": "The cows are in the {field}.",
+  "he": "הפרות בשדה."
+ },
+ "root": {
+  "s": "The {root} of the tree is deep.",
+  "he": "שורש העץ עמוק."
+ },
+ "branch": {
+  "s": "A bird sat on the {branch}.",
+  "he": "ציפור ישבה על הענף."
+ },
+ "bush": {
+  "s": "There is a bird in the {bush}.",
+  "he": "יש ציפור בשיח."
+ },
+ "rainbow": {
+  "s": "We saw a {rainbow} after the rain.",
+  "he": "ראינו קשת אחרי הגשם."
+ },
+ "climate": {
+  "s": "The {climate} here is mild.",
+  "he": "האקלים כאן מתון."
+ },
+ "hot": {
+  "s": "The summer is very {hot}.",
+  "he": "הקיץ חם מאוד."
+ },
+ "warm": {
+  "s": "The water is {warm}.",
+  "he": "המים חמימים."
+ },
+ "cool": {
+  "s": "The evening is {cool}.",
+  "he": "הערב קריר."
+ },
+ "humid": {
+  "s": "The air is {humid}.",
+  "he": "האוויר לח."
+ },
+ "sunny": {
+  "s": "It is a {sunny} day.",
+  "he": "זה יום שמשי."
+ },
+ "cloudy": {
+  "s": "The sky is {cloudy}.",
+  "he": "השמיים מעוננים."
+ },
+ "stream": {
+  "s": "A small {stream} runs by the house.",
+  "he": "נחל קטן עובר ליד הבית."
+ },
+ "waterfall": {
+  "s": "The {waterfall} is very high.",
+  "he": "המפל גבוה מאוד."
+ },
+ "pond": {
+  "s": "Ducks swim in the {pond}.",
+  "he": "ברווזים שוחים בבריכה."
+ },
+ "coast": {
+  "s": "We drove along the {coast}.",
+  "he": "נסענו לאורך קו החוף."
+ },
+ "nature": {
+  "s": "I love {nature}.",
+  "he": "אני אוהב טבע."
+ },
+ "wildlife": {
+  "s": "We watched the {wildlife} in the park.",
+  "he": "התבוננו בחיות הבר בפארק."
+ },
+ "harvest": {
+  "s": "The {harvest} was good this year.",
+  "he": "הקציר היה טוב השנה."
+ },
+ "drought": {
+  "s": "The {drought} hurt the farmers.",
+  "he": "הבצורת פגעה בחקלאים."
+ },
+ "earthquake": {
+  "s": "The {earthquake} was strong.",
+  "he": "רעידת האדמה הייתה חזקה."
+ },
+ "volcano": {
+  "s": "The {volcano} is very old.",
+  "he": "הר הגעש ישן מאוד."
+ },
+ "sunrise": {
+  "s": "We watched the {sunrise}.",
+  "he": "התבוננו בזריחה."
+ },
+ "sunset": {
+  "s": "The {sunset} was beautiful.",
+  "he": "השקיעה הייתה יפה."
+ },
+ "shadow": {
+  "s": "The tree gives a nice {shadow}.",
+  "he": "העץ נותן צל נעים."
+ },
+ "breeze": {
+  "s": "A cool {breeze} came from the sea.",
+  "he": "רוח קלה וקרירה באה מהים."
+ },
+ "frost": {
+  "s": "There was {frost} this morning.",
+  "he": "היה כפור הבוקר."
+ },
+ "hail": {
+  "s": "The {hail} hit the roof.",
+  "he": "הברד היכה בגג."
+ },
+ "puddle": {
+  "s": "The child jumped in a {puddle}.",
+  "he": "הילד קפץ בשלולית."
+ },
+ "dew": {
+  "s": "The grass is wet with {dew}.",
+  "he": "הדשא רטוב מטל."
+ },
+ "pebble": {
+  "s": "He threw a {pebble} into the water.",
+  "he": "הוא זרק חלוק נחל למים."
+ },
+ "cliff": {
+  "s": "The house is on a {cliff}.",
+  "he": "הבית על צוק."
+ },
+ "meadow": {
+  "s": "Flowers grow in the {meadow}.",
+  "he": "פרחים גדלים באחו."
+ },
+ "orchard": {
+  "s": "We picked apples in the {orchard}.",
+  "he": "קטפנו תפוחים במטע."
+ },
+ "vineyard": {
+  "s": "The {vineyard} is on the hill.",
+  "he": "הכרם על הגבעה."
+ },
+ "palm tree": {
+  "s": "A {palm tree} grows by the sea.",
+  "he": "עץ דקל גדל ליד הים."
+ },
+ "cactus": {
+  "s": "A {cactus} grows in the desert.",
+  "he": "קקטוס גדל במדבר."
+ },
+ "moss": {
+  "s": "There is {moss} on the stone.",
+  "he": "יש טחב על האבן."
+ },
+ "petal": {
+  "s": "The flower lost a {petal}.",
+  "he": "הפרח איבד עלה כותרת."
+ },
+ "bloom": {
+  "s": "The roses will {bloom} in spring.",
+  "he": "הוורדים יפרחו באביב."
+ },
+ "wither": {
+  "s": "The flowers will {wither} without water.",
+  "he": "הפרחים יקמלו בלי מים."
+ },
+ "tide": {
+  "s": "The {tide} is high now.",
+  "he": "הגאות גבוהה עכשיו."
+ },
+ "current": {
+  "s": "The {current} is strong here.",
+  "he": "הזרם חזק כאן."
+ },
+ "galaxy": {
+  "s": "Our {galaxy} is very large.",
+  "he": "הגלקסיה שלנו גדולה מאוד."
+ },
+ "eclipse": {
+  "s": "We watched the {eclipse}.",
+  "he": "התבוננו בליקוי."
+ },
+ "gravity": {
+  "s": "{Gravity} pulls things down.",
+  "he": "כוח המשיכה מושך דברים למטה."
+ },
+ "orbit": {
+  "s": "The moon is in {orbit} around the earth.",
+  "he": "הירח במסלול סביב כדור הארץ."
+ },
+ "ecosystem": {
+  "s": "The pond is a small {ecosystem}.",
+  "he": "הבריכה היא מערכת אקולוגית קטנה."
+ },
+ "species": {
+  "s": "This {species} of bird is rare.",
+  "he": "המין הזה של ציפור נדיר."
+ },
+ "endangered": {
+  "s": "The bird is {endangered}.",
+  "he": "הציפור בסכנת הכחדה."
+ },
+ "predator": {
+  "s": "The lion is a {predator}.",
+  "he": "האריה הוא טורף."
+ },
+ "prey": {
+  "s": "The cat caught its {prey}.",
+  "he": "החתול תפס את הטרף שלו."
+ },
+ "carnivore": {
+  "s": "A lion is a {carnivore}.",
+  "he": "אריה הוא אוכל בשר."
+ },
+ "omnivore": {
+  "s": "A bear is an {omnivore}.",
+  "he": "דוב הוא אוכל כול."
+ },
+ "mammal": {
+  "s": "A dog is a {mammal}.",
+  "he": "כלב הוא יונק."
+ },
+ "reptile": {
+  "s": "A snake is a {reptile}.",
+  "he": "נחש הוא זוחל."
+ },
+ "flock": {
+  "s": "A {flock} of birds flew by.",
+  "he": "להקת ציפורים עפה."
+ },
+ "herd": {
+  "s": "A {herd} of cows crossed the road.",
+  "he": "עדר פרות חצה את הכביש."
+ },
+ "swarm": {
+  "s": "A {swarm} of bees came.",
+  "he": "נחיל דבורים בא."
+ },
+ "hive": {
+  "s": "The bees live in the {hive}.",
+  "he": "הדבורים חיות בכוורת."
+ },
+ "cocoon": {
+  "s": "The butterfly came out of the {cocoon}.",
+  "he": "הפרפר יצא מהפקעת."
+ },
+ "larva": {
+  "s": "The {larva} becomes a fly.",
+  "he": "הזחל הופך לזבוב."
+ },
+ "caterpillar": {
+  "s": "A {caterpillar} ate the leaf.",
+  "he": "זחל אכל את העלה."
+ },
+ "pollen": {
+  "s": "Bees carry {pollen}.",
+  "he": "דבורים נושאות אבקנים."
+ },
+ "blossom": {
+  "s": "The {blossom} is white.",
+  "he": "הפריחה לבנה."
+ },
+ "bud": {
+  "s": "A small {bud} grew on the branch.",
+  "he": "ניצן קטן צמח על הענף."
+ },
+ "stem": {
+  "s": "The flower has a long {stem}.",
+  "he": "לפרח יש גבעול ארוך."
+ },
+ "bark": {
+  "s": "The {bark} of the tree is rough.",
+  "he": "קליפת העץ מחוספסת."
+ },
+ "log": {
+  "s": "He put a {log} on the fire.",
+  "he": "הוא שם בול עץ על האש."
+ },
+ "stump": {
+  "s": "The boy sat on a {stump}.",
+  "he": "הילד ישב על גדם."
+ },
+ "pine": {
+  "s": "A tall {pine} stands here.",
+  "he": "אורן גבוה עומד כאן."
+ },
+ "oak": {
+  "s": "The old {oak} gives shade.",
+  "he": "האלון הישן נותן צל."
+ },
+ "willow": {
+  "s": "A {willow} grows by the river.",
+  "he": "ערבה גדלה ליד הנהר."
+ },
+ "olive tree": {
+  "s": "The {olive tree} is very old.",
+  "he": "עץ הזית ישן מאוד."
+ },
+ "fig tree": {
+  "s": "We sat under the {fig tree}.",
+  "he": "ישבנו מתחת לעץ התאנה."
+ },
+ "cypress": {
+  "s": "A {cypress} stands by the gate.",
+  "he": "ברוש עומד ליד השער."
+ },
+ "eucalyptus": {
+  "s": "The {eucalyptus} smells nice.",
+  "he": "האקליפטוס מריח נעים."
+ },
+ "tulip": {
+  "s": "A red {tulip} grows in the garden.",
+  "he": "צבעוני אדום גדל בגינה."
+ },
+ "lily": {
+  "s": "A white {lily} is on the table.",
+  "he": "שושן לבן על השולחן."
+ },
+ "daisy": {
+  "s": "A {daisy} grows in the grass.",
+  "he": "חרצית גדלה בדשא."
+ },
+ "sunflower": {
+  "s": "The {sunflower} faces the sun.",
+  "he": "החמנייה פונה לשמש."
+ },
+ "lavender": {
+  "s": "The {lavender} smells nice.",
+  "he": "הלבנדר מריח נעים."
+ },
+ "weed": {
+  "s": "Pull out each {weed}.",
+  "he": "עקור כל עשב שוטה."
+ },
+ "thistle": {
+  "s": "A {thistle} grows in the field.",
+  "he": "קמצן גדל בשדה."
+ },
+ "fern": {
+  "s": "A green {fern} grows in the shade.",
+  "he": "שרך ירוק גדל בצל."
+ },
+ "bamboo": {
+  "s": "The chair is made of {bamboo}.",
+  "he": "הכיסא עשוי במבוק."
+ },
+ "vine": {
+  "s": "The {vine} grows on the wall.",
+  "he": "הגפן גדלה על הקיר."
+ },
+ "ivy": {
+  "s": "{Ivy} covers the old wall.",
+  "he": "קיסוס מכסה את הקיר הישן."
+ },
+ "crop": {
+  "s": "This {crop} grows in the summer.",
+  "he": "היבול הזה גדל בקיץ."
+ },
+ "barley": {
+  "s": "The farmer grows {barley}.",
+  "he": "החקלאי מגדל שעורה."
+ },
+ "rye": {
+  "s": "He bought {rye} bread.",
+  "he": "הוא קנה לחם שיפון."
+ },
+ "rice field": {
+  "s": "The {rice field} is green.",
+  "he": "שדה האורז ירוק."
+ },
+ "plantation": {
+  "s": "The {plantation} grows bananas.",
+  "he": "המטע מגדל בננות."
+ },
+ "irrigation": {
+  "s": "{Irrigation} helps the crops.",
+  "he": "השקיה עוזרת ליבולים."
+ },
+ "compost": {
+  "s": "We make {compost} from leaves.",
+  "he": "אנחנו מכינים קומפוסט מעלים."
+ },
+ "scarecrow": {
+  "s": "The {scarecrow} stands in the field.",
+  "he": "הדחליל עומד בשדה."
+ },
+ "barn": {
+  "s": "The cows are in the {barn}.",
+  "he": "הפרות באסם."
+ },
+ "stable": {
+  "s": "The horse is in the {stable}.",
+  "he": "הסוס באורווה."
+ },
+ "shepherd": {
+  "s": "The {shepherd} watches the sheep.",
+  "he": "הרועה שומר על הצאן."
+ },
+ "prairie": {
+  "s": "The {prairie} is wide and flat.",
+  "he": "הערבה רחבה ושטוחה."
+ },
+ "savanna": {
+  "s": "Lions live in the {savanna}.",
+  "he": "אריות חיים בסוואנה."
+ },
+ "jungle": {
+  "s": "The {jungle} is thick and green.",
+  "he": "הג'ונגל עבות וירוק."
+ },
+ "tundra": {
+  "s": "The {tundra} is cold and flat.",
+  "he": "הטונדרה קרה ושטוחה."
+ },
+ "swamp": {
+  "s": "The {swamp} is full of frogs.",
+  "he": "הביצה מלאה צפרדעים."
+ },
+ "marsh": {
+  "s": "Birds live in the {marsh}.",
+  "he": "ציפורים חיות באדמת הביצה."
+ },
+ "wetland": {
+  "s": "The {wetland} is full of birds.",
+  "he": "אדמת הביצה מלאה ציפורים."
+ },
+ "oasis": {
+  "s": "We found an {oasis} in the desert.",
+  "he": "מצאנו נווה מדבר במדבר."
+ },
+ "plateau": {
+  "s": "The village is on a {plateau}.",
+  "he": "הכפר על מישור גבוה."
+ },
+ "ridge": {
+  "s": "We walked along the {ridge}.",
+  "he": "הלכנו לאורך הרכס."
+ },
+ "slope": {
+  "s": "The {slope} is steep.",
+  "he": "המדרון תלול."
+ },
+ "crater": {
+  "s": "There is a lake in the {crater}.",
+  "he": "יש אגם בלוע."
+ },
+ "glacier": {
+  "s": "The {glacier} is melting.",
+  "he": "הקרחון נמס."
+ },
+ "iceberg": {
+  "s": "The ship saw an {iceberg}.",
+  "he": "הספינה ראתה קרחון צף."
+ },
+ "landslide": {
+  "s": "A {landslide} closed the road.",
+  "he": "מפולת אדמה סגרה את הכביש."
+ },
+ "tsunami": {
+  "s": "A {tsunami} hit the coast.",
+  "he": "צונאמי פגע בחוף."
+ },
+ "hurricane": {
+  "s": "A {hurricane} is coming.",
+  "he": "הוריקן מתקרב."
+ },
+ "tornado": {
+  "s": "The {tornado} was very strong.",
+  "he": "הטורנדו היה חזק מאוד."
+ },
+ "cyclone": {
+  "s": "A {cyclone} hit the island.",
+  "he": "ציקלון פגע באי."
+ },
+ "monsoon": {
+  "s": "The {monsoon} brings heavy rain.",
+  "he": "המונסון מביא גשם כבד."
+ },
+ "blizzard": {
+  "s": "The {blizzard} closed the road.",
+  "he": "סופת השלגים סגרה את הכביש."
+ },
+ "heatwave": {
+  "s": "The {heatwave} lasted a week.",
+  "he": "גל החום נמשך שבוע."
+ },
+ "snowfall": {
+  "s": "The {snowfall} was heavy.",
+  "he": "השלג היה כבד."
+ },
+ "snowflake": {
+  "s": "Each {snowflake} is different.",
+  "he": "כל פתית שלג שונה."
+ },
+ "icicle": {
+  "s": "An {icicle} hangs from the roof.",
+  "he": "נטיף קרח תלוי מהגג."
+ },
+ "raindrop": {
+  "s": "A {raindrop} fell on my hand.",
+  "he": "טיפת גשם נפלה על ידי."
+ },
+ "downpour": {
+  "s": "We got wet in the {downpour}.",
+  "he": "נרטבנו בשיטפון הגשם."
+ },
+ "mist": {
+  "s": "There is {mist} over the lake.",
+  "he": "יש אד מעל האגם."
+ },
+ "haze": {
+  "s": "There is {haze} over the city.",
+  "he": "יש אובך מעל העיר."
+ },
+ "gale": {
+  "s": "A {gale} blew all night.",
+  "he": "סערה עזה נשבה כל הלילה."
+ },
+ "stormy": {
+  "s": "It was a {stormy} night.",
+  "he": "זה היה לילה סוער."
+ },
+ "windy": {
+  "s": "It is a {windy} day.",
+  "he": "זה יום סוחף רוח."
+ },
+ "foggy": {
+  "s": "It is {foggy} this morning.",
+  "he": "ערפילי הבוקר."
+ },
+ "freezing": {
+  "s": "It is {freezing} outside.",
+  "he": "קפוא בחוץ."
+ },
+ "chilly": {
+  "s": "The evening is {chilly}.",
+  "he": "הערב צונן."
+ },
+ "arid": {
+  "s": "The land is {arid}.",
+  "he": "האדמה צחיחה."
+ },
+ "fertile": {
+  "s": "The soil is {fertile}.",
+  "he": "האדמה פורה."
+ },
+ "barren": {
+  "s": "The land is {barren}.",
+  "he": "האדמה עקרה."
+ },
+ "natural": {
+  "s": "This juice is {natural}.",
+  "he": "המיץ הזה טבעי."
+ },
+ "artificial": {
+  "s": "The flowers are {artificial}.",
+  "he": "הפרחים מלאכותיים."
+ },
+ "renewable": {
+  "s": "Sun power is {renewable}.",
+  "he": "אנרגיית שמש היא מתחדשת."
+ },
+ "wind power": {
+  "s": "They use {wind power}.",
+  "he": "הם משתמשים בכוח רוח."
+ },
+ "recycle": {
+  "s": "We {recycle} paper.",
+  "he": "אנחנו ממחזרים נייר."
+ },
+ "recycling": {
+  "s": "{Recycling} saves energy.",
+  "he": "מיחזור חוסך אנרגיה."
+ },
+ "waste": {
+  "s": "Do not {waste} water.",
+  "he": "אל תבזבז מים."
+ },
+ "litter": {
+  "s": "Please do not leave {litter}.",
+  "he": "בבקשה אל תשאיר אשפה."
+ },
+ "pollute": {
+  "s": "Factories can {pollute} the river.",
+  "he": "מפעלים יכולים לזהם את הנהר."
+ },
+ "conservation": {
+  "s": "{Conservation} protects nature.",
+  "he": "שימור מגן על הטבע."
+ },
+ "reserve": {
+  "s": "This is a nature {reserve}.",
+  "he": "זו שמורת טבע."
+ },
+ "national park": {
+  "s": "We visited a {national park}.",
+  "he": "ביקרנו בפארק לאומי."
+ },
+ "sanctuary": {
+  "s": "The {sanctuary} protects birds.",
+  "he": "המקלט מגן על ציפורים."
+ },
+ "global warming": {
+  "s": "{Global warming} melts the ice.",
+  "he": "התחממות כדור הארץ ממיסה את הקרח."
+ },
+ "greenhouse effect": {
+  "s": "The {greenhouse effect} warms the earth.",
+  "he": "אפקט החממה מחמם את כדור הארץ."
+ },
+ "carbon": {
+  "s": "Cars release {carbon}.",
+  "he": "מכוניות פולטות פחמן."
+ },
+ "oxygen": {
+  "s": "Trees make {oxygen}.",
+  "he": "עצים מייצרים חמצן."
+ },
+ "nitrogen": {
+  "s": "The air has {nitrogen}.",
+  "he": "באוויר יש חנקן."
+ },
+ "hydrogen": {
+  "s": "{Hydrogen} is a light gas.",
+  "he": "מימן הוא גז קל."
+ },
+ "liquid": {
+  "s": "Water is a {liquid}.",
+  "he": "מים הם נוזל."
+ },
+ "solid": {
+  "s": "Ice is a {solid}.",
+  "he": "קרח הוא מוצק."
+ },
+ "mineral": {
+  "s": "Salt is a {mineral}.",
+  "he": "מלח הוא מינרל."
+ },
+ "crystal": {
+  "s": "The {crystal} shines in the sun.",
+  "he": "הגביש נוצץ בשמש."
+ },
+ "coal": {
+  "s": "They burn {coal} in the stove.",
+  "he": "הם שורפים פחם בתנור."
+ },
+ "clay": {
+  "s": "He made a pot from {clay}.",
+  "he": "הוא עשה סיר מחימר."
+ },
+ "gravel": {
+  "s": "The path is covered with {gravel}.",
+  "he": "השביל מכוסה בחצץ."
+ },
+ "boulder": {
+  "s": "A large {boulder} blocked the path.",
+  "he": "סלע גדול חסם את השביל."
+ },
+ "universe": {
+  "s": "The {universe} is huge.",
+  "he": "היקום עצום."
+ },
+ "solar system": {
+  "s": "The earth is in the {solar system}.",
+  "he": "כדור הארץ במערכת השמש."
+ },
+ "constellation": {
+  "s": "We saw a {constellation}.",
+  "he": "ראינו קבוצת כוכבים."
+ },
+ "meteor": {
+  "s": "A {meteor} crossed the sky.",
+  "he": "מטאור חצה את השמיים."
+ },
+ "asteroid": {
+  "s": "An {asteroid} passed the earth.",
+  "he": "אסטרואיד חלף ליד כדור הארץ."
+ },
+ "astronaut": {
+  "s": "The {astronaut} flew to space.",
+  "he": "האסטרונאוט טס לחלל."
+ },
+ "rocket": {
+  "s": "The {rocket} went up fast.",
+  "he": "הרקטה עלתה מהר."
+ },
+ "spaceship": {
+  "s": "The {spaceship} landed on the moon.",
+  "he": "החללית נחתה על הירח."
+ },
+ "full moon": {
+  "s": "There is a {full moon} tonight.",
+  "he": "יש ירח מלא הלילה."
+ },
+ "new moon": {
+  "s": "Tonight is a {new moon}.",
+  "he": "הלילה יש ירח חדש."
+ },
+ "crescent": {
+  "s": "The {crescent} was thin.",
+  "he": "הסהר היה דק."
+ },
+ "moonlight": {
+  "s": "The garden shone in the {moonlight}.",
+  "he": "הגינה זהרה באור ירח."
+ },
+ "sunlight": {
+  "s": "The room gets lots of {sunlight}.",
+  "he": "החדר מקבל הרבה אור שמש."
+ },
+ "starlight": {
+  "s": "We walked by {starlight}.",
+  "he": "הלכנו לאור כוכבים."
+ },
+ "darkness": {
+  "s": "He walked in the {darkness}.",
+  "he": "הוא הלך בחושך."
+ },
+ "lesson": {
+  "s": "The {lesson} starts at nine.",
+  "he": "השיעור מתחיל בתשע."
+ },
+ "teacher": {
+  "s": "The {teacher} is very kind.",
+  "he": "המורה אדיבה מאוד."
+ },
+ "book": {
+  "s": "I read a {book} every week.",
+  "he": "אני קורא ספר כל שבוע."
+ },
+ "notebook": {
+  "s": "Write it in your {notebook}.",
+  "he": "כתוב את זה במחברת שלך."
+ },
+ "pen": {
+  "s": "May I borrow your {pen}?",
+  "he": "אפשר להשאיל את העט שלך?"
+ },
+ "eraser": {
+  "s": "I need an {eraser}.",
+  "he": "אני צריך מחק."
+ },
+ "ruler": {
+  "s": "Draw a line with a {ruler}.",
+  "he": "צייר קו עם סרגל."
+ },
+ "page": {
+  "s": "Open the book to {page} ten.",
+  "he": "פתח את הספר בעמוד עשר."
+ },
+ "homework": {
+  "s": "Did you finish your {homework}?",
+  "he": "סיימת את שיעורי הבית?"
+ },
+ "exam": {
+  "s": "The {exam} is on Sunday.",
+  "he": "הבחינה ביום ראשון."
+ },
+ "question": {
+  "s": "I have a {question}.",
+  "he": "יש לי שאלה."
+ },
+ "subject": {
+  "s": "Math is my favorite {subject}.",
+  "he": "חשבון הוא המקצוע האהוב עליי."
+ },
+ "math": {
+  "s": "He is good at {math}.",
+  "he": "הוא טוב במתמטיקה."
+ },
+ "history": {
+  "s": "I love to study {history}.",
+  "he": "אני אוהב ללמוד היסטוריה."
+ },
+ "geography": {
+  "s": "We learn {geography} on Monday.",
+  "he": "אנחנו לומדים גאוגרפיה ביום שני."
+ },
+ "sentence": {
+  "s": "Write one {sentence}.",
+  "he": "כתוב משפט אחד."
+ },
+ "word": {
+  "s": "I do not know this {word}.",
+  "he": "אני לא מכיר את המילה הזאת."
+ },
+ "alphabet": {
+  "s": "The child learns the {alphabet}.",
+  "he": "הילד לומד את האלף־בית."
+ },
+ "spelling": {
+  "s": "His {spelling} is good.",
+  "he": "האיות שלו טוב."
+ },
+ "grammar": {
+  "s": "English {grammar} is not easy.",
+  "he": "הדקדוק האנגלי אינו קל."
+ },
+ "essay": {
+  "s": "Write an {essay} about your city.",
+  "he": "כתוב חיבור על העיר שלך."
+ },
+ "article": {
+  "s": "I read an {article} about birds.",
+  "he": "קראתי כתבה על ציפורים."
+ },
+ "lecture": {
+  "s": "The {lecture} was long.",
+  "he": "ההרצאה הייתה ארוכה."
+ },
+ "degree": {
+  "s": "He has a {degree} in math.",
+  "he": "יש לו תואר במתמטיקה."
+ },
+ "diploma": {
+  "s": "She got her {diploma} yesterday.",
+  "he": "היא קיבלה את התעודה אתמול."
+ },
+ "chalk": {
+  "s": "The teacher wrote with {chalk}.",
+  "he": "המורה כתב בגיר."
+ },
+ "desk": {
+  "s": "The student sat at his {desk}.",
+  "he": "התלמיד ישב ליד שולחן הכתיבה שלו."
+ },
+ "skill": {
+  "s": "Reading is an important {skill}.",
+  "he": "קריאה היא מיומנות חשובה."
+ },
+ "practice": {
+  "s": "You must {practice} every day.",
+  "he": "אתה חייב לתרגל כל יום."
+ },
+ "memory": {
+  "s": "He has a good {memory}.",
+  "he": "יש לו זיכרון טוב."
+ },
+ "correct": {
+  "s": "The answer is {correct}.",
+  "he": "התשובה נכונה."
+ },
+ "wrong": {
+  "s": "This answer is {wrong}.",
+  "he": "התשובה הזאת שגויה."
+ },
+ "false": {
+  "s": "The sentence is {false}.",
+  "he": "המשפט הזה שקר."
+ },
+ "fact": {
+  "s": "This is a {fact}.",
+  "he": "זו עובדה."
+ },
+ "idea": {
+  "s": "That is a good {idea}.",
+  "he": "זה רעיון טוב."
+ },
+ "research": {
+  "s": "They do {research} on plants.",
+  "he": "הם עושים חקר על צמחים."
+ },
+ "curriculum": {
+  "s": "The {curriculum} includes math.",
+  "he": "תוכנית הלימודים כוללת חשבון."
+ },
+ "semester": {
+  "s": "The {semester} ends in June.",
+  "he": "הסמסטר מסתיים ביוני."
+ },
+ "scholarship": {
+  "s": "He won a {scholarship}.",
+  "he": "הוא זכה במלגה."
+ },
+ "test": {
+  "s": "We have a {test} tomorrow.",
+  "he": "יש לנו מבחן מחר."
+ },
+ "translation": {
+  "s": "The {translation} is good.",
+  "he": "התרגום טוב."
+ },
+ "pronunciation": {
+  "s": "Her {pronunciation} is clear.",
+  "he": "ההגייה שלה ברורה."
+ },
+ "opposite": {
+  "s": "Cold is the {opposite} of hot.",
+  "he": "קר הוא ההפך מחם."
+ },
+ "punctuation": {
+  "s": "Check the {punctuation} in your essay.",
+  "he": "בדוק את הפיסוק בחיבור שלך."
+ },
+ "comma": {
+  "s": "Put a {comma} here.",
+  "he": "שים כאן פסיק."
+ },
+ "title": {
+  "s": "The book has a long {title}.",
+  "he": "לספר יש כותרת ארוכה."
+ },
+ "author": {
+  "s": "The {author} wrote ten books.",
+  "he": "המחבר כתב עשרה ספרים."
+ },
+ "notes": {
+  "s": "I take {notes} in class.",
+  "he": "אני רושם רשימות בכיתה."
+ },
+ "kindergarten": {
+  "s": "The child goes to {kindergarten}.",
+  "he": "הילד הולך לגן ילדים."
+ },
+ "nursery school": {
+  "s": "The baby is in {nursery school}.",
+  "he": "התינוק במעון."
+ },
+ "preschool": {
+  "s": "He is in {preschool}.",
+  "he": "הוא בגן טרום חובה."
+ },
+ "primary school": {
+  "s": "My son is in {primary school}.",
+  "he": "הבן שלי בבית ספר יסודי."
+ },
+ "elementary school": {
+  "s": "She teaches in an {elementary school}.",
+  "he": "היא מלמדת בבית ספר יסודי."
+ },
+ "secondary school": {
+  "s": "He goes to {secondary school}.",
+  "he": "הוא הולך לבית ספר תיכון."
+ },
+ "high school": {
+  "s": "She finished {high school}.",
+  "he": "היא סיימה תיכון."
+ },
+ "campus": {
+  "s": "The {campus} is very large.",
+  "he": "הקמפוס גדול מאוד."
+ },
+ "dormitory": {
+  "s": "The students live in a {dormitory}.",
+  "he": "הסטודנטים גרים במעונות."
+ },
+ "professor": {
+  "s": "The {professor} gave a talk.",
+  "he": "הפרופסור נתן הרצאה."
+ },
+ "lecturer": {
+  "s": "The {lecturer} spoke clearly.",
+  "he": "המרצה דיבר בבהירות."
+ },
+ "tutor": {
+  "s": "He has a {tutor} for math.",
+  "he": "יש לו מורה פרטי לחשבון."
+ },
+ "headmaster": {
+  "s": "The {headmaster} spoke to the children.",
+  "he": "מנהל בית הספר דיבר עם הילדים."
+ },
+ "freshman": {
+  "s": "He is a {freshman}.",
+  "he": "הוא סטודנט שנה א'."
+ },
+ "graduation": {
+  "s": "The {graduation} is in June.",
+  "he": "סיום הלימודים ביוני."
+ },
+ "undergraduate": {
+  "s": "She is an {undergraduate}.",
+  "he": "היא סטודנטית לתואר ראשון."
+ },
+ "postgraduate": {
+  "s": "He started a {postgraduate} course.",
+  "he": "הוא התחיל קורס לתואר מתקדם."
+ },
+ "master": {
+  "s": "He is studying for a {master} degree.",
+  "he": "הוא לומד לתואר שני."
+ },
+ "doctorate": {
+  "s": "She earned a {doctorate}.",
+  "he": "היא קיבלה דוקטורט."
+ },
+ "dissertation": {
+  "s": "He wrote a long {dissertation}.",
+  "he": "הוא כתב עבודת דוקטורט ארוכה."
+ },
+ "assignment": {
+  "s": "The {assignment} is due on Friday.",
+  "he": "המשימה להגשה ביום שישי."
+ },
+ "quiz": {
+  "s": "We had a short {quiz}.",
+  "he": "היה לנו חידון קצר."
+ },
+ "final exam": {
+  "s": "The {final exam} is in June.",
+  "he": "בחינת הגמר ביוני."
+ },
+ "retake": {
+  "s": "He must {retake} the test.",
+  "he": "הוא חייב לחזור על המבחן."
+ },
+ "score": {
+  "s": "His {score} was very high.",
+  "he": "הציון שלו היה גבוה מאוד."
+ },
+ "report card": {
+  "s": "I got my {report card}.",
+  "he": "קיבלתי את התעודה."
+ },
+ "attendance": {
+  "s": "{Attendance} is important.",
+  "he": "נוכחות חשובה."
+ },
+ "absent": {
+  "s": "Dan was {absent} today.",
+  "he": "דן נעדר היום."
+ },
+ "recess": {
+  "s": "The children play at {recess}.",
+  "he": "הילדים משחקים בהפסקה."
+ },
+ "textbook": {
+  "s": "Open your {textbook}.",
+  "he": "פתח את ספר הלימוד שלך."
+ },
+ "workbook": {
+  "s": "Do page five in the {workbook}.",
+  "he": "עשה את עמוד חמש בחוברת העבודה."
+ },
+ "encyclopedia": {
+  "s": "Look it up in the {encyclopedia}.",
+  "he": "חפש את זה באנציקלופדיה."
+ },
+ "glossary": {
+  "s": "The book has a {glossary}.",
+  "he": "בספר יש מילון מונחים."
+ },
+ "bookmark": {
+  "s": "Put a {bookmark} in the book.",
+  "he": "שים סימנייה בספר."
+ },
+ "library card": {
+  "s": "I need a {library card}.",
+  "he": "אני צריך כרטיס ספרייה."
+ },
+ "librarian": {
+  "s": "The {librarian} helped me.",
+  "he": "הספרנית עזרה לי."
+ },
+ "overdue": {
+  "s": "The book is {overdue}.",
+  "he": "הספר באיחור."
+ },
+ "school bag": {
+  "s": "His {school bag} is heavy.",
+  "he": "הילקוט שלו כבד."
+ },
+ "pencil case": {
+  "s": "My pen is in the {pencil case}.",
+  "he": "העט שלי בקלמר."
+ },
+ "marker": {
+  "s": "Write it with a {marker}.",
+  "he": "כתוב את זה בטוש."
+ },
+ "highlighter": {
+  "s": "Use a {highlighter} for the key words.",
+  "he": "השתמש במדגיש למילות המפתח."
+ },
+ "crayon": {
+  "s": "The child has a red {crayon}.",
+  "he": "לילד יש צבע שעווה אדום."
+ },
+ "glue stick": {
+  "s": "Use a {glue stick} for the paper.",
+  "he": "השתמש בדבק סטיק לנייר."
+ },
+ "blackboard": {
+  "s": "The teacher wrote on the {blackboard}.",
+  "he": "המורה כתב על הלוח השחור."
+ },
+ "whiteboard": {
+  "s": "Write it on the {whiteboard}.",
+  "he": "כתוב את זה על הלוח המחיק."
+ },
+ "microscope": {
+  "s": "We looked through a {microscope}.",
+  "he": "הסתכלנו דרך מיקרוסקופ."
+ },
+ "laboratory": {
+  "s": "The {laboratory} is in the basement.",
+  "he": "המעבדה במרתף."
+ },
+ "experiment": {
+  "s": "We did an {experiment} in class.",
+  "he": "עשינו ניסוי בכיתה."
+ },
+ "physics": {
+  "s": "He studies {physics}.",
+  "he": "הוא לומד פיזיקה."
+ },
+ "biology": {
+  "s": "She loves {biology}.",
+  "he": "היא אוהבת ביולוגיה."
+ },
+ "geometry": {
+  "s": "We drew shapes in {geometry}.",
+  "he": "ציירנו צורות בגאומטריה."
+ },
+ "arithmetic": {
+  "s": "The child learns {arithmetic}.",
+  "he": "הילד לומד חשבון."
+ },
+ "literature": {
+  "s": "She reads {literature}.",
+  "he": "היא קוראת ספרות."
+ },
+ "psychology": {
+  "s": "He studies {psychology}.",
+  "he": "הוא לומד פסיכולוגיה."
+ },
+ "sociology": {
+  "s": "She studies {sociology}.",
+  "he": "היא לומדת סוציולוגיה."
+ },
+ "politics": {
+  "s": "He is interested in {politics}.",
+  "he": "הוא מתעניין בפוליטיקה."
+ },
+ "law": {
+  "s": "She studies {law}.",
+  "he": "היא לומדת משפטים."
+ },
+ "engineering": {
+  "s": "He studies {engineering}.",
+  "he": "הוא לומד הנדסה."
+ },
+ "art": {
+  "s": "We have {art} on Tuesday.",
+  "he": "יש לנו אמנות ביום שלישי."
+ },
+ "drawing": {
+  "s": "The {drawing} is beautiful.",
+  "he": "הציור יפה."
+ },
+ "physical education": {
+  "s": "We play ball in {physical education}.",
+  "he": "אנחנו משחקים בכדור בחינוך גופני."
+ },
+ "foreign language": {
+  "s": "French is a {foreign language}.",
+  "he": "צרפתית היא שפה זרה."
+ },
+ "native language": {
+  "s": "Hebrew is my {native language}.",
+  "he": "עברית היא שפת האם שלי."
+ },
+ "mother tongue": {
+  "s": "My {mother tongue} is Hebrew.",
+  "he": "שפת האם שלי היא עברית."
+ },
+ "bilingual": {
+  "s": "She is {bilingual}.",
+  "he": "היא דו לשונית."
+ },
+ "fluent": {
+  "s": "He is {fluent} in English.",
+  "he": "הוא שוטף באנגלית."
+ },
+ "fluency": {
+  "s": "His {fluency} is impressive.",
+  "he": "השטף שלו מרשים."
+ },
+ "pronounce": {
+  "s": "How do you {pronounce} this word?",
+  "he": "איך מבטאים את המילה הזאת?"
+ },
+ "spell": {
+  "s": "Can you {spell} your name?",
+  "he": "אתה יכול לאיית את שמך?"
+ },
+ "dialect": {
+  "s": "He speaks a local {dialect}.",
+  "he": "הוא מדבר בניב מקומי."
+ },
+ "slang": {
+  "s": "Do not use {slang} in an essay.",
+  "he": "אל תשתמש בסלנג בחיבור."
+ },
+ "idiom": {
+  "s": "This {idiom} is hard to translate.",
+  "he": "הניב הזה קשה לתרגום."
+ },
+ "phrase": {
+  "s": "Learn this {phrase}.",
+  "he": "למד את הביטוי הזה."
+ },
+ "noun": {
+  "s": "\"Table\" is a {noun}.",
+  "he": "\"שולחן\" הוא שם עצם."
+ },
+ "adjective": {
+  "s": "\"Big\" is an {adjective}.",
+  "he": "\"גדול\" הוא שם תואר."
+ },
+ "adverb": {
+  "s": "\"Quickly\" is an {adverb}.",
+  "he": "\"מהר\" הוא תואר הפועל."
+ },
+ "pronoun": {
+  "s": "\"He\" is a {pronoun}.",
+  "he": "\"הוא\" הוא כינוי גוף."
+ },
+ "conjunction": {
+  "s": "\"And\" is a {conjunction}.",
+  "he": "\"ו\" היא מילת חיבור."
+ },
+ "tense": {
+  "s": "Which {tense} is this?",
+  "he": "איזה זמן דקדוקי זה?"
+ },
+ "past tense": {
+  "s": "Use the {past tense}.",
+  "he": "השתמש בזמן עבר."
+ },
+ "present tense": {
+  "s": "This is the {present tense}.",
+  "he": "זה זמן הווה."
+ },
+ "future tense": {
+  "s": "Write it in the {future tense}.",
+  "he": "כתוב את זה בזמן עתיד."
+ },
+ "plural": {
+  "s": "The {plural} of \"child\" is \"children\".",
+  "he": "הרבים של \"ילד\" הוא \"ילדים\"."
+ },
+ "capital letter": {
+  "s": "Start with a {capital letter}.",
+  "he": "התחל באות גדולה."
+ },
+ "small letter": {
+  "s": "Write it with a {small letter}.",
+  "he": "כתוב את זה באות קטנה."
+ },
+ "vowel": {
+  "s": "\"A\" is a {vowel}.",
+  "he": "\"A\" היא תנועה."
+ },
+ "consonant": {
+  "s": "\"B\" is a {consonant}.",
+  "he": "\"B\" הוא עיצור."
+ },
+ "full stop": {
+  "s": "Put a {full stop} at the end.",
+  "he": "שים נקודה בסוף."
+ },
+ "question mark": {
+  "s": "End with a {question mark}.",
+  "he": "סיים בסימן שאלה."
+ },
+ "exclamation mark": {
+  "s": "Add an {exclamation mark}.",
+  "he": "הוסף סימן קריאה."
+ },
+ "colon": {
+  "s": "Write a {colon} here.",
+  "he": "כתוב כאן נקודתיים."
+ },
+ "semicolon": {
+  "s": "Use a {semicolon} here.",
+  "he": "השתמש כאן בנקודה ופסיק."
+ },
+ "quotation marks": {
+  "s": "Put it in {quotation marks}.",
+  "he": "שים את זה במירכאות."
+ },
+ "hyphen": {
+  "s": "Write a {hyphen} here.",
+  "he": "כתוב כאן מקף."
+ },
+ "dash": {
+  "s": "Use a {dash} here.",
+  "he": "השתמש כאן במקף ארוך."
+ },
+ "bracket": {
+  "s": "Close the {bracket}.",
+  "he": "סגור את הסוגר."
+ },
+ "attention": {
+  "s": "Pay {attention} to the teacher.",
+  "he": "שים לב למורה."
+ },
+ "distraction": {
+  "s": "Noise is a {distraction}.",
+  "he": "רעש הוא הסחת דעת."
+ },
+ "gifted": {
+  "s": "She is a {gifted} child.",
+  "he": "היא ילדה מחוננת."
+ },
+ "intelligent": {
+  "s": "He is an {intelligent} boy.",
+  "he": "הוא ילד נבון."
+ },
+ "brilliant": {
+  "s": "That is a {brilliant} idea.",
+  "he": "זה רעיון מבריק."
+ },
+ "slow": {
+  "s": "The bus is {slow}.",
+  "he": "האוטובוס איטי."
+ },
+ "quick": {
+  "s": "He is a {quick} learner.",
+  "he": "הוא לומד מהיר."
+ },
+ "hardworking": {
+  "s": "She is a {hardworking} student.",
+  "he": "היא תלמידה חרוצה."
+ },
+ "creative": {
+  "s": "He is very {creative}.",
+  "he": "הוא יצירתי מאוד."
+ },
+ "imagination": {
+  "s": "The child has a big {imagination}.",
+  "he": "לילד יש דמיון גדול."
+ },
+ "reasoning": {
+  "s": "His {reasoning} is clear.",
+  "he": "הנימוק שלו ברור."
+ },
+ "argument": {
+  "s": "Her {argument} was strong.",
+  "he": "הטיעון שלה היה חזק."
+ },
+ "proof": {
+  "s": "I need {proof}.",
+  "he": "אני צריך הוכחה."
+ },
+ "hypothesis": {
+  "s": "The {hypothesis} was wrong.",
+  "he": "ההשערה הייתה שגויה."
+ },
+ "lesson plan": {
+  "s": "The teacher wrote a {lesson plan}.",
+  "he": "המורה כתבה תוכנית שיעור."
+ },
+ "tutorial": {
+  "s": "I watched a short {tutorial}.",
+  "he": "צפיתי בהדרכה קצרה."
+ },
+ "online course": {
+  "s": "He is taking an {online course}.",
+  "he": "הוא לומד בקורס מקוון."
+ },
+ "distance learning": {
+  "s": "{Distance learning} is flexible.",
+  "he": "למידה מרחוק גמישה."
+ },
+ "self-study": {
+  "s": "{Self-study} takes discipline.",
+  "he": "לימוד עצמי דורש משמעת."
+ },
+ "across": {
+  "s": "The shop is {across} the street.",
+  "he": "החנות מעבר לרחוב."
+ },
+ "act": {
+  "s": "We must {act} now.",
+  "he": "אנחנו חייבים לפעול עכשיו."
+ },
+ "clear": {
+  "s": "The water is {clear}.",
+  "he": "המים צלולים."
+ },
+ "common": {
+  "s": "This name is {common}.",
+  "he": "השם הזה נפוץ."
+ },
+ "consider": {
+  "s": "Please {consider} my offer.",
+  "he": "בבקשה שקול את ההצעה שלי."
+ },
+ "different": {
+  "s": "This one is {different}.",
+  "he": "זה שונה."
+ },
+ "enough": {
+  "s": "We have {enough} bread.",
+  "he": "יש לנו מספיק לחם."
+ },
+ "mean": {
+  "s": "What does this word {mean}?",
+  "he": "מה המילה הזאת מתכוונת?"
+ },
+ "seem": {
+  "s": "You {seem} tired today.",
+  "he": "אתה נראה עייף היום."
+ },
+ "after": {
+  "s": "Call me {after} lunch.",
+  "he": "התקשר אליי אחרי ארוחת הצהריים."
+ },
+ "again": {
+  "s": "Please say it {again}.",
+  "he": "בבקשה אמור את זה שוב."
+ },
+ "against": {
+  "s": "We play {against} them.",
+  "he": "אנחנו משחקים נגדם."
+ },
+ "ago": {
+  "s": "He left an hour {ago}.",
+  "he": "הוא עזב לפני שעה."
+ },
+ "all": {
+  "s": "{All} the children came.",
+  "he": "כל הילדים באו."
+ },
+ "also": {
+  "s": "I {also} like tea.",
+  "he": "גם אני אוהב תה."
+ },
+ "although": {
+  "s": "{Although} it rained, we went out.",
+  "he": "למרות שירד גשם, יצאנו."
+ },
+ "among": {
+  "s": "He sat {among} his friends.",
+  "he": "הוא ישב בין חבריו."
+ },
+ "any": {
+  "s": "Do you have {any} water?",
+  "he": "יש לך מים כלשהם?"
+ },
+ "around": {
+  "s": "They walked {around} the lake.",
+  "he": "הם הלכו סביב האגם."
+ },
+ "away": {
+  "s": "The school is far {away}.",
+  "he": "בית הספר רחוק."
+ },
+ "because": {
+  "s": "I stayed home {because} it rained.",
+  "he": "נשארתי בבית כי ירד גשם."
+ },
+ "before": {
+  "s": "Wash your hands {before} dinner.",
+  "he": "רחץ ידיים לפני ארוחת הערב."
+ },
+ "behind": {
+  "s": "The cat is {behind} the door.",
+  "he": "החתול מאחורי הדלת."
+ },
+ "below": {
+  "s": "The water is {below} the bridge.",
+  "he": "המים מתחת לגשר."
+ },
+ "beside": {
+  "s": "Sit {beside} me.",
+  "he": "שב לצדי."
+ },
+ "between": {
+  "s": "The shop is {between} two banks.",
+  "he": "החנות בין שני בנקים."
+ },
+ "both": {
+  "s": "{Both} boys came.",
+  "he": "שני הבנים באו."
+ },
+ "but": {
+  "s": "I like tea {but} not coffee.",
+  "he": "אני אוהב תה אבל לא קפה."
+ },
+ "can": {
+  "s": "I {can} swim.",
+  "he": "אני יכול לשחות."
+ },
+ "during": {
+  "s": "He slept {during} the trip.",
+  "he": "הוא ישן במהלך הנסיעה."
+ },
+ "each": {
+  "s": "{Each} child has a book.",
+  "he": "לכל ילד יש ספר."
+ },
+ "else": {
+  "s": "What {else} do you need?",
+  "he": "מה עוד אתה צריך?"
+ },
+ "even": {
+  "s": "He did not {even} say hello.",
+  "he": "הוא אפילו לא אמר שלום."
+ },
+ "every": {
+  "s": "I walk {every} morning.",
+  "he": "אני הולך כל בוקר."
+ },
+ "except": {
+  "s": "Everyone came {except} Dan.",
+  "he": "כולם באו חוץ מדן."
+ },
+ "far": {
+  "s": "The park is not {far}.",
+  "he": "הפארק לא רחוק."
+ },
+ "few": {
+  "s": "{Few} people came.",
+  "he": "מעט אנשים באו."
+ },
+ "here": {
+  "s": "Come {here}, please.",
+  "he": "בוא לכאן, בבקשה."
+ },
+ "however": {
+  "s": "{However}, I do not agree.",
+  "he": "אולם, אני לא מסכים."
+ },
+ "if": {
+  "s": "{If} it rains, we stay home.",
+  "he": "אם ירד גשם, נישאר בבית."
+ },
+ "inside": {
+  "s": "The cat is {inside} the house.",
+  "he": "החתול בתוך הבית."
+ },
+ "just": {
+  "s": "I {just} arrived.",
+  "he": "הרגע הגעתי."
+ },
+ "less": {
+  "s": "I want {less} sugar.",
+  "he": "אני רוצה פחות סוכר."
+ },
+ "many": {
+  "s": "{Many} people came.",
+  "he": "אנשים רבים באו."
+ },
+ "more": {
+  "s": "Please give me {more} water.",
+  "he": "בבקשה תן לי עוד מים."
+ },
+ "most": {
+  "s": "{Most} of the children are here.",
+  "he": "רוב הילדים כאן."
+ },
+ "much": {
+  "s": "I do not have {much} time.",
+  "he": "אין לי הרבה זמן."
+ },
+ "must": {
+  "s": "You {must} be careful.",
+  "he": "אתה חייב להיזהר."
+ },
+ "near": {
+  "s": "The school is {near} my home.",
+  "he": "בית הספר קרוב לבית שלי."
+ },
+ "next": {
+  "s": "See you {next} week.",
+  "he": "נתראה בשבוע הבא."
+ },
+ "nothing": {
+  "s": "There is {nothing} in the box.",
+  "he": "אין שום דבר בקופסה."
+ },
+ "once": {
+  "s": "I visited the museum {once}.",
+  "he": "ביקרתי במוזיאון פעם אחת."
+ },
+ "only": {
+  "s": "He is the {only} child.",
+  "he": "הוא הילד היחיד."
+ },
+ "other": {
+  "s": "Give me the {other} book.",
+  "he": "תן לי את הספר השני."
+ },
+ "outside": {
+  "s": "The kids are {outside}.",
+  "he": "הילדים בחוץ."
+ },
+ "over": {
+  "s": "The plane flew {over} the city.",
+  "he": "המטוס עף מעל העיר."
+ },
+ "perhaps": {
+  "s": "{Perhaps} he is at home.",
+  "he": "אולי הוא בבית."
+ },
+ "please": {
+  "s": "Sit down, {please}.",
+  "he": "שב, בבקשה."
+ },
+ "quite": {
+  "s": "It is {quite} cold today.",
+  "he": "די קר היום."
+ },
+ "really": {
+  "s": "I {really} like this song.",
+  "he": "אני באמת אוהב את השיר הזה."
+ },
+ "same": {
+  "s": "We have the {same} bag.",
+  "he": "יש לנו אותו תיק."
+ },
+ "so": {
+  "s": "It was cold, {so} I wore a coat.",
+  "he": "היה קר, אז לבשתי מעיל."
+ },
+ "some": {
+  "s": "I would like {some} tea.",
+  "he": "הייתי רוצה קצת תה."
+ },
+ "something": {
+  "s": "I need {something} to drink.",
+  "he": "אני צריך משהו לשתות."
+ },
+ "somewhere": {
+  "s": "Let us go {somewhere} quiet.",
+  "he": "בוא נלך לאנשהו שקט."
+ },
+ "then": {
+  "s": "First eat, {then} play.",
+  "he": "קודם תאכל, אחר כך תשחק."
+ },
+ "there": {
+  "s": "Put the box over {there}.",
+  "he": "שים את הקופסה שם."
+ },
+ "therefore": {
+  "s": "It rained, {therefore} we stayed in.",
+  "he": "ירד גשם, לכן נשארנו בבית."
+ },
+ "though": {
+  "s": "{Though} it was late, he came.",
+  "he": "אף שהיה מאוחר, הוא בא."
+ },
+ "through": {
+  "s": "We walked {through} the park.",
+  "he": "הלכנו דרך הפארק."
+ },
+ "together": {
+  "s": "We study {together}.",
+  "he": "אנחנו לומדים ביחד."
+ },
+ "toward": {
+  "s": "He ran {toward} the gate.",
+  "he": "הוא רץ לכיוון השער."
+ },
+ "under": {
+  "s": "The cat is {under} the table.",
+  "he": "החתול מתחת לשולחן."
+ },
+ "until": {
+  "s": "Wait here {until} I come back.",
+  "he": "חכה כאן עד שאחזור."
+ },
+ "up": {
+  "s": "Please stand {up}.",
+  "he": "בבקשה קום."
+ },
+ "very": {
+  "s": "The soup is {very} hot.",
+  "he": "המרק חם מאוד."
+ },
+ "when": {
+  "s": "{When} will you come?",
+  "he": "מתי תבוא?"
+ },
+ "where": {
+  "s": "{Where} is my bag?",
+  "he": "איפה התיק שלי?"
+ },
+ "while": {
+  "s": "I read {while} he cooks.",
+  "he": "אני קורא בזמן שהוא מבשל."
+ },
+ "who": {
+  "s": "{Who} is at the door?",
+  "he": "מי בדלת?"
+ },
+ "why": {
+  "s": "{Why} are you late?",
+  "he": "למה אתה מאחר?"
+ },
+ "with": {
+  "s": "I came {with} my brother.",
+  "he": "באתי עם אחי."
+ },
+ "without": {
+  "s": "Do not go {without} a coat.",
+  "he": "אל תלך בלי מעיל."
+ },
+ "yes": {
+  "s": "{Yes}, I will come.",
+  "he": "כן, אבוא."
+ },
+ "everyone": {
+  "s": "{Everyone} is here.",
+  "he": "כולם כאן."
+ },
+ "anything": {
+  "s": "Do you need {anything}?",
+  "he": "אתה צריך משהו?"
+ },
+ "nobody": {
+  "s": "{Nobody} was at home.",
+  "he": "אף אחד לא היה בבית."
+ },
+ "everywhere": {
+  "s": "I looked {everywhere} for it.",
+  "he": "חיפשתי את זה בכל מקום."
+ },
+ "maybe": {
+  "s": "{Maybe} it will rain.",
+  "he": "אולי ירד גשם."
+ },
+ "unless": {
+  "s": "We will go {unless} it rains.",
+  "he": "נלך אלא אם ירד גשם."
+ },
+ "whether": {
+  "s": "I do not know {whether} he will come.",
+  "he": "אני לא יודע אם הוא יבוא."
+ },
+ "whenever": {
+  "s": "Call me {whenever} you want.",
+  "he": "התקשר אליי בכל פעם שתרצה."
+ },
+ "whatever": {
+  "s": "Take {whatever} you need.",
+  "he": "קח כל מה שאתה צריך."
+ },
+ "whoever": {
+  "s": "{Whoever} comes first gets a seat.",
+  "he": "כל מי שיבוא ראשון יקבל מקום."
+ },
+ "either": {
+  "s": "You can take {either} one.",
+  "he": "אתה יכול לקחת כל אחד משניים."
+ },
+ "neither": {
+  "s": "{Neither} one is mine.",
+  "he": "אף אחד משניים אינו שלי."
+ },
+ "several": {
+  "s": "{Several} people came.",
+  "he": "כמה אנשים באו."
+ },
+ "plenty": {
+  "s": "We have {plenty} of time.",
+  "he": "יש לנו שפע זמן."
+ },
+ "nearly": {
+  "s": "We are {nearly} there.",
+  "he": "אנחנו כמעט שם."
+ },
+ "hardly": {
+  "s": "I can {hardly} hear you.",
+  "he": "אני כמעט לא שומע אותך."
+ },
+ "ever": {
+  "s": "Have you {ever} been there?",
+  "he": "היית אי פעם שם?"
+ },
+ "besides": {
+  "s": "{Besides}, it is too late.",
+  "he": "חוץ מזה, מאוחר מדי."
+ },
+ "beyond": {
+  "s": "The village is {beyond} the hill.",
+  "he": "הכפר מעבר לגבעה."
+ },
+ "within": {
+  "s": "It is {within} reach.",
+  "he": "זה בהישג יד."
+ },
+ "onto": {
+  "s": "The cat jumped {onto} the table.",
+  "he": "החתול קפץ על השולחן."
+ },
+ "along": {
+  "s": "We walked {along} the river.",
+  "he": "הלכנו לאורך הנהר."
+ },
+ "beneath": {
+  "s": "The key is {beneath} the mat.",
+  "he": "המפתח מתחת לשטיחון."
+ },
+ "despite": {
+  "s": "We went out {despite} the rain.",
+  "he": "יצאנו למרות הגשם."
+ },
+ "unlike": {
+  "s": "{Unlike} me, he likes fish.",
+  "he": "בשונה ממני, הוא אוהב דגים."
+ },
+ "like": {
+  "s": "He runs {like} the wind.",
+  "he": "הוא רץ כמו הרוח."
+ },
+ "such": {
+  "s": "It was {such} a good day.",
+  "he": "זה היה יום כזה טוב."
+ },
+ "rather": {
+  "s": "It is {rather} cold today.",
+  "he": "קר למדי היום."
+ },
+ "anyway": {
+  "s": "{Anyway}, let us start.",
+  "he": "בכל מקרה, בוא נתחיל."
+ },
+ "otherwise": {
+  "s": "Hurry, {otherwise} we will be late.",
+  "he": "תמהר, אחרת נאחר."
+ },
+ "moreover": {
+  "s": "{Moreover}, the price is low.",
+  "he": "יתרה מזאת, המחיר נמוך."
+ },
+ "nevertheless": {
+  "s": "{Nevertheless}, we went on.",
+  "he": "עם זאת, המשכנו."
+ },
+ "thus": {
+  "s": "{Thus}, the work is done.",
+  "he": "כך, העבודה גמורה."
+ },
+ "hence": {
+  "s": "The road is closed, {hence} the delay.",
+  "he": "הכביש סגור, מכאן העיכוב."
+ },
+ "indeed": {
+  "s": "It was {indeed} a nice day.",
+  "he": "זה אכן היה יום נעים."
+ },
+ "certainly": {
+  "s": "I will {certainly} come.",
+  "he": "אבוא בהחלט."
+ },
+ "probably": {
+  "s": "He will {probably} be late.",
+  "he": "הוא כנראה יאחר."
+ },
+ "actually": {
+  "s": "{Actually}, I like it.",
+  "he": "בעצם, אני אוהב את זה."
+ },
+ "basically": {
+  "s": "{Basically}, it is easy.",
+  "he": "בעיקרון, זה קל."
+ },
+ "especially": {
+  "s": "I like fruit, {especially} apples.",
+  "he": "אני אוהב פירות, במיוחד תפוחים."
+ },
+ "exactly": {
+  "s": "That is {exactly} right.",
+  "he": "זה בדיוק נכון."
+ },
+ "simply": {
+  "s": "It is {simply} wonderful.",
+  "he": "זה פשוט נפלא."
+ },
+ "mostly": {
+  "s": "We stay home {mostly}.",
+  "he": "אנחנו נשארים בבית בעיקר."
+ },
+ "completely": {
+  "s": "I {completely} agree.",
+  "he": "אני מסכים לגמרי."
+ },
+ "extremely": {
+  "s": "The soup is {extremely} hot.",
+  "he": "המרק חם במיוחד."
+ },
+ "slightly": {
+  "s": "It is {slightly} cold.",
+  "he": "קצת קר."
+ },
+ "fairly": {
+  "s": "The room is {fairly} big.",
+  "he": "החדר גדול למדי."
+ },
+ "absolutely": {
+  "s": "You are {absolutely} right.",
+  "he": "אתה צודק בהחלט."
+ },
+ "apparently": {
+  "s": "{Apparently}, he left early.",
+  "he": "לכאורה, הוא עזב מוקדם."
+ },
+ "obviously": {
+  "s": "{Obviously}, he is tired.",
+  "he": "ברור שהוא עייף."
+ },
+ "honestly": {
+  "s": "{Honestly}, I do not know.",
+  "he": "בכנות, אני לא יודע."
+ },
+ "luckily": {
+  "s": "{Luckily}, nobody was hurt.",
+  "he": "למרבה המזל, אף אחד לא נפגע."
+ },
+ "unfortunately": {
+  "s": "{Unfortunately}, we are late.",
+  "he": "למרבה הצער, אנחנו מאחרים."
+ },
+ "fortunately": {
+  "s": "{Fortunately}, the shop was open.",
+  "he": "למרבה המזל, החנות הייתה פתוחה."
+ },
+ "let": {
+  "s": "Please {let} me help.",
+  "he": "בבקשה תן לי לעזור."
+ },
+ "get": {
+  "s": "I will {get} some water.",
+  "he": "אקבל קצת מים."
+ },
+ "come": {
+  "s": "Please {come} here.",
+  "he": "בבקשה בוא לכאן."
+ },
+ "make": {
+  "s": "I will {make} some tea.",
+  "he": "אכין קצת תה."
+ },
+ "do": {
+  "s": "What do you {do} every day?",
+  "he": "מה אתה עושה כל יום?"
+ },
+ "have": {
+  "s": "I {have} a new bike.",
+  "he": "יש לי אופניים חדשים."
+ },
+ "be": {
+  "s": "Please {be} on time.",
+  "he": "בבקשה היה בזמן."
+ },
+ "look": {
+  "s": "Please {look} at the board.",
+  "he": "בבקשה הסתכל בלוח."
+ },
+ "stay": {
+  "s": "Please {stay} here.",
+  "he": "בבקשה הישאר כאן."
+ },
+ "live": {
+  "s": "We {live} in a small town.",
+  "he": "אנחנו חיים בעיירה קטנה."
+ },
+ "die": {
+  "s": "Flowers {die} without water.",
+  "he": "פרחים מתים בלי מים."
+ },
+ "pass": {
+  "s": "You will {pass} the test.",
+  "he": "תעבור את המבחן."
+ },
+ "lie": {
+  "s": "Please {lie} down.",
+  "he": "בבקשה שכב."
+ },
+ "lay": {
+  "s": "Please {lay} the book on the table.",
+  "he": "בבקשה הנח את הספר על השולחן."
+ },
+ "road": {
+  "s": "The {road} is long.",
+  "he": "הכביש ארוך."
+ },
+ "building": {
+  "s": "The {building} is very tall.",
+  "he": "הבניין גבוה מאוד."
+ },
+ "corner": {
+  "s": "Turn at the {corner}.",
+  "he": "פנה בפינה."
+ },
+ "sidewalk": {
+  "s": "Walk on the {sidewalk}.",
+  "he": "לך על המדרכה."
+ },
+ "square": {
+  "s": "The fountain is in the {square}.",
+  "he": "המזרקה בכיכר."
+ },
+ "market": {
+  "s": "We shop at the {market}.",
+  "he": "אנחנו קונים בשוק."
+ },
+ "shop": {
+  "s": "The {shop} opens at nine.",
+  "he": "החנות נפתחת בתשע."
+ },
+ "bank": {
+  "s": "The {bank} is closed today.",
+  "he": "הבנק סגור היום."
+ },
+ "post office": {
+  "s": "The {post office} is near here.",
+  "he": "הדואר קרוב לכאן."
+ },
+ "library": {
+  "s": "I study in the {library}.",
+  "he": "אני לומד בספרייה."
+ },
+ "university": {
+  "s": "He goes to the {university}.",
+  "he": "הוא הולך לאוניברסיטה."
+ },
+ "museum": {
+  "s": "We visited the {museum}.",
+  "he": "ביקרנו במוזיאון."
+ },
+ "bakery": {
+  "s": "The {bakery} smells good.",
+  "he": "המאפייה מריחה טוב."
+ },
+ "supermarket": {
+  "s": "We shop at the {supermarket}.",
+  "he": "אנחנו קונים בסופרמרקט."
+ },
+ "city": {
+  "s": "This {city} is very old.",
+  "he": "העיר הזאת עתיקה מאוד."
+ },
+ "town": {
+  "s": "We live in a small {town}.",
+  "he": "אנחנו גרים בעיירה קטנה."
+ },
+ "neighborhood": {
+  "s": "Our {neighborhood} is quiet.",
+  "he": "השכונה שלנו שקטה."
+ },
+ "address": {
+  "s": "What is your {address}?",
+  "he": "מה כתובתך?"
+ },
+ "factory": {
+  "s": "He works in a {factory}.",
+  "he": "הוא עובד במפעל."
+ },
+ "port": {
+  "s": "The ship is in the {port}.",
+  "he": "הספינה בנמל."
+ },
+ "fountain": {
+  "s": "Children play near the {fountain}.",
+  "he": "ילדים משחקים ליד המזרקה."
+ },
+ "traffic light": {
+  "s": "Stop at the {traffic light}.",
+  "he": "עצור ברמזור."
+ },
+ "elevator": {
+  "s": "Take the {elevator} to the third floor.",
+  "he": "קח את המעלית לקומה השלישית."
+ },
+ "entrance": {
+  "s": "The {entrance} is on the left.",
+  "he": "הכניסה משמאל."
+ },
+ "left": {
+  "s": "Turn {left} here.",
+  "he": "פנה שמאלה כאן."
+ },
+ "right": {
+  "s": "Turn {right} at the corner.",
+  "he": "פנה ימינה בפינה."
+ },
+ "north": {
+  "s": "The lake is in the {north}.",
+  "he": "האגם בצפון."
+ },
+ "south": {
+  "s": "We drove {south}.",
+  "he": "נסענו דרומה."
+ },
+ "west": {
+  "s": "The sun sets in the {west}.",
+  "he": "השמש שוקעת במערב."
+ },
+ "center": {
+  "s": "The shop is in the {center}.",
+  "he": "החנות במרכז."
+ },
+ "direction": {
+  "s": "Which {direction} is the station?",
+  "he": "באיזה כיוון התחנה?"
+ },
+ "distance": {
+  "s": "The {distance} is two miles.",
+  "he": "המרחק הוא שני מייל."
+ },
+ "local": {
+  "s": "We ate at a {local} restaurant.",
+  "he": "אכלנו במסעדה מקומית."
+ },
+ "crowd": {
+  "s": "A big {crowd} came.",
+  "he": "קהל גדול הגיע."
+ },
+ "noise": {
+  "s": "The {noise} is loud.",
+  "he": "הרעש חזק."
+ },
+ "farm": {
+  "s": "We visited a {farm}.",
+  "he": "ביקרנו בחווה."
+ },
+ "post box": {
+  "s": "Put the letter in the {post box}.",
+  "he": "שים את המכתב בתיבת הדואר."
+ },
+ "fire station": {
+  "s": "The {fire station} is near.",
+  "he": "תחנת הכיבוי קרובה."
+ },
+ "intersection": {
+  "s": "Turn left at the {intersection}.",
+  "he": "פנה שמאלה בצומת."
+ },
+ "skyscraper": {
+  "s": "The {skyscraper} is very tall.",
+  "he": "גורד השחקים גבוה מאוד."
+ },
+ "bus stop": {
+  "s": "The {bus stop} is on the corner.",
+  "he": "תחנת האוטובוס בפינה."
+ },
+ "boulevard": {
+  "s": "We walked along the {boulevard}.",
+  "he": "הלכנו לאורך השדרה הרחבה."
+ },
+ "alley": {
+  "s": "The cat ran into the {alley}.",
+  "he": "החתול רץ לסמטה."
+ },
+ "roundabout": {
+  "s": "Turn right at the {roundabout}.",
+  "he": "פנה ימינה בכיכר התנועה."
+ },
+ "zebra crossing": {
+  "s": "Cross at the {zebra crossing}.",
+  "he": "חצה במעבר החצייה."
+ },
+ "pavement": {
+  "s": "Walk on the {pavement}.",
+  "he": "לך על המדרכה."
+ },
+ "curb": {
+  "s": "Do not stand on the {curb}.",
+  "he": "אל תעמוד על שפת המדרכה."
+ },
+ "street sign": {
+  "s": "Read the {street sign}.",
+  "he": "קרא את שלט הרחוב."
+ },
+ "signpost": {
+  "s": "The {signpost} shows the way.",
+  "he": "שלט הדרכים מראה את הדרך."
+ },
+ "billboard": {
+  "s": "There is a big {billboard} on the road.",
+  "he": "יש שלט חוצות גדול על הכביש."
+ },
+ "monument": {
+  "s": "We visited the {monument}.",
+  "he": "ביקרנו באנדרטה."
+ },
+ "statue": {
+  "s": "There is a {statue} in the square.",
+  "he": "יש פסל בכיכר."
+ },
+ "landmark": {
+  "s": "The tower is a famous {landmark}.",
+  "he": "המגדל הוא ציון דרך מפורסם."
+ },
+ "castle": {
+  "s": "The old {castle} is on the hill.",
+  "he": "הטירה הישנה על הגבעה."
+ },
+ "tower": {
+  "s": "The {tower} is very high.",
+  "he": "המגדל גבוה מאוד."
+ },
+ "cemetery": {
+  "s": "The {cemetery} is outside the city.",
+  "he": "בית הקברות מחוץ לעיר."
+ },
+ "town hall": {
+  "s": "The {town hall} is in the square.",
+  "he": "העירייה בכיכר."
+ },
+ "city hall": {
+  "s": "The {city hall} is open today.",
+  "he": "העירייה פתוחה היום."
+ },
+ "police station": {
+  "s": "The {police station} is near.",
+  "he": "תחנת המשטרה קרובה."
+ },
+ "prison": {
+  "s": "The {prison} is far from the city.",
+  "he": "הכלא רחוק מהעיר."
+ },
+ "fire engine": {
+  "s": "The {fire engine} came fast.",
+  "he": "רכב הכיבוי הגיע מהר."
+ },
+ "embassy": {
+  "s": "The {embassy} is in the capital.",
+  "he": "השגרירות בבירה."
+ },
+ "office building": {
+  "s": "The {office building} is tall.",
+  "he": "בניין המשרדים גבוה."
+ },
+ "apartment block": {
+  "s": "We live in an {apartment block}.",
+  "he": "אנחנו גרים בבניין דירות."
+ },
+ "block of flats": {
+  "s": "They live in a {block of flats}.",
+  "he": "הם גרים בבניין דירות."
+ },
+ "suburb": {
+  "s": "We live in a quiet {suburb}.",
+  "he": "אנחנו גרים בפרבר שקט."
+ },
+ "outskirts": {
+  "s": "The factory is on the {outskirts} of the city.",
+  "he": "המפעל בפאתי העיר."
+ },
+ "capital": {
+  "s": "Paris is the {capital} of France.",
+  "he": "פריז היא בירת צרפת."
+ },
+ "metropolis": {
+  "s": "New York is a big {metropolis}.",
+  "he": "ניו יורק היא מטרופולין גדול."
+ },
+ "residents": {
+  "s": "The {residents} like the park.",
+  "he": "התושבים אוהבים את הפארק."
+ },
+ "resident": {
+  "s": "Every {resident} got a letter.",
+  "he": "כל תושב קיבל מכתב."
+ },
+ "inhabitant": {
+  "s": "Each {inhabitant} got a letter.",
+  "he": "כל תושב קיבל מכתב."
+ },
+ "community center": {
+  "s": "The {community center} has a library.",
+  "he": "במרכז הקהילתי יש ספרייה."
+ },
+ "playground": {
+  "s": "The children are in the {playground}.",
+  "he": "הילדים במגרש המשחקים."
+ },
+ "sandbox": {
+  "s": "The baby plays in the {sandbox}.",
+  "he": "התינוק משחק בארגז החול."
+ },
+ "botanical garden": {
+  "s": "We visited the {botanical garden}.",
+  "he": "ביקרנו בגן הבוטני."
+ },
+ "gallery": {
+  "s": "The {gallery} shows new paintings.",
+  "he": "הגלריה מציגה ציורים חדשים."
+ },
+ "exhibition": {
+  "s": "The {exhibition} opens on Sunday.",
+  "he": "התערוכה נפתחת ביום ראשון."
+ },
+ "flea market": {
+  "s": "We found a lamp at the {flea market}.",
+  "he": "מצאנו מנורה בשוק הפשפשים."
+ },
+ "shopping mall": {
+  "s": "The {shopping mall} is big.",
+  "he": "הקניון גדול."
+ },
+ "department store": {
+  "s": "The {department store} has everything.",
+  "he": "בחנות הכלבו יש הכול."
+ },
+ "grocery store": {
+  "s": "The {grocery store} is on our street.",
+  "he": "המכולת ברחוב שלנו."
+ },
+ "butcher shop": {
+  "s": "The {butcher shop} opens early.",
+  "he": "האטליז נפתח מוקדם."
+ },
+ "bookstore": {
+  "s": "I bought a book at the {bookstore}.",
+  "he": "קניתי ספר בחנות הספרים."
+ },
+ "hardware store": {
+  "s": "I bought nails at the {hardware store}.",
+  "he": "קניתי מסמרים בחנות כלי העבודה."
+ },
+ "florist": {
+  "s": "The {florist} sells roses.",
+  "he": "חנות הפרחים מוכרת ורדים."
+ },
+ "hairdresser": {
+  "s": "He went to the {hairdresser}.",
+  "he": "הוא הלך למספרה."
+ },
+ "laundromat": {
+  "s": "We wash clothes at the {laundromat}.",
+  "he": "אנחנו מכבסים בגדים במכבסה."
+ },
+ "dry cleaner": {
+  "s": "Take the suit to the {dry cleaner}.",
+  "he": "קח את החליפה לניקוי יבש."
+ },
+ "car wash": {
+  "s": "The {car wash} is open.",
+  "he": "שטיפת המכוניות פתוחה."
+ },
+ "parking lot": {
+  "s": "The {parking lot} is full.",
+  "he": "מגרש החניה מלא."
+ },
+ "car park": {
+  "s": "Leave the car in the {car park}.",
+  "he": "השאר את המכונית בחניון."
+ },
+ "taxi stand": {
+  "s": "Wait at the {taxi stand}.",
+  "he": "חכה בתחנת המוניות."
+ },
+ "train station": {
+  "s": "The {train station} is busy.",
+  "he": "תחנת הרכבת עמוסה."
+ },
+ "bus station": {
+  "s": "The {bus station} is big.",
+  "he": "התחנה המרכזית גדולה."
+ },
+ "subway station": {
+  "s": "The {subway station} is near.",
+  "he": "תחנת הרכבת התחתית קרובה."
+ },
+ "ticket office": {
+  "s": "Buy it at the {ticket office}.",
+  "he": "קנה את זה בקופה."
+ },
+ "timetable": {
+  "s": "Check the {timetable}.",
+  "he": "בדוק את לוח הזמנים."
+ },
+ "traffic jam": {
+  "s": "We were stuck in a {traffic jam}.",
+  "he": "נתקענו בפקק תנועה."
+ },
+ "roadwork": {
+  "s": "There is {roadwork} on this street.",
+  "he": "יש עבודות בכביש הזה."
+ },
+ "one-way street": {
+  "s": "This is a {one-way street}.",
+  "he": "זה רחוב חד סטרי."
+ },
+ "dead end": {
+  "s": "The road is a {dead end}.",
+  "he": "הדרך היא מבוי סתום."
+ },
+ "underpass": {
+  "s": "Walk through the {underpass}.",
+  "he": "לך דרך המעבר התחתי."
+ },
+ "crosswalk": {
+  "s": "Use the {crosswalk}.",
+  "he": "השתמש במעבר החצייה."
+ },
+ "speed bump": {
+  "s": "Slow down at the {speed bump}.",
+  "he": "האט בפס ההאטה."
+ },
+ "sewer": {
+  "s": "The {sewer} is under the street.",
+  "he": "הביוב מתחת לרחוב."
+ },
+ "streetlight": {
+  "s": "The {streetlight} is on.",
+  "he": "פנס הרחוב דולק."
+ },
+ "water tower": {
+  "s": "The {water tower} is tall.",
+  "he": "מגדל המים גבוה."
+ },
+ "power line": {
+  "s": "The {power line} fell.",
+  "he": "קו החשמל נפל."
+ },
+ "noisy": {
+  "s": "The street is {noisy}.",
+  "he": "הרחוב רועש."
+ },
+ "polluted": {
+  "s": "The air is {polluted}.",
+  "he": "האוויר מזוהם."
+ },
+ "urban": {
+  "s": "He likes {urban} life.",
+  "he": "הוא אוהב חיים עירוניים."
+ },
+ "rural": {
+  "s": "We live in a {rural} area.",
+  "he": "אנחנו גרים באזור כפרי."
+ },
+ "countryside": {
+  "s": "We spent a day in the {countryside}.",
+  "he": "בילינו יום בכפר."
+ },
+ "central": {
+  "s": "The hotel is in a {central} place.",
+  "he": "המלון במקום מרכזי."
+ },
+ "across from": {
+  "s": "The shop is {across from} the bank.",
+  "he": "החנות ממול לבנק."
+ },
+ "next to": {
+  "s": "The bank is {next to} the shop.",
+  "he": "הבנק ליד החנות."
+ },
+ "on the corner": {
+  "s": "The shop is {on the corner}.",
+  "he": "החנות בפינה."
+ },
+ "at the end of": {
+  "s": "The post office is {at the end of} the street.",
+  "he": "הדואר בסוף הרחוב."
+ },
+ "turn left": {
+  "s": "Please {turn left} here.",
+  "he": "בבקשה פנה שמאלה כאן."
+ },
+ "turn right": {
+  "s": "Please {turn right} at the light.",
+  "he": "בבקשה פנה ימינה ברמזור."
+ },
+ "go straight": {
+  "s": "{Go straight} for two blocks.",
+  "he": "סע ישר שתי שדרות."
+ },
+ "cross the street": {
+  "s": "Look both ways before you {cross the street}.",
+  "he": "הסתכל לשני הצדדים לפני שתחצה את הרחוב."
+ },
+ "take the first left": {
+  "s": "{Take the first left} and go on.",
+  "he": "פנה בפנייה הראשונה שמאלה והמשך."
  }
 }
