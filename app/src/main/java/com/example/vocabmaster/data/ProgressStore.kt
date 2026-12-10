@@ -11,9 +11,32 @@ class ProgressStore(context: Context) {
     // ---- התקדמות למילה ----
     fun score(word: String) = p.getInt(key(word, "score"), 0)
     fun tries(word: String) = p.getInt(key(word, "n"), 0)
+    // ---- חזרה מרווחת (Leitner): קופסה 0..5, וכל קופסה מגדירה בעוד כמה ימים המילה חוזרת ----
+    private val intervals = intArrayOf(0, 1, 3, 7, 14, 30)
+    private fun today() = LocalDate.now().toString()
+    private fun todayEpoch() = LocalDate.now().toEpochDay()
+    private fun legacyBox(word: String): Int =
+        if (tries(word) == 0) 0 else score(word).let { s -> if (s <= 0) 0 else if (s < 3) 1 else 3 }
+    fun box(word: String) = p.getInt(key(word, "box"), legacyBox(word))
+    fun dueDay(word: String) = p.getLong(key(word, "due"), 0L)
+    fun isDue(word: String) = tries(word) > 0 && dueDay(word) <= todayEpoch()
+
     fun mark(word: String, correct: Boolean) {
         val s = if (correct) (score(word) + 1).coerceAtMost(20) else (score(word) - 1).coerceAtLeast(-10)
-        p.edit().putInt(key(word, "score"), s).putInt(key(word, "n"), tries(word) + 1).apply()
+        val b = box(word)
+        val day = todayEpoch()
+        // קידום קופסה רק אם המילה "הגיע זמנה" – תשובות נכונות חוזרות באותו יום לא נחשבות כלמידה
+        val advance = correct && (tries(word) == 0 || day >= dueDay(word))
+        val nb = if (!correct) maxOf(b - 2, 0) else if (advance) (b + 1).coerceAtMost(5) else b
+        val due = if (!correct) day else if (advance) day + intervals[nb] else dueDay(word)
+        p.edit().putInt(key(word, "score"), s).putInt(key(word, "n"), tries(word) + 1)
+            .putInt(key(word, "box"), nb).putLong(key(word, "due"), due).apply()
+    }
+
+    /** היכרות ראשונה עם מילה חדשה: רואים אותה עם התרגום, בלי "ציון" – ובודקים אותה מיד אחר כך */
+    fun introduce(word: String) {
+        p.edit().putInt(key(word, "score"), 0).putInt(key(word, "n"), 1)
+            .putInt(key(word, "box"), 0).putLong(key(word, "due"), todayEpoch()).apply()
     }
     fun isFavorite(word: String) = p.getBoolean(key(word, "fav"), false)
     fun toggleFavorite(word: String) { p.edit().putBoolean(key(word, "fav"), !isFavorite(word)).apply() }
@@ -21,8 +44,8 @@ class ProgressStore(context: Context) {
     /** 0 חדשה, 1 קשה, 2 בלמידה, 3 נלמדה */
     fun level(word: String): Int {
         if (tries(word) == 0) return 0
-        val s = score(word)
-        return when { s <= 0 -> 1; s < 3 -> 2; else -> 3 }
+        val b = box(word)
+        return when { b >= 3 -> 3; b >= 1 -> 2; score(word) < 0 || tries(word) > 1 -> 1; else -> 2 }
     }
     fun learnedCount(words: List<Word>) = words.count { level(it.en) == 3 }
     fun favorites(words: List<Word>) = words.filter { isFavorite(it.en) }
@@ -40,6 +63,28 @@ class ProgressStore(context: Context) {
         return out
     }
 
+    /**
+     * סבב לימוד: קודם מילים שהגיע זמן לחזור עליהן, ומילים חדשות רק במנה קטנה –
+     * כך לא מציפים את הלומד ב־20 מילים לא מוכרות בכל פעם.
+     */
+    fun session(words: List<Word>, n: Int, newCap: Int = 6): List<Word> {
+        val day = todayEpoch()
+        val due = words.filter { tries(it.en) > 0 && dueDay(it.en) <= day }.sortedWith(compareBy({ box(it.en) }, { dueDay(it.en) }))
+        val fresh = words.filter { tries(it.en) == 0 }.shuffled()
+        val room = n - due.size
+        val newLimit = if (room >= newCap) minOf(maxOf(newCap, minOf(room, 10)), fresh.size) else minOf(newCap, fresh.size)
+        val out = (due.take(maxOf(n - newLimit, 0)) + fresh.take(newLimit)).shuffled()
+        return if (out.isNotEmpty()) out else sample(words, n)
+    }
+
+    /** חידון: קודם מילים שכבר הוצגו בלימוד, ורק אם חסר – משלימים ממילים חדשות */
+    fun sampleQuiz(words: List<Word>, n: Int): List<Word> {
+        val seen = words.filter { tries(it.en) > 0 }
+        val picked = sample(seen, n)
+        if (picked.size >= n) return picked
+        return picked + sample(words.filter { tries(it.en) == 0 }, n - picked.size)
+    }
+
     // ---- חידון ----
     fun attempts() = p.getInt("attempts", 0)
     fun successes() = p.getInt("successes", 0)
@@ -48,7 +93,6 @@ class ProgressStore(context: Context) {
     }
 
     // ---- רצף ויעד יומי ----
-    private fun today() = LocalDate.now().toString()
     fun todayCount() = p.getInt("day_${today()}", 0)
     fun reviews() = p.getInt("reviews", 0)
     fun bestStreak() = p.getInt("best", 0)

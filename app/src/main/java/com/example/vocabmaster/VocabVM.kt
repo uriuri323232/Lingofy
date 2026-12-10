@@ -55,6 +55,7 @@ class VocabVM : ViewModel() {
     var flipped by mutableStateOf(false)
     var learnKnown by mutableIntStateOf(0)
     var learnAgain by mutableIntStateOf(0)
+    var learnNew by mutableIntStateOf(0)
     private val requeued = mutableSetOf<String>()
 
     // חידון
@@ -110,11 +111,19 @@ class VocabVM : ViewModel() {
 
     // ---------- לימוד ----------
     fun startLearn(source: List<Word>, title: String, limit: Int = learnLen) {
-        learnList = store.sample(source, limit); learnTitle = title
+        learnList = store.session(source, limit); learnTitle = title; learnNew = 0
         learnIndex = 0; flipped = false; learnKnown = 0; learnAgain = 0; requeued.clear()
         screen = Screen.LEARN
     }
     fun startWeak() = startLearn(store.weakWords(repo.words), "מילים לחיזוק")
+    /** מילה חדשה: מציגים אותה עם התרגום, ומחזירים אותה אחרי כמה כרטיסים כבדיקה פעילה */
+    fun introduceLearn() {
+        val w = learnList.getOrNull(learnIndex) ?: return
+        store.introduce(w.en); store.touch(); learnNew++
+        val at = minOf(learnIndex + 4, learnList.size)
+        learnList = learnList.toMutableList().apply { add(at, w) }
+        learnIndex++; flipped = false; bump()
+    }
     fun answerLearn(known: Boolean) {
         val w = learnList.getOrNull(learnIndex) ?: return
         store.mark(w.en, known); store.touch()
@@ -138,7 +147,7 @@ class VocabVM : ViewModel() {
             val ex = src.filter { it.hasExample }
             src = if (ex.size >= 4) ex else repo.withExamples
         }
-        val picks = store.sample(src, quizLen)
+        val picks = store.sampleQuiz(src, quizLen)
         val all = repo.words
         val baseKinds = listOf(QuizMode.EN_HE, QuizMode.HE_EN, QuizMode.LISTEN, QuizMode.TYPE, QuizMode.TF)
         questions = picks.map { w ->

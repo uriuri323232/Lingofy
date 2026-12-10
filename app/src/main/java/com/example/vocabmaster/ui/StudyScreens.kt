@@ -271,13 +271,14 @@ private fun LearnCard(vm: VocabVM, speaker: Speaker, word: Word) {
     val dens = LocalDensity.current.density
     val haptic = LocalHapticFeedback.current
     var dx by remember(word.en, vm.learnIndex) { mutableFloatStateOf(0f) }
-    LaunchedEffect(word.en, vm.heFirst) { if (vm.autoSpeak && !vm.heFirst) speaker.speak(word.en, vm.rate) }
+    val isNew = vm.store.tries(word.en) == 0
+    LaunchedEffect(word.en, vm.heFirst) { if (vm.autoSpeak && (!vm.heFirst || isNew)) speaker.speak(word.en, vm.rate) }
     LaunchedEffect(vm.flipped) { if (vm.flipped && vm.heFirst && vm.autoSpeak) speaker.speak(word.en, vm.rate) }
     val frontText = if (vm.heFirst) word.he else word.en
     val backText = if (vm.heFirst) word.en else word.he
     val fav = vm.store.isFavorite(word.en)
     val emoji = WordRepository.emoji(word.category)
-    val answer: (Boolean) -> Unit = { known -> haptic.performHapticFeedback(HapticFeedbackType.LongPress); vm.answerLearn(known) }
+    val answer: (Boolean) -> Unit = { known -> haptic.performHapticFeedback(HapticFeedbackType.LongPress); if (isNew) vm.introduceLearn() else vm.answerLearn(known) }
 
     Column(
         Modifier.fillMaxSize().padding(horizontal = 18.dp).padding(bottom = 16.dp),
@@ -312,7 +313,9 @@ private fun LearnCard(vm: VocabVM, speaker: Speaker, word: Word) {
                     .graphicsLayer { rotationY = rot; cameraDistance = 14f * dens }
                     .clickable { vm.flipped = !vm.flipped }
             ) {
-                if (rot <= 90f) {
+                if (isNew) {
+                    FlipFace(word.en, "🆕 מילה חדשה", null, Brush.linearGradient(catGradient(word.category)), Color.Transparent, Color.White, emoji, sub = word.he)
+                } else if (rot <= 90f) {
                     FlipFace(frontText, if (vm.heFirst) "עברית" else "English", "הקש כדי לראות תרגום", null, MaterialTheme.colorScheme.surfaceContainerLow, MaterialTheme.colorScheme.onSurface, emoji)
                 } else {
                     Box(Modifier.fillMaxSize().graphicsLayer { rotationY = 180f }) {
@@ -329,7 +332,7 @@ private fun LearnCard(vm: VocabVM, speaker: Speaker, word: Word) {
             }
         }
         if (word.hasExample) ExampleCard(vm, speaker, word)
-        Text("החלק שמאלה = ידעתי · החלק ימינה = עוד פעם", color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodySmall)
+        Text(if (isNew) "מילה חדשה: קרא, האזן וחזור עליה בקול. עוד כמה כרטיסים תיבדק עליה" else "החלק שמאלה = ידעתי · החלק ימינה = עוד פעם", color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodySmall)
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             OutlinedButton(onClick = { vm.toggleFav(word) }) {
                 Icon(if (fav) Icons.Default.Favorite else Icons.Default.FavoriteBorder, null, tint = if (fav) Danger else MaterialTheme.colorScheme.onSurface)
@@ -339,7 +342,10 @@ private fun LearnCard(vm: VocabVM, speaker: Speaker, word: Word) {
                 Icon(Icons.Default.VolumeUp, null); Spacer(Modifier.width(6.dp)); Text("השמע")
             }
         }
-        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+        if (isNew) Button(
+            onClick = { answer(true) }, Modifier.fillMaxWidth().height(54.dp), shape = RoundedCornerShape(18.dp)
+        ) { Icon(Icons.Default.Check, null); Spacer(Modifier.width(6.dp)); Text("הבנתי, נמשיך", fontWeight = FontWeight.Bold) }
+        else Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             Button(
                 onClick = { answer(false) }, Modifier.weight(1f).height(54.dp), shape = RoundedCornerShape(18.dp),
                 colors = ButtonDefaults.buttonColors(containerColor = Danger, contentColor = Color.White)
@@ -372,7 +378,7 @@ private fun ExampleCard(vm: VocabVM, speaker: Speaker, word: Word) {
                 Text("💬 משפט לדוגמה", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 Text(text, style = MaterialTheme.typography.titleMedium, textAlign = TextAlign.Start,
                     modifier = Modifier.fillMaxWidth(), fontSize = 18.sp)
-                if (vm.flipped && word.exampleHe.isNotBlank())
+                if ((vm.flipped || vm.store.tries(word.en) == 0) && word.exampleHe.isNotBlank())
                     Text(word.exampleHe, color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodyMedium)
             }
             IconButton(onClick = { speaker.speak(word.example, vm.rate) }) { Icon(Icons.Default.VolumeUp, "השמע משפט") }
@@ -381,7 +387,7 @@ private fun ExampleCard(vm: VocabVM, speaker: Speaker, word: Word) {
 }
 
 @Composable
-private fun FlipFace(text: String, label: String, hint: String?, brush: Brush?, container: Color, content: Color, emoji: String) {
+private fun FlipFace(text: String, label: String, hint: String?, brush: Brush?, container: Color, content: Color, emoji: String, sub: String? = null) {
     val shape = RoundedCornerShape(32.dp)
     Box(
         Modifier.fillMaxSize().shadow(8.dp, shape).clip(shape)
@@ -396,6 +402,10 @@ private fun FlipFace(text: String, label: String, hint: String?, brush: Brush?, 
             }
             Spacer(Modifier.height(20.dp))
             Text(text, fontSize = 38.sp, fontWeight = FontWeight.ExtraBold, textAlign = TextAlign.Center, lineHeight = 46.sp, color = content)
+            if (sub != null) {
+                Spacer(Modifier.height(14.dp))
+                Text(sub, fontSize = 28.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center, color = content.copy(alpha = 0.92f))
+            }
             if (hint != null) {
                 Spacer(Modifier.height(16.dp))
                 Text(hint, color = content.copy(alpha = 0.55f), style = MaterialTheme.typography.bodyMedium)
@@ -415,8 +425,9 @@ private fun LearnDone(vm: VocabVM) {
         Text("סיימת את הסבב!", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
         Spacer(Modifier.height(14.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-            StatCard("ידעתי", "${vm.learnKnown}", Modifier.width(120.dp), Success)
-            StatCard("לחיזוק", "${vm.learnAgain}", Modifier.width(120.dp), Danger)
+            StatCard("חדשות", "${vm.learnNew}", Modifier.width(100.dp))
+            StatCard("ידעתי", "${vm.learnKnown}", Modifier.width(100.dp), Success)
+            StatCard("לחיזוק", "${vm.learnAgain}", Modifier.width(100.dp), Danger)
         }
         Spacer(Modifier.height(28.dp))
         Button(onClick = { vm.startLearn(vm.pool(), vm.scopeTitle()) }, Modifier.fillMaxWidth().height(54.dp), shape = RoundedCornerShape(18.dp)) { Text("סבב נוסף", fontWeight = FontWeight.Bold) }
