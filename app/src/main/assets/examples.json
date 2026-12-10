@@ -4250,5 +4250,1153 @@
  "renovation": {
   "s": "The {renovation} of the house took a month.",
   "he": "שיפוץ הבית לקח חודש."
+ },
+ "good morning": {
+  "s": "{Good morning}, everyone! Did you sleep well?",
+  "he": "בוקר טוב לכולם! ישנתם טוב?"
+ },
+ "good night": {
+  "s": "{Good night}, and sweet dreams.",
+  "he": "לילה טוב וחלומות פז."
+ },
+ "thank you": {
+  "s": "{Thank you} for your help today.",
+  "he": "תודה על העזרה שלך היום."
+ },
+ "you're welcome": {
+  "s": "\"Thanks!\" \"{You're welcome}.\"",
+  "he": "\"תודה!\" \"על לא דבר.\""
+ },
+ "excuse me": {
+  "s": "{Excuse me}, where is the station?",
+  "he": "סליחה, איפה התחנה?"
+ },
+ "i'm sorry": {
+  "s": "{I'm sorry}, I am late again.",
+  "he": "אני מצטער, אני מאחר שוב."
+ },
+ "how are you": {
+  "s": "Hello, {how are you} today?",
+  "he": "שלום, מה שלומך היום?"
+ },
+ "nice to meet you": {
+  "s": "{Nice to meet you}, my name is David.",
+  "he": "נעים להכיר, שמי דוד."
+ },
+ "see you later": {
+  "s": "I have to go now, {see you later}.",
+  "he": "אני צריך ללכת עכשיו, להתראות מאוחר יותר."
+ },
+ "good luck": {
+  "s": "{Good luck} with your exam tomorrow!",
+  "he": "בהצלחה במבחן מחר!"
+ },
+ "take care": {
+  "s": "Please {take care} on your trip.",
+  "he": "בבקשה שמור על עצמך בנסיעה."
+ },
+ "of course": {
+  "s": "\"Can I sit here?\" \"{Of course}.\"",
+  "he": "\"אפשר לשבת כאן?\" \"כמובן.\""
+ },
+ "no problem": {
+  "s": "\"Can you wait a minute?\" \"{No problem}.\"",
+  "he": "\"אתה יכול לחכות דקה?\" \"אין בעיה.\""
+ },
+ "i don't understand": {
+  "s": "{I don't understand} this word.",
+  "he": "אני לא מבין את המילה הזאת."
+ },
+ "can you help me": {
+  "s": "{Can you help me} carry this box?",
+  "he": "אפשר לעזור לי לסחוב את הארגז הזה?"
+ },
+ "how much is it": {
+  "s": "{How much is it} for two tickets?",
+  "he": "כמה זה עולה בשביל שני כרטיסים?"
+ },
+ "where is": {
+  "s": "{Where is} the nearest bank?",
+  "he": "איפה נמצא הבנק הקרוב ביותר?"
+ },
+ "what time is it": {
+  "s": "Excuse me, {what time is it}?",
+  "he": "סליחה, מה השעה?"
+ },
+ "i would like": {
+  "s": "{I would like} a glass of water, please.",
+  "he": "הייתי רוצה כוס מים, בבקשה."
+ },
+ "i think so": {
+  "s": "\"Is it open today?\" \"{I think so}.\"",
+  "he": "\"זה פתוח היום?\" \"אני חושב שכן.\""
+ },
+ "it depends": {
+  "s": "\"Will you come?\" \"{It depends} on the weather.\"",
+  "he": "\"תבוא?\" \"זה תלוי במזג האוויר.\""
+ },
+ "as soon as possible": {
+  "s": "Please call me back {as soon as possible}.",
+  "he": "בבקשה תחזור אליי בהקדם האפשרי."
+ },
+ "by the way": {
+  "s": "{By the way}, did you see Daniel today?",
+  "he": "אגב, ראית היום את דניאל?"
+ },
+ "for example": {
+  "s": "Many fruits are sweet, {for example} grapes.",
+  "he": "פירות רבים מתוקים, לדוגמה ענבים."
+ },
+ "in fact": {
+  "s": "It looks hard, but {in fact} it is easy.",
+  "he": "זה נראה קשה, אבל למעשה זה קל."
+ },
+ "on the other hand": {
+  "s": "The car is old; {on the other hand}, it is cheap.",
+  "he": "המכונית ישנה; מצד שני, היא זולה."
+ },
+ "at least": {
+  "s": "You should rest {at least} an hour.",
+  "he": "כדאי שתנוח לפחות שעה."
+ },
+ "at first": {
+  "s": "{At first} I did not like the city.",
+  "he": "בהתחלה לא אהבתי את העיר."
+ },
+ "in order to": {
+  "s": "He studies hard {in order to} pass the test.",
+  "he": "הוא לומד קשה כדי לעבור את המבחן."
+ },
+ "as well as": {
+  "s": "She speaks French {as well as} English.",
+  "he": "היא מדברת צרפתית וגם אנגלית."
+ },
+ "right now": {
+  "s": "I am busy {right now}.",
+  "he": "אני עסוק ממש עכשיו."
+ },
+ "all the time": {
+  "s": "The baby smiles {all the time}.",
+  "he": "התינוק מחייך כל הזמן."
+ },
+ "once in a while": {
+  "s": "We eat out {once in a while}.",
+  "he": "אנחנו אוכלים בחוץ מדי פעם."
+ },
+ "sooner or later": {
+  "s": "{Sooner or later} you will learn it.",
+  "he": "במוקדם או במאוחר תלמד את זה."
+ },
+ "make sure": {
+  "s": "Please {make sure} the door is locked.",
+  "he": "בבקשה וודא שהדלת נעולה."
+ },
+ "find out": {
+  "s": "I want to {find out} what happened.",
+  "he": "אני רוצה לברר מה קרה."
+ },
+ "give up": {
+  "s": "Do not {give up} so quickly.",
+  "he": "אל תוותר כל כך מהר."
+ },
+ "look for": {
+  "s": "I {look for} my keys every morning.",
+  "he": "אני מחפש את המפתחות שלי כל בוקר."
+ },
+ "look after": {
+  "s": "She will {look after} the garden.",
+  "he": "היא תדאג לגינה."
+ },
+ "go on": {
+  "s": "Please {go on}, I am listening.",
+  "he": "בבקשה המשך, אני מקשיב."
+ },
+ "turn on": {
+  "s": "Can you {turn on} the light?",
+  "he": "אפשר להדליק את האור?"
+ },
+ "turn off": {
+  "s": "Please {turn off} your phone.",
+  "he": "בבקשה כבה את הטלפון."
+ },
+ "pick up": {
+  "s": "I will {pick up} you at eight.",
+  "he": "אאסוף אותך בשמונה."
+ },
+ "take off": {
+  "s": "The plane will {take off} soon.",
+  "he": "המטוס ימריא בקרוב."
+ },
+ "get up": {
+  "s": "I {get up} at six every day.",
+  "he": "אני קם בשש בכל יום."
+ },
+ "stand up": {
+  "s": "Please {stand up} when she comes in.",
+  "he": "בבקשה קום כשהיא נכנסת."
+ },
+ "run out of": {
+  "s": "We {run out of} milk every week.",
+  "he": "נגמר לנו החלב כל שבוע."
+ },
+ "figure out": {
+  "s": "I cannot {figure out} this puzzle.",
+  "he": "אני לא מצליח לפענח את החידה הזאת."
+ },
+ "carry on": {
+  "s": "Just {carry on} working, please.",
+  "he": "פשוט תמשיך לעבוד, בבקשה."
+ },
+ "look up": {
+  "s": "You can {look up} the word in a dictionary.",
+  "he": "אפשר לחפש את המילה במילון."
+ },
+ "set up": {
+  "s": "They want to {set up} a small business.",
+  "he": "הם רוצים להקים עסק קטן."
+ },
+ "break down": {
+  "s": "My car may {break down} on the way.",
+  "he": "המכונית שלי עלולה להתקלקל בדרך."
+ },
+ "come up with": {
+  "s": "Can you {come up with} a good idea?",
+  "he": "אתה יכול להעלות רעיון טוב?"
+ },
+ "end up": {
+  "s": "We may {end up} at home tonight.",
+  "he": "אולי נגיע הלילה בסוף הביתה."
+ },
+ "get along": {
+  "s": "My brothers {get along} very well.",
+  "he": "האחים שלי מסתדרים מצוין."
+ },
+ "get over": {
+  "s": "It takes time to {get over} a cold.",
+  "he": "לוקח זמן להתגבר על הצטננות."
+ },
+ "hold on": {
+  "s": "{Hold on}, I will be right there.",
+  "he": "המתן, אני מיד שם."
+ },
+ "work out": {
+  "s": "I hope everything will {work out}.",
+  "he": "אני מקווה שהכול יסתדר."
+ },
+ "fill in": {
+  "s": "Please {fill in} this form.",
+  "he": "בבקשה מלא את הטופס הזה."
+ },
+ "check in": {
+  "s": "We {check in} at the hotel at noon.",
+  "he": "אנחנו מתייצבים במלון בצהריים."
+ },
+ "cut down": {
+  "s": "You should {cut down} on sugar.",
+  "he": "כדאי לצמצם בסוכר."
+ },
+ "call off": {
+  "s": "They had to {call off} the party.",
+  "he": "הם נאלצו לבטל את המסיבה."
+ },
+ "bring up": {
+  "s": "Do not {bring up} that subject now.",
+  "he": "אל תעלה את הנושא הזה עכשיו."
+ },
+ "point out": {
+  "s": "Let me {point out} one small mistake.",
+  "he": "תן לי לציין טעות קטנה אחת."
+ },
+ "keep up": {
+  "s": "It is hard to {keep up} with him.",
+  "he": "קשה לעמוד בקצב שלו."
+ },
+ "let down": {
+  "s": "I never want to {let down} my team.",
+  "he": "אני לא רוצה לאכזב את הצוות שלי לעולם."
+ },
+ "turn down": {
+  "s": "Please {turn down} the music.",
+  "he": "בבקשה הנמך את המוזיקה."
+ },
+ "put off": {
+  "s": "Do not {put off} your homework.",
+  "he": "אל תדחה את שיעורי הבית שלך."
+ },
+ "take care of": {
+  "s": "I {take care of} my little sister.",
+  "he": "אני מטפל באחותי הקטנה."
+ },
+ "get ready": {
+  "s": "It is time to {get ready} for school.",
+  "he": "הגיע הזמן להתכונן לבית הספר."
+ },
+ "be able to": {
+  "s": "I want to {be able to} swim.",
+  "he": "אני רוצה להיות מסוגל לשחות."
+ },
+ "used to": {
+  "s": "He {used to} live in a small village.",
+  "he": "הוא נהג לגור בכפר קטן."
+ },
+ "have to": {
+  "s": "You {have to} wear a helmet.",
+  "he": "אתה חייב ללבוש קסדה."
+ },
+ "would rather": {
+  "s": "I {would rather} stay at home today.",
+  "he": "אני מעדיף להישאר בבית היום."
+ },
+ "no matter": {
+  "s": "{No matter} what happens, call me.",
+  "he": "לא משנה מה יקרה, תתקשר אליי."
+ },
+ "as usual": {
+  "s": "{As usual}, he arrived early.",
+  "he": "כרגיל, הוא הגיע מוקדם."
+ },
+ "in the end": {
+  "s": "{In the end}, we found the place.",
+  "he": "בסוף מצאנו את המקום."
+ },
+ "in the beginning": {
+  "s": "{In the beginning}, the work was slow.",
+  "he": "בתחילת העבודה, הקצב היה איטי."
+ },
+ "at the same time": {
+  "s": "They arrived {at the same time}.",
+  "he": "הם הגיעו בו בזמן."
+ },
+ "on purpose": {
+  "s": "I did not break it {on purpose}.",
+  "he": "לא שברתי את זה בכוונה."
+ },
+ "by accident": {
+  "s": "I opened the wrong door {by accident}.",
+  "he": "פתחתי את הדלת הלא נכונה בטעות."
+ },
+ "out of order": {
+  "s": "The elevator is {out of order}.",
+  "he": "המעלית מקולקלת."
+ },
+ "in a hurry": {
+  "s": "I am {in a hurry} this morning.",
+  "he": "אני ממהר הבוקר."
+ },
+ "in charge of": {
+  "s": "She is {in charge of} the library.",
+  "he": "היא אחראית על הספרייה."
+ },
+ "in advance": {
+  "s": "Please book the tickets {in advance}.",
+  "he": "בבקשה הזמן את הכרטיסים מראש."
+ },
+ "for sure": {
+  "s": "I will be there {for sure}.",
+  "he": "אני אהיה שם בוודאות."
+ },
+ "so far": {
+  "s": "{So far}, the trip has been great.",
+  "he": "עד כה, הטיול היה נהדר."
+ },
+ "from now on": {
+  "s": "{From now on}, I will wake up earlier.",
+  "he": "מעתה והלאה אקום מוקדם יותר."
+ },
+ "up to you": {
+  "s": "Tea or coffee? It is {up to you}.",
+  "he": "תה או קפה? זה תלוי בך."
+ },
+ "never mind": {
+  "s": "{Never mind}, I will do it myself.",
+  "he": "לא נורא, אעשה את זה בעצמי."
+ },
+ "pardon me": {
+  "s": "{Pardon me}, is this seat free?",
+  "he": "סלח לי, המושב הזה פנוי?"
+ },
+ "let me know": {
+  "s": "Please {let me know} when you arrive.",
+  "he": "בבקשה תן לי לדעת כשתגיע."
+ },
+ "just a moment": {
+  "s": "{Just a moment}, I am coming.",
+  "he": "רק רגע, אני בא."
+ },
+ "what's up": {
+  "s": "Hi Sam, {what's up}?",
+  "he": "היי סם, מה נשמע?"
+ },
+ "take it easy": {
+  "s": "You are tired, so {take it easy}.",
+  "he": "אתה עייף, אז קח את זה בקלות."
+ },
+ "good afternoon": {
+  "s": "{Good afternoon}, how can I help you?",
+  "he": "צהריים טובים, במה אפשר לעזור?"
+ },
+ "good evening": {
+  "s": "{Good evening}, ladies and gentlemen.",
+  "he": "ערב טוב, גבירותיי ורבותיי."
+ },
+ "see you tomorrow": {
+  "s": "It is late, so {see you tomorrow}.",
+  "he": "מאוחר, אז נתראה מחר."
+ },
+ "have a nice day": {
+  "s": "Thank you, and {have a nice day}.",
+  "he": "תודה, ושיהיה לך יום נעים."
+ },
+ "make yourself at home": {
+  "s": "Come in and {make yourself at home}.",
+  "he": "היכנס ותרגיש בבית."
+ },
+ "help yourself": {
+  "s": "There is bread on the table, {help yourself}.",
+  "he": "יש לחם על השולחן, תתכבד."
+ },
+ "bless you": {
+  "s": "\"Achoo!\" \"{Bless you}!\"",
+  "he": "\"אפצ'י!\" \"לבריאות!\""
+ },
+ "happy birthday": {
+  "s": "{Happy birthday} to you, my friend!",
+  "he": "יום הולדת שמח לך, חבר שלי!"
+ },
+ "happy holidays": {
+  "s": "We wish you {happy holidays}.",
+  "he": "אנחנו מאחלים לך חג שמח."
+ },
+ "well done": {
+  "s": "{Well done}, you finished first!",
+  "he": "כל הכבוד, סיימת ראשון!"
+ },
+ "good job": {
+  "s": "You cleaned the room. {Good job}!",
+  "he": "ניקית את החדר. עבודה טובה!"
+ },
+ "my pleasure": {
+  "s": "\"Thanks for the ride.\" \"{My pleasure}.\"",
+  "he": "\"תודה על הטרמפ.\" \"בשמחה.\""
+ },
+ "not at all": {
+  "s": "\"Do you mind?\" \"{Not at all}.\"",
+  "he": "\"אכפת לך?\" \"בכלל לא.\""
+ },
+ "don't mention it": {
+  "s": "\"Thank you!\" \"{Don't mention it}.\"",
+  "he": "\"תודה!\" \"אין על מה.\""
+ },
+ "speak slowly please": {
+  "s": "{Speak slowly please}, I am learning English.",
+  "he": "דבר לאט בבקשה, אני לומד אנגלית."
+ },
+ "could you repeat that": {
+  "s": "{Could you repeat that}, please?",
+  "he": "תוכל לחזור על כך, בבקשה?"
+ },
+ "what does it mean": {
+  "s": "{What does it mean}? I never heard this word.",
+  "he": "מה זה אומר? לא שמעתי את המילה הזאת מעולם."
+ },
+ "how do you say": {
+  "s": "{How do you say} \"table\" in Hebrew?",
+  "he": "איך אומרים \"table\" בעברית?"
+ },
+ "how do you spell it": {
+  "s": "{How do you spell it}? I want to write it down.",
+  "he": "איך מאייתים את זה? אני רוצה לרשום את זה."
+ },
+ "i don't know": {
+  "s": "{I don't know} the answer.",
+  "he": "אני לא יודע את התשובה."
+ },
+ "i have no idea": {
+  "s": "{I have no idea} where he is.",
+  "he": "אין לי מושג איפה הוא."
+ },
+ "i agree": {
+  "s": "{I agree} with your plan.",
+  "he": "אני מסכים עם התוכנית שלך."
+ },
+ "i disagree": {
+  "s": "{I disagree}, but I respect your opinion.",
+  "he": "אני לא מסכים, אבל אני מכבד את דעתך."
+ },
+ "i'm not sure": {
+  "s": "{I'm not sure} this is the right road.",
+  "he": "אני לא בטוח שזו הדרך הנכונה."
+ },
+ "i'm tired": {
+  "s": "{I'm tired} after a long day.",
+  "he": "אני עייף אחרי יום ארוך."
+ },
+ "i'm hungry": {
+  "s": "{I'm hungry}, let us eat something.",
+  "he": "אני רעב, בוא נאכל משהו."
+ },
+ "i'm thirsty": {
+  "s": "{I'm thirsty}. Can I have some water?",
+  "he": "אני צמא. אפשר קצת מים?"
+ },
+ "i'm lost": {
+  "s": "{I'm lost}. Can you show me the way?",
+  "he": "הלכתי לאיבוד. אתה יכול להראות לי את הדרך?"
+ },
+ "i'm late": {
+  "s": "{I'm late} for the meeting.",
+  "he": "אני מאחר לפגישה."
+ },
+ "i'm busy": {
+  "s": "{I'm busy} now, call me later.",
+  "he": "אני עסוק עכשיו, תתקשר אליי אחר כך."
+ },
+ "i'm ready": {
+  "s": "{I'm ready} to start.",
+  "he": "אני מוכן להתחיל."
+ },
+ "i love it": {
+  "s": "This song is great, {I love it}!",
+  "he": "השיר הזה נהדר, אני אוהב אותו!"
+ },
+ "i like it": {
+  "s": "{I like it} very much.",
+  "he": "זה מוצא חן בעיניי מאוד."
+ },
+ "i need help": {
+  "s": "{I need help} with my homework.",
+  "he": "אני צריך עזרה בשיעורי הבית."
+ },
+ "what's your name": {
+  "s": "Hello, {what's your name}?",
+  "he": "שלום, מה שמך?"
+ },
+ "my name is": {
+  "s": "{My name is} Ruth.",
+  "he": "שמי רות."
+ },
+ "where are you from": {
+  "s": "{Where are you from}? Your accent is nice.",
+  "he": "מאיפה אתה? המבטא שלך נחמד."
+ },
+ "i'm from": {
+  "s": "{I'm from} a small town in the north.",
+  "he": "אני מעיירה קטנה בצפון."
+ },
+ "how old are you": {
+  "s": "{How old are you}, little boy?",
+  "he": "בן כמה אתה, ילד קטן?"
+ },
+ "do you speak english": {
+  "s": "Excuse me, {do you speak English}?",
+  "he": "סליחה, אתה מדבר אנגלית?"
+ },
+ "a little": {
+  "s": "I speak {a little} French.",
+  "he": "אני מדבר קצת צרפתית."
+ },
+ "not yet": {
+  "s": "\"Are you done?\" \"{Not yet}.\"",
+  "he": "\"סיימת?\" \"עדיין לא.\""
+ },
+ "not really": {
+  "s": "\"Do you like it?\" \"{Not really}.\"",
+  "he": "\"זה מוצא חן בעיניך?\" \"לא ממש.\""
+ },
+ "me too": {
+  "s": "\"I love this city.\" \"{Me too}!\"",
+  "he": "\"אני אוהב את העיר הזאת.\" \"גם אני!\""
+ },
+ "same here": {
+  "s": "\"I am very tired.\" \"{Same here}.\"",
+  "he": "\"אני עייף מאוד.\" \"גם אצלי.\""
+ },
+ "that's right": {
+  "s": "\"Your name is Dan?\" \"{That's right}.\"",
+  "he": "\"שמך דן?\" \"זה נכון.\""
+ },
+ "that's wrong": {
+  "s": "{That's wrong}, the answer is five.",
+  "he": "זה לא נכון, התשובה היא חמש."
+ },
+ "that's fine": {
+  "s": "{That's fine}, you can leave now.",
+  "he": "זה בסדר, אתה יכול ללכת עכשיו."
+ },
+ "that's all": {
+  "s": "{That's all} I know.",
+  "he": "זה כל מה שאני יודע."
+ },
+ "that's great": {
+  "s": "You passed the test? {That's great}!",
+  "he": "עברת את המבחן? זה נהדר!"
+ },
+ "what happened": {
+  "s": "{What happened} to your hand?",
+  "he": "מה קרה לידך?"
+ },
+ "what's wrong": {
+  "s": "You look sad. {What's wrong}?",
+  "he": "אתה נראה עצוב. מה הבעיה?"
+ },
+ "what's the matter": {
+  "s": "{What's the matter}? Why are you crying?",
+  "he": "מה העניין? למה אתה בוכה?"
+ },
+ "what do you mean": {
+  "s": "{What do you mean} by that?",
+  "he": "למה אתה מתכוון בזה?"
+ },
+ "how come": {
+  "s": "{How come} you are home so early?",
+  "he": "איך זה שאתה בבית כל כך מוקדם?"
+ },
+ "what for": {
+  "s": "\"I need a ladder.\" \"{What for}?\"",
+  "he": "\"אני צריך סולם.\" \"בשביל מה?\""
+ },
+ "no way": {
+  "s": "{No way}, that is too expensive!",
+  "he": "אין מצב, זה יקר מדי!"
+ },
+ "take your time": {
+  "s": "{Take your time}, there is no rush.",
+  "he": "קח את הזמן, אין לחץ."
+ },
+ "hurry up": {
+  "s": "{Hurry up}, the bus is coming!",
+  "he": "תמהר, האוטובוס מגיע!"
+ },
+ "calm down": {
+  "s": "Please {calm down} and tell me.",
+  "he": "בבקשה תירגע וספר לי."
+ },
+ "look out": {
+  "s": "{Look out}! There is a car!",
+  "he": "היזהר! יש מכונית!"
+ },
+ "watch out": {
+  "s": "{Watch out} for the wet floor.",
+  "he": "שים לב לרצפה הרטובה."
+ },
+ "wait a minute": {
+  "s": "{Wait a minute}, I forgot my bag.",
+  "he": "חכה רגע, שכחתי את התיק שלי."
+ },
+ "hang on": {
+  "s": "{Hang on}, I am almost ready.",
+  "he": "המתן רגע, אני כמעט מוכן."
+ },
+ "come on": {
+  "s": "{Come on}, we will be late!",
+  "he": "יאללה, אנחנו נאחר!"
+ },
+ "go ahead": {
+  "s": "\"May I start?\" \"{Go ahead}.\"",
+  "he": "\"אפשר להתחיל?\" \"קדימה.\""
+ },
+ "here you are": {
+  "s": "{Here you are}, your coffee.",
+  "he": "בבקשה, הקפה שלך."
+ },
+ "there you go": {
+  "s": "{There you go}, it works now.",
+  "he": "הנה, זה עובד עכשיו."
+ },
+ "that's it": {
+  "s": "{That's it}, we are finished.",
+  "he": "זהו, סיימנו."
+ },
+ "sounds good": {
+  "s": "\"Let us meet at five.\" \"{Sounds good}.\"",
+  "he": "\"בוא ניפגש בחמש.\" \"נשמע טוב.\""
+ },
+ "makes sense": {
+  "s": "Your idea {makes sense}.",
+  "he": "הרעיון שלך הגיוני."
+ },
+ "to be honest": {
+  "s": "{To be honest}, I did not like the movie.",
+  "he": "אם להיות כן, לא אהבתי את הסרט."
+ },
+ "in my opinion": {
+  "s": "{In my opinion}, this is the best plan.",
+  "he": "לדעתי, זו התוכנית הטובה ביותר."
+ },
+ "as far as i know": {
+  "s": "{As far as I know}, the shop is closed.",
+  "he": "למיטב ידיעתי, החנות סגורה."
+ },
+ "as a result": {
+  "s": "It rained, and {as a result} we stayed home.",
+  "he": "ירד גשם, וכתוצאה מכך נשארנו בבית."
+ },
+ "in addition": {
+  "s": "{In addition}, the room has a big window.",
+  "he": "בנוסף, בחדר יש חלון גדול."
+ },
+ "in conclusion": {
+  "s": "{In conclusion}, the project was a success.",
+  "he": "לסיכום, הפרויקט הצליח."
+ },
+ "in general": {
+  "s": "{In general}, people here are friendly.",
+  "he": "באופן כללי, האנשים כאן ידידותיים."
+ },
+ "in particular": {
+  "s": "I like fruit, apples {in particular}.",
+  "he": "אני אוהב פירות, תפוחים במיוחד."
+ },
+ "in spite of": {
+  "s": "We went out {in spite of} the rain.",
+  "he": "יצאנו למרות הגשם."
+ },
+ "on behalf of": {
+  "s": "I speak {on behalf of} the whole class.",
+  "he": "אני מדבר בשם כל הכיתה."
+ },
+ "on average": {
+  "s": "I walk five kilometers a day {on average}.",
+  "he": "אני הולך חמישה קילומטרים ביום בממוצע."
+ },
+ "on the whole": {
+  "s": "{On the whole}, it was a good week.",
+  "he": "בסך הכול, זה היה שבוע טוב."
+ },
+ "at all": {
+  "s": "I do not like fish {at all}.",
+  "he": "אני לא אוהב דגים בכלל."
+ },
+ "at once": {
+  "s": "Come here {at once}!",
+  "he": "בוא לכאן מיד!"
+ },
+ "at last": {
+  "s": "{At last}, the summer is here.",
+  "he": "סוף סוף הקיץ כאן."
+ },
+ "at most": {
+  "s": "The trip takes two hours {at most}.",
+  "he": "הנסיעה לוקחת שעתיים לכל היותר."
+ },
+ "by heart": {
+  "s": "He knows the poem {by heart}.",
+  "he": "הוא יודע את השיר בעל פה."
+ },
+ "by mistake": {
+  "s": "I took your pen {by mistake}.",
+  "he": "לקחתי את העט שלך בטעות."
+ },
+ "by hand": {
+  "s": "She made this cake {by hand}.",
+  "he": "היא הכינה את העוגה הזאת ביד."
+ },
+ "for free": {
+  "s": "Children can enter {for free}.",
+  "he": "ילדים יכולים להיכנס בחינם."
+ },
+ "for instance": {
+  "s": "Some animals, {for instance} cats, sleep a lot.",
+  "he": "בעלי חיים מסוימים, למשל חתולים, ישנים הרבה."
+ },
+ "for now": {
+  "s": "Let us stop here {for now}.",
+  "he": "בוא נעצור כאן לעת עתה."
+ },
+ "for ever": {
+  "s": "I will remember this day {for ever}.",
+  "he": "אזכור את היום הזה לתמיד."
+ },
+ "in public": {
+  "s": "He does not like to sing {in public}.",
+  "he": "הוא לא אוהב לשיר בפומבי."
+ },
+ "in private": {
+  "s": "Can we talk {in private}?",
+  "he": "אפשר לדבר בפרטיות?"
+ },
+ "in time": {
+  "s": "We arrived {in time} for the show.",
+  "he": "הגענו בזמן להצגה."
+ },
+ "in front of": {
+  "s": "The car stopped {in front of} the house.",
+  "he": "המכונית עצרה מול הבית."
+ },
+ "in case": {
+  "s": "Take an umbrella {in case} it rains.",
+  "he": "קח מטרייה למקרה שירד גשם."
+ },
+ "instead of": {
+  "s": "I drink tea {instead of} coffee.",
+  "he": "אני שותה תה במקום קפה."
+ },
+ "out of date": {
+  "s": "This map is {out of date}.",
+  "he": "המפה הזאת מיושנת."
+ },
+ "up to date": {
+  "s": "Keep your phone {up to date}.",
+  "he": "שמור על הטלפון שלך מעודכן."
+ },
+ "out of stock": {
+  "s": "This book is {out of stock}.",
+  "he": "הספר הזה אזל מהמלאי."
+ },
+ "on foot": {
+  "s": "We went to the market {on foot}.",
+  "he": "הלכנו לשוק ברגל."
+ },
+ "on board": {
+  "s": "All passengers are {on board}.",
+  "he": "כל הנוסעים על הסיפון."
+ },
+ "under control": {
+  "s": "The situation is {under control}.",
+  "he": "המצב תחת שליטה."
+ },
+ "take part in": {
+  "s": "Everyone can {take part in} the game.",
+  "he": "כולם יכולים להשתתף במשחק."
+ },
+ "take place": {
+  "s": "The meeting will {take place} on Sunday.",
+  "he": "הפגישה תתקיים ביום ראשון."
+ },
+ "take advantage of": {
+  "s": "{Take advantage of} the good weather.",
+  "he": "נצל את מזג האוויר הטוב."
+ },
+ "take into account": {
+  "s": "You must {take into account} the cost.",
+  "he": "עליך לקחת בחשבון את העלות."
+ },
+ "pay attention": {
+  "s": "Please {pay attention} to the teacher.",
+  "he": "בבקשה שימו לב למורה."
+ },
+ "make a decision": {
+  "s": "It is time to {make a decision}.",
+  "he": "הגיע הזמן לקבל החלטה."
+ },
+ "make an effort": {
+  "s": "You should {make an effort} to learn.",
+  "he": "כדאי שתשקיע מאמץ בלימוד."
+ },
+ "make progress": {
+  "s": "He began to {make progress} in math.",
+  "he": "הוא התחיל להתקדם בחשבון."
+ },
+ "make money": {
+  "s": "Some people {make money} from small shops.",
+  "he": "יש אנשים שמרוויחים כסף מחנויות קטנות."
+ },
+ "make friends": {
+  "s": "It is easy to {make friends} here.",
+  "he": "קל ליצור חברויות כאן."
+ },
+ "do your best": {
+  "s": "Just {do your best} and be calm.",
+  "he": "פשוט עשה כמיטב יכולתך ושמור על רוגע."
+ },
+ "do the dishes": {
+  "s": "After dinner I {do the dishes}.",
+  "he": "אחרי ארוחת הערב אני שוטף כלים."
+ },
+ "do the laundry": {
+  "s": "She will {do the laundry} on Monday.",
+  "he": "היא תכבס ביום שני."
+ },
+ "do homework": {
+  "s": "The children {do homework} after lunch.",
+  "he": "הילדים מכינים שיעורי בית אחרי ארוחת הצהריים."
+ },
+ "have fun": {
+  "s": "Go to the park and {have fun}!",
+  "he": "לך לפארק וליהנות!"
+ },
+ "have a look": {
+  "s": "Let me {have a look} at your map.",
+  "he": "תן לי להעיף מבט במפה שלך."
+ },
+ "have a rest": {
+  "s": "You should {have a rest} now.",
+  "he": "כדאי שתנוח עכשיו."
+ },
+ "catch a cold": {
+  "s": "Wear a coat so you do not {catch a cold}.",
+  "he": "לבש מעיל כדי שלא תצטנן."
+ },
+ "catch up": {
+  "s": "I need to {catch up} on my reading.",
+  "he": "אני צריך להשלים פערים בקריאה."
+ },
+ "catch the bus": {
+  "s": "I run to {catch the bus} every morning.",
+  "he": "אני רץ לתפוס את האוטובוס כל בוקר."
+ },
+ "give a hand": {
+  "s": "Can you {give a hand} with these bags?",
+  "he": "אפשר לעזור עם התיקים האלה?"
+ },
+ "give back": {
+  "s": "Please {give back} my book.",
+  "he": "בבקשה תחזיר לי את הספר."
+ },
+ "give in": {
+  "s": "He did not {give in} to pressure.",
+  "he": "הוא לא נכנע ללחץ."
+ },
+ "go out": {
+  "s": "Let us {go out} for a walk.",
+  "he": "בוא נצא לטייל."
+ },
+ "go back": {
+  "s": "We will {go back} home tomorrow.",
+  "he": "נחזור הביתה מחר."
+ },
+ "go away": {
+  "s": "The pain will {go away} soon.",
+  "he": "הכאב יעבור בקרוב."
+ },
+ "go through": {
+  "s": "We must {go through} the list again.",
+  "he": "אנחנו צריכים לעבור על הרשימה שוב."
+ },
+ "come back": {
+  "s": "When will you {come back}?",
+  "he": "מתי תחזור?"
+ },
+ "come in": {
+  "s": "Please {come in} and sit down.",
+  "he": "בבקשה היכנס ושב."
+ },
+ "come out": {
+  "s": "The sun will {come out} soon.",
+  "he": "השמש תצא בקרוב."
+ },
+ "come across": {
+  "s": "I may {come across} old photos in the box.",
+  "he": "אולי אתקל בתמונות ישנות בקופסה."
+ },
+ "get back": {
+  "s": "I will {get back} at six.",
+  "he": "אחזור בשש."
+ },
+ "get in": {
+  "s": "Please {get in} the car.",
+  "he": "בבקשה היכנס למכונית."
+ },
+ "get off": {
+  "s": "We {get off} at the next stop.",
+  "he": "אנחנו יורדים בתחנה הבאה."
+ },
+ "get on": {
+  "s": "Let us {get on} the bus.",
+  "he": "בוא נעלה על האוטובוס."
+ },
+ "get out": {
+  "s": "Can you {get out} of the car?",
+  "he": "אתה יכול לצאת מהמכונית?"
+ },
+ "get together": {
+  "s": "Our family likes to {get together} on holidays.",
+  "he": "המשפחה שלנו אוהבת להיפגש בחגים."
+ },
+ "give away": {
+  "s": "He will {give away} his old books.",
+  "he": "הוא יחלק את הספרים הישנים שלו."
+ },
+ "look forward to": {
+  "s": "I {look forward to} seeing you.",
+  "he": "אני מצפה לראות אותך."
+ },
+ "look into": {
+  "s": "The teacher will {look into} the problem.",
+  "he": "המורה יבדוק את הבעיה לעומק."
+ },
+ "look out for": {
+  "s": "{Look out for} cars when you cross.",
+  "he": "שים עין על מכוניות כשאתה חוצה."
+ },
+ "pass away": {
+  "s": "Everyone must {pass away} one day.",
+  "he": "כולם יסתלקו מן העולם יום אחד."
+ },
+ "pass on": {
+  "s": "Please {pass on} the message.",
+  "he": "בבקשה העבר הלאה את ההודעה."
+ },
+ "put on": {
+  "s": "It is cold, so {put on} your coat.",
+  "he": "קר, אז לבש את המעיל."
+ },
+ "put away": {
+  "s": "Please {put away} your toys.",
+  "he": "בבקשה סדר את הצעצועים שלך במקום."
+ },
+ "put out": {
+  "s": "The firefighters {put out} the fire.",
+  "he": "הכבאים כיבו את האש."
+ },
+ "run away": {
+  "s": "The dog may {run away}.",
+  "he": "הכלב עלול לברוח."
+ },
+ "show off": {
+  "s": "He likes to {show off} his new bike.",
+  "he": "הוא אוהב להשוויץ באופניים החדשים שלו."
+ },
+ "show up": {
+  "s": "He did not {show up} at the meeting.",
+  "he": "הוא לא הופיע לפגישה."
+ },
+ "slow down": {
+  "s": "Please {slow down} near the school.",
+  "he": "בבקשה האט ליד בית הספר."
+ },
+ "speed up": {
+  "s": "The train began to {speed up}.",
+  "he": "הרכבת התחילה להאיץ."
+ },
+ "take out": {
+  "s": "Please {take out} the trash.",
+  "he": "בבקשה הוצא את הזבל."
+ },
+ "take over": {
+  "s": "He will {take over} the business.",
+  "he": "הוא ישתלט על העסק."
+ },
+ "throw away": {
+  "s": "Do not {throw away} old books.",
+  "he": "אל תזרוק ספרים ישנים."
+ },
+ "try on": {
+  "s": "May I {try on} this jacket?",
+  "he": "אפשר למדוד את המעיל הזה?"
+ },
+ "try out": {
+  "s": "I want to {try out} the new game.",
+  "he": "אני רוצה לנסות את המשחק החדש."
+ },
+ "turn around": {
+  "s": "{Turn around} and look at me.",
+  "he": "הסתובב והסתכל עליי."
+ },
+ "turn up": {
+  "s": "Please {turn up} the volume.",
+  "he": "בבקשה הגבר את הווליום."
+ },
+ "wake up": {
+  "s": "I {wake up} early on Sundays.",
+  "he": "אני מתעורר מוקדם בימי ראשון."
+ },
+ "warm up": {
+  "s": "Let us {warm up} before we run.",
+  "he": "בוא נתחמם לפני שנרוץ."
+ },
+ "write down": {
+  "s": "Please {write down} your address.",
+  "he": "בבקשה רשום את הכתובת שלך."
+ },
+ "fall asleep": {
+  "s": "The baby will {fall asleep} soon.",
+  "he": "התינוק יירדם בקרוב."
+ },
+ "fall in love": {
+  "s": "They {fall in love} with this town.",
+  "he": "הם מתאהבים בעיירה הזאת."
+ },
+ "feel like": {
+  "s": "I {feel like} a cup of tea.",
+  "he": "יש לי חשק לכוס תה."
+ },
+ "get dressed": {
+  "s": "Children, {get dressed} quickly.",
+  "he": "ילדים, התלבשו מהר."
+ },
+ "get tired": {
+  "s": "I {get tired} after a long walk.",
+  "he": "אני מתעייף אחרי הליכה ארוכה."
+ },
+ "get better": {
+  "s": "I hope you {get better} soon.",
+  "he": "אני מקווה שתחלים בקרוב."
+ },
+ "get worse": {
+  "s": "The weather will {get worse} tonight.",
+  "he": "מזג האוויר יחמיר הלילה."
+ },
+ "get married": {
+  "s": "They plan to {get married} in spring.",
+  "he": "הם מתכננים להתחתן באביב."
+ },
+ "get used to": {
+  "s": "You will {get used to} the noise.",
+  "he": "תתרגל לרעש."
+ },
+ "keep in touch": {
+  "s": "Let us {keep in touch} by phone.",
+  "he": "בוא נשמור על קשר בטלפון."
+ },
+ "keep quiet": {
+  "s": "Please {keep quiet} in the library.",
+  "he": "בבקשה שמור על שקט בספרייה."
+ },
+ "keep going": {
+  "s": "Do not stop, {keep going}!",
+  "he": "אל תעצור, תמשיך!"
+ },
+ "keep calm": {
+  "s": "Always {keep calm} in an emergency.",
+  "he": "תמיד שמור על קור רוח בשעת חירום."
+ },
+ "lose weight": {
+  "s": "He walks daily to {lose weight}.",
+  "he": "הוא הולך בכל יום כדי לרדת במשקל."
+ },
+ "lose track": {
+  "s": "I {lose track} of time when I read.",
+  "he": "אני מאבד את תחושת הזמן כשאני קורא."
+ },
+ "save time": {
+  "s": "Take the train to {save time}.",
+  "he": "סע ברכבת כדי לחסוך זמן."
+ },
+ "waste time": {
+  "s": "Do not {waste time} on small things.",
+  "he": "אל תבזבז זמן על דברים קטנים."
+ },
+ "spend time": {
+  "s": "I like to {spend time} with my family.",
+  "he": "אני אוהב לבלות זמן עם המשפחה שלי."
+ },
+ "change your mind": {
+  "s": "If you {change your mind}, tell me.",
+  "he": "אם תשנה את דעתך, תגיד לי."
+ },
+ "make up your mind": {
+  "s": "You must {make up your mind} today.",
+  "he": "אתה חייב להחליט היום."
+ },
+ "speak up": {
+  "s": "Please {speak up}, I cannot hear you.",
+  "he": "בבקשה דבר בקול רם, אני לא שומע אותך."
+ },
+ "sit down": {
+  "s": "Please {sit down} and relax.",
+  "he": "בבקשה שב ותירגע."
+ },
+ "be careful": {
+  "s": "{Be careful} with the hot soup.",
+  "he": "היזהר עם המרק החם."
+ },
+ "be quiet": {
+  "s": "Children, {be quiet} please.",
+  "he": "ילדים, שקט בבקשה."
+ },
+ "be right back": {
+  "s": "Wait here, I will {be right back}.",
+  "he": "חכה כאן, אני כבר חוזר."
  }
 }
