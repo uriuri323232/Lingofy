@@ -1,6 +1,7 @@
 package com.example.vocabmaster.data
 
 import android.content.Context
+import org.json.JSONObject
 import java.time.LocalDate
 import kotlin.random.Random
 
@@ -136,6 +137,49 @@ class ProgressStore(context: Context) {
     var learnLen: Int
         get() = p.getInt("learnLen", 20)
         set(v) { p.edit().putInt("learnLen", v).apply() }
+
+    // ---- ייצוא / ייבוא התקדמות ----
+    /** כל הנתונים (התקדמות + הגדרות) כ־JSON, עם סוג לכל ערך כדי לשחזר במדויק */
+    fun exportJson(): String {
+        val data = JSONObject()
+        p.all.forEach { (k, v) ->
+            val o = JSONObject()
+            when (v) {
+                is Int -> o.put("t", "i").put("v", v)
+                is Long -> o.put("t", "l").put("v", v)
+                is Float -> o.put("t", "f").put("v", v.toDouble())
+                is Boolean -> o.put("t", "b").put("v", v)
+                is String -> o.put("t", "s").put("v", v)
+                else -> return@forEach
+            }
+            data.put(k, o)
+        }
+        return JSONObject().put("app", "Lingofy").put("version", 1)
+            .put("exported", LocalDate.now().toString()).put("data", data).toString(2)
+    }
+
+    /** מחזיר true אם הקובץ תקין ושוחזר. אם הקובץ לא תקין – שום דבר לא נמחק. */
+    fun importJson(text: String): Boolean {
+        return try {
+            val root = JSONObject(text)
+            if (root.optString("app") != "Lingofy") return false
+            val data = root.getJSONObject("data")
+            val e = p.edit().clear()
+            val keys = data.keys()
+            while (keys.hasNext()) {
+                val k = keys.next()
+                val o = data.getJSONObject(k)
+                when (o.getString("t")) {
+                    "i" -> e.putInt(k, o.getInt("v"))
+                    "l" -> e.putLong(k, o.getLong("v"))
+                    "f" -> e.putFloat(k, o.getDouble("v").toFloat())
+                    "b" -> e.putBoolean(k, o.getBoolean("v"))
+                    "s" -> e.putString(k, o.getString("v"))
+                }
+            }
+            e.apply(); true
+        } catch (_: Exception) { false }
+    }
 
     fun resetProgress() {
         val keep = mapOf("theme" to themeMode, "goal" to dailyGoal)

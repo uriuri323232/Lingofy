@@ -226,6 +226,28 @@ fun StatsScreen(vm: VocabVM) {
 @Composable
 fun SettingsScreen(vm: VocabVM) {
     var confirm by remember { mutableStateOf(false) }
+    val ctx = androidx.compose.ui.platform.LocalContext.current
+    val exporter = androidx.activity.compose.rememberLauncherForActivityResult(
+        androidx.activity.result.contract.ActivityResultContracts.CreateDocument("application/json")
+    ) { uri ->
+        if (uri != null) {
+            val ok = try {
+                ctx.contentResolver.openOutputStream(uri)?.use { it.write(vm.exportData().toByteArray(Charsets.UTF_8)) } != null
+            } catch (_: Exception) { false }
+            android.widget.Toast.makeText(ctx, if (ok) "ההתקדמות יוצאה בהצלחה" else "הייצוא נכשל", android.widget.Toast.LENGTH_LONG).show()
+        }
+    }
+    val importer = androidx.activity.compose.rememberLauncherForActivityResult(
+        androidx.activity.result.contract.ActivityResultContracts.OpenDocument()
+    ) { uri ->
+        if (uri != null) {
+            val ok = try {
+                val text = ctx.contentResolver.openInputStream(uri)?.use { it.readBytes().toString(Charsets.UTF_8) }
+                text != null && vm.importData(text)
+            } catch (_: Exception) { false }
+            android.widget.Toast.makeText(ctx, if (ok) "ההתקדמות שוחזרה בהצלחה" else "הקובץ לא תקין, לא בוצע שינוי", android.widget.Toast.LENGTH_LONG).show()
+        }
+    }
     ScreenScaffold("הגדרות", onBack = { vm.screen = Screen.HOME }) {
         Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
             SettingsCard("מראה") {
@@ -260,6 +282,12 @@ fun SettingsScreen(vm: VocabVM) {
                 ChipRow(listOf("אנגלית ← עברית", "עברית ← אנגלית"), if (vm.heFirst) 1 else 0) { if ((it == 1) != vm.heFirst) vm.toggleDirection() }
             }
             SettingsCard("נתונים") {
+                OutlinedButton(onClick = { exporter.launch("lingofy-progress-${java.time.LocalDate.now()}.json") }, Modifier.fillMaxWidth()) {
+                    Icon(Icons.Default.Upload, null); Spacer(Modifier.width(8.dp)); Text("ייצוא התקדמות לקובץ")
+                }
+                OutlinedButton(onClick = { importer.launch(arrayOf("application/json", "text/plain", "application/octet-stream")) }, Modifier.fillMaxWidth()) {
+                    Icon(Icons.Default.Download, null); Spacer(Modifier.width(8.dp)); Text("ייבוא התקדמות מקובץ")
+                }
                 OutlinedButton(onClick = { confirm = true }, Modifier.fillMaxWidth(), colors = ButtonDefaults.outlinedButtonColors(contentColor = Danger)) {
                     Icon(Icons.Default.DeleteForever, null); Spacer(Modifier.width(8.dp)); Text("איפוס כל ההתקדמות")
                 }
@@ -271,7 +299,7 @@ fun SettingsScreen(vm: VocabVM) {
     if (confirm) AlertDialog(
         onDismissRequest = { confirm = false },
         title = { Text("לאפס את ההתקדמות?") },
-        text = { Text("כל ההתקדמות, המועדפים והרצף יימחקו. אי אפשר לבטל.") },
+        text = { Text("כל ההתקדמות, המועדפים והרצף יימחקו. אי אפשר לבטל. מומלץ לייצא קודם גיבוי לקובץ.") },
         confirmButton = { TextButton(onClick = { vm.reset(); confirm = false }) { Text("איפוס", color = Danger) } },
         dismissButton = { TextButton(onClick = { confirm = false }) { Text("ביטול") } }
     )

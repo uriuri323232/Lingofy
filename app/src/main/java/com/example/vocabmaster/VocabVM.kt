@@ -106,6 +106,14 @@ class VocabVM : ViewModel() {
     fun updateLearnLen(v: Int) { learnLen = v; store.learnLen = v }
     fun updateSkipLearned(v: Boolean) { skipLearned = v; store.skipLearned = v; bump() }
     fun reset() { store.resetProgress(); bump() }
+    fun exportData(): String = store.exportJson()
+    fun importData(text: String): Boolean {
+        if (!store.importJson(text)) return false
+        themeMode = store.themeMode; goal = store.dailyGoal; rate = store.speechRate
+        autoSpeak = store.autoSpeak; heFirst = store.heFirst
+        quizLen = store.quizLen; learnLen = store.learnLen; skipLearned = store.skipLearned
+        flipped = false; bump(); return true
+    }
 
     fun toggleFav(w: Word) { store.toggleFavorite(w.en); bump() }
 

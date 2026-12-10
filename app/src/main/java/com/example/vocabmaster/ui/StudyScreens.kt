@@ -260,7 +260,7 @@ fun LearnScreen(vm: VocabVM, speaker: Speaker) {
         when {
             list.isEmpty() -> EmptyState("אין מילים ללמוד", "נסה לבחור קטגוריה אחרת", Icons.Default.Style)
             vm.learnIndex >= list.size -> LearnDone(vm)
-            else -> LearnCard(vm, speaker, list[vm.learnIndex])
+            else -> key(vm.learnIndex) { LearnCard(vm, speaker, list[vm.learnIndex]) }
         }
     }
 }
@@ -269,6 +269,7 @@ fun LearnScreen(vm: VocabVM, speaker: Speaker) {
 private fun LearnCard(vm: VocabVM, speaker: Speaker, word: Word) {
     val rot by animateFloatAsState(if (vm.flipped) 180f else 0f, tween(450), label = "flip")
     val dens = LocalDensity.current.density
+    val threshold = 90f * dens
     val haptic = LocalHapticFeedback.current
     var dx by remember(word.en, vm.learnIndex) { mutableFloatStateOf(0f) }
     val isNew = vm.store.tries(word.en) == 0
@@ -302,7 +303,7 @@ private fun LearnCard(vm: VocabVM, speaker: Speaker, word: Word) {
                         onDragEnd = {
                             val d = dx
                             dx = 0f
-                            if (d < -220f) answer(true) else if (d > 220f) answer(false)
+                            if (d < -threshold) answer(true) else if (d > threshold) answer(false)
                         },
                         onDragCancel = { dx = 0f }
                     ) { change, amount -> change.consume(); dx += amount }
@@ -323,16 +324,22 @@ private fun LearnCard(vm: VocabVM, speaker: Speaker, word: Word) {
                     }
                 }
             }
-            val a = (abs(dx) / 400f).coerceIn(0f, 0.6f)
+            val a = (abs(dx) / (threshold * 2f)).coerceIn(0f, 0.6f)
             if (a > 0.03f) {
                 Box(
                     Modifier.fillMaxSize().clip(RoundedCornerShape(32.dp)).background((if (dx < 0) Success else Danger).copy(alpha = a)),
                     contentAlignment = Alignment.Center
-                ) { Icon(if (dx < 0) Icons.Default.Check else Icons.Default.Refresh, null, Modifier.size(80.dp), tint = Color.White) }
+                ) {
+                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                        Icon(if (dx < 0) Icons.Default.Check else Icons.Default.Refresh, null, Modifier.size(72.dp), tint = Color.White)
+                        if (isNew) Text("הבנתי", color = Color.White, fontWeight = FontWeight.Bold)
+                        else Text(if (dx < 0) "ידעתי" else "עוד פעם", color = Color.White, fontWeight = FontWeight.Bold)
+                    }
+                }
             }
         }
         if (word.hasExample) ExampleCard(vm, speaker, word)
-        Text(if (isNew) "מילה חדשה: קרא, האזן וחזור עליה בקול. עוד כמה כרטיסים תיבדק עליה" else "החלק שמאלה = ידעתי · החלק ימינה = עוד פעם", color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodySmall)
+        Text(if (isNew) "מילה חדשה: קרא, האזן וחזור עליה בקול. עוד כמה כרטיסים תיבדק עליה" else "← החלק שמאלה: ידעתי   ·   החלק ימינה: עוד פעם →", color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodySmall)
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             OutlinedButton(onClick = { vm.toggleFav(word) }) {
                 Icon(if (fav) Icons.Default.Favorite else Icons.Default.FavoriteBorder, null, tint = if (fav) Danger else MaterialTheme.colorScheme.onSurface)
@@ -376,7 +383,7 @@ private fun ExampleCard(vm: VocabVM, speaker: Speaker, word: Word) {
         Row(Modifier.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
                 Text("💬 משפט לדוגמה", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                Text(text, style = MaterialTheme.typography.titleMedium, textAlign = TextAlign.Start,
+                Text(text, style = MaterialTheme.typography.titleMedium.copy(textDirection = TextDirection.Ltr), textAlign = TextAlign.Left,
                     modifier = Modifier.fillMaxWidth(), fontSize = 18.sp)
                 if ((vm.flipped || vm.store.tries(word.en) == 0) && word.exampleHe.isNotBlank())
                     Text(word.exampleHe, color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodyMedium)
@@ -401,7 +408,8 @@ private fun FlipFace(text: String, label: String, hint: String?, brush: Brush?, 
                 Text(label, Modifier.padding(horizontal = 14.dp, vertical = 4.dp), style = MaterialTheme.typography.labelLarge, color = content.copy(alpha = 0.75f))
             }
             Spacer(Modifier.height(20.dp))
-            Text(text, fontSize = 38.sp, fontWeight = FontWeight.ExtraBold, textAlign = TextAlign.Center, lineHeight = 46.sp, color = content)
+            Text(text, fontSize = 38.sp, fontWeight = FontWeight.ExtraBold, textAlign = TextAlign.Center, lineHeight = 46.sp, color = content,
+                style = LocalTextStyle.current.copy(textDirection = TextDirection.Content))
             if (sub != null) {
                 Spacer(Modifier.height(14.dp))
                 Text(sub, fontSize = 28.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center, color = content.copy(alpha = 0.92f))
