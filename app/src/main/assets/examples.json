@@ -5398,5 +5398,2693 @@
  "be right back": {
   "s": "Wait here, I will {be right back}.",
   "he": "חכה כאן, אני כבר חוזר."
+ },
+ "admit": {
+  "s": "He had to {admit} his mistake.",
+  "he": "הוא היה צריך להודות בטעות שלו."
+ },
+ "advise": {
+  "s": "I {advise} you to rest today.",
+  "he": "אני ממליץ לך לנוח היום."
+ },
+ "apologize": {
+  "s": "You should {apologize} to your friend.",
+  "he": "כדאי שתתנצל בפני חברך."
+ },
+ "apply": {
+  "s": "I want to {apply} for this job.",
+  "he": "אני רוצה להגיש מועמדות לעבודה הזאת."
+ },
+ "attach": {
+  "s": "Please {attach} the file to the email.",
+  "he": "בבקשה צרף את הקובץ למייל."
+ },
+ "avoid": {
+  "s": "Try to {avoid} the busy road.",
+  "he": "נסה להימנע מהכביש העמוס."
+ },
+ "bake": {
+  "s": "My mother will {bake} bread today.",
+  "he": "אמא שלי תאפה לחם היום."
+ },
+ "bite": {
+  "s": "The dog may {bite} if you pull its tail.",
+  "he": "הכלב עלול לנשוך אם תמשוך לו בזנב."
+ },
+ "blow": {
+  "s": "The wind will {blow} all night.",
+  "he": "הרוח תנשוב כל הלילה."
+ },
+ "boil": {
+  "s": "{Boil} the water before you cook.",
+  "he": "הרתח את המים לפני שתבשל."
+ },
+ "breathe": {
+  "s": "Close your eyes and {breathe} slowly.",
+  "he": "עצום עיניים ונשום לאט."
+ },
+ "burn": {
+  "s": "Do not {burn} the toast.",
+  "he": "אל תשרוף את הטוסט."
+ },
+ "buy": {
+  "s": "I want to {buy} a new bag.",
+  "he": "אני רוצה לקנות תיק חדש."
+ },
+ "cancel": {
+  "s": "We had to {cancel} the trip.",
+  "he": "נאלצנו לבטל את הטיול."
+ },
+ "celebrate": {
+  "s": "We {celebrate} every holiday together.",
+  "he": "אנחנו חוגגים יחד כל חג."
+ },
+ "chew": {
+  "s": "Please {chew} your food well.",
+  "he": "בבקשה לעס היטב את האוכל."
+ },
+ "climb": {
+  "s": "They want to {climb} the mountain.",
+  "he": "הם רוצים לטפס על ההר."
+ },
+ "collect": {
+  "s": "My son likes to {collect} stamps.",
+  "he": "הבן שלי אוהב לאסוף בולים."
+ },
+ "complain": {
+  "s": "Do not {complain} about the food.",
+  "he": "אל תתלונן על האוכל."
+ },
+ "connect": {
+  "s": "Please {connect} the phone to the charger.",
+  "he": "בבקשה חבר את הטלפון למטען."
+ },
+ "contain": {
+  "s": "This box can {contain} ten books.",
+  "he": "הקופסה הזאת יכולה להכיל עשרה ספרים."
+ },
+ "copy": {
+  "s": "You can {copy} the list by hand.",
+  "he": "אפשר להעתיק את הרשימה ביד."
+ },
+ "count": {
+  "s": "Let us {count} the chairs.",
+  "he": "בוא נספור את הכיסאות."
+ },
+ "cover": {
+  "s": "Please {cover} the pot.",
+  "he": "בבקשה כסה את הסיר."
+ },
+ "cry": {
+  "s": "The baby will {cry} if he is hungry.",
+  "he": "התינוק יבכה אם הוא רעב."
+ },
+ "cut": {
+  "s": "Please {cut} the bread.",
+  "he": "בבקשה חתוך את הלחם."
+ },
+ "destroy": {
+  "s": "The storm may {destroy} the roof.",
+  "he": "הסערה עלולה להרוס את הגג."
+ },
+ "develop": {
+  "s": "They plan to {develop} a new game.",
+  "he": "הם מתכננים לפתח משחק חדש."
+ },
+ "dig": {
+  "s": "We need to {dig} a deep hole.",
+  "he": "אנחנו צריכים לחפור בור עמוק."
+ },
+ "discuss": {
+  "s": "Let us {discuss} the plan.",
+  "he": "בוא נדון בתוכנית."
+ },
+ "divide": {
+  "s": "Please {divide} the cake in four.",
+  "he": "בבקשה חלק את העוגה לארבעה."
+ },
+ "draw": {
+  "s": "My daughter likes to {draw} flowers.",
+  "he": "הבת שלי אוהבת לצייר פרחים."
+ },
+ "drink": {
+  "s": "You should {drink} more water.",
+  "he": "כדאי שתשתה יותר מים."
+ },
+ "drive": {
+  "s": "I {drive} to work every day.",
+  "he": "אני נוהג לעבודה כל יום."
+ },
+ "drop": {
+  "s": "Be careful not to {drop} the glass.",
+  "he": "היזהר לא להפיל את הכוס."
+ },
+ "earn": {
+  "s": "He works hard to {earn} a living.",
+  "he": "הוא עובד קשה כדי להרוויח למחייתו."
+ },
+ "eat": {
+  "s": "We {eat} dinner at seven.",
+  "he": "אנחנו אוכלים ארוחת ערב בשבע."
+ },
+ "enjoy": {
+  "s": "I {enjoy} long walks.",
+  "he": "אני נהנה מהליכות ארוכות."
+ },
+ "examine": {
+  "s": "The teacher will {examine} the work.",
+  "he": "המורה יבחן את העבודה."
+ },
+ "exchange": {
+  "s": "You can {exchange} the shirt for a bigger one.",
+  "he": "אפשר להחליף את החולצה בגדולה יותר."
+ },
+ "fail": {
+  "s": "I do not want to {fail} the test.",
+  "he": "אני לא רוצה להיכשל במבחן."
+ },
+ "fall": {
+  "s": "Leaves {fall} in autumn.",
+  "he": "עלים נושרים בסתיו."
+ },
+ "feed": {
+  "s": "I {feed} the birds every morning.",
+  "he": "אני מאכיל את הציפורים כל בוקר."
+ },
+ "fight": {
+  "s": "Brothers should not {fight}.",
+  "he": "אחים לא צריכים להילחם."
+ },
+ "fill": {
+  "s": "Please {fill} the cup with water.",
+  "he": "בבקשה מלא את הכוס במים."
+ },
+ "find": {
+  "s": "I cannot {find} my glasses.",
+  "he": "אני לא מוצא את המשקפיים שלי."
+ },
+ "fix": {
+  "s": "Can you {fix} my bike?",
+  "he": "אתה יכול לתקן את האופניים שלי?"
+ },
+ "fly": {
+  "s": "Birds {fly} south in winter.",
+  "he": "ציפורים עפות דרומה בחורף."
+ },
+ "fold": {
+  "s": "Please {fold} the towels.",
+  "he": "בבקשה קפל את המגבות."
+ },
+ "freeze": {
+  "s": "Water will {freeze} in the cold.",
+  "he": "מים יקפאו בקור."
+ },
+ "give": {
+  "s": "I will {give} you my phone number.",
+  "he": "אתן לך את מספר הטלפון שלי."
+ },
+ "guess": {
+  "s": "Can you {guess} my age?",
+  "he": "אתה יכול לנחש את הגיל שלי?"
+ },
+ "guide": {
+  "s": "He will {guide} us through the city.",
+  "he": "הוא ידריך אותנו בעיר."
+ },
+ "hang": {
+  "s": "Please {hang} your coat here.",
+  "he": "בבקשה תלה את המעיל שלך כאן."
+ },
+ "hear": {
+  "s": "I cannot {hear} you well.",
+  "he": "אני לא שומע אותך טוב."
+ },
+ "hide": {
+  "s": "The cat likes to {hide} under the bed.",
+  "he": "החתול אוהב להסתתר מתחת למיטה."
+ },
+ "hit": {
+  "s": "Do not {hit} the table.",
+  "he": "אל תכה על השולחן."
+ },
+ "hope": {
+  "s": "I {hope} it will not rain.",
+  "he": "אני מקווה שלא ירד גשם."
+ },
+ "hurry": {
+  "s": "We must {hurry} or we will be late.",
+  "he": "אנחנו חייבים למהר או שנאחר."
+ },
+ "hurt": {
+  "s": "Be careful not to {hurt} yourself.",
+  "he": "היזהר לא לפגוע בעצמך."
+ },
+ "improve": {
+  "s": "I want to {improve} my English.",
+  "he": "אני רוצה לשפר את האנגלית שלי."
+ },
+ "invite": {
+  "s": "We will {invite} our neighbors.",
+  "he": "אנחנו נזמין את השכנים שלנו."
+ },
+ "kick": {
+  "s": "The boy likes to {kick} the ball.",
+  "he": "הילד אוהב לבעוט בכדור."
+ },
+ "knock": {
+  "s": "Please {knock} before you enter.",
+  "he": "בבקשה דפוק בדלת לפני שאתה נכנס."
+ },
+ "know": {
+  "s": "I {know} this street well.",
+  "he": "אני מכיר את הרחוב הזה היטב."
+ },
+ "lead": {
+  "s": "She will {lead} the class today.",
+  "he": "היא תוביל את הכיתה היום."
+ },
+ "lend": {
+  "s": "Can you {lend} me a pen?",
+  "he": "אתה יכול להשאיל לי עט?"
+ },
+ "lift": {
+  "s": "It is hard to {lift} this box.",
+  "he": "קשה להרים את הארגז הזה."
+ },
+ "manage": {
+  "s": "She will {manage} the shop alone.",
+  "he": "היא תנהל את החנות לבד."
+ },
+ "measure": {
+  "s": "Let us {measure} the table.",
+  "he": "בוא נמדוד את השולחן."
+ },
+ "meet": {
+  "s": "I will {meet} you at the station.",
+  "he": "אפגוש אותך בתחנה."
+ },
+ "move": {
+  "s": "Please {move} your car.",
+  "he": "בבקשה הזז את המכונית שלך."
+ },
+ "notice": {
+  "s": "Did you {notice} the new sign?",
+  "he": "שמת לב לשלט החדש?"
+ },
+ "obey": {
+  "s": "Children should {obey} their parents.",
+  "he": "ילדים צריכים לציית להוריהם."
+ },
+ "pack": {
+  "s": "I need to {pack} my bag.",
+  "he": "אני צריך לארוז את התיק שלי."
+ },
+ "perform": {
+  "s": "The children will {perform} a song.",
+  "he": "הילדים יבצעו שיר."
+ },
+ "plan": {
+  "s": "We {plan} to leave early.",
+  "he": "אנחנו מתכננים לצאת מוקדם."
+ },
+ "plant": {
+  "s": "We will {plant} a tree.",
+  "he": "נשתול עץ."
+ },
+ "pour": {
+  "s": "Please {pour} some milk.",
+  "he": "בבקשה שפוך קצת חלב."
+ },
+ "prepare": {
+  "s": "I {prepare} dinner every evening.",
+  "he": "אני מכין ארוחת ערב כל ערב."
+ },
+ "press": {
+  "s": "Please {press} the red button.",
+  "he": "בבקשה לחץ על הכפתור האדום."
+ },
+ "prevent": {
+  "s": "A good coat can {prevent} a cold.",
+  "he": "מעיל טוב יכול למנוע הצטננות."
+ },
+ "promise": {
+  "s": "I {promise} to call you.",
+  "he": "אני מבטיח להתקשר אליך."
+ },
+ "protect": {
+  "s": "A hat can {protect} you from the sun.",
+  "he": "כובע יכול להגן עליך מהשמש."
+ },
+ "prove": {
+  "s": "He wants to {prove} he is right.",
+  "he": "הוא רוצה להוכיח שהוא צודק."
+ },
+ "push": {
+  "s": "Please {push} the door.",
+  "he": "בבקשה דחוף את הדלת."
+ },
+ "put": {
+  "s": "Please {put} the book on the table.",
+  "he": "בבקשה שים את הספר על השולחן."
+ },
+ "recognize": {
+  "s": "I {recognize} that voice.",
+  "he": "אני מזהה את הקול הזה."
+ },
+ "reduce": {
+  "s": "We must {reduce} the noise.",
+  "he": "אנחנו חייבים להפחית את הרעש."
+ },
+ "refuse": {
+  "s": "He may {refuse} the offer.",
+  "he": "הוא עלול לסרב להצעה."
+ },
+ "rely": {
+  "s": "You can {rely} on me.",
+  "he": "אתה יכול להסתמך עליי."
+ },
+ "remove": {
+  "s": "Please {remove} your shoes.",
+  "he": "בבקשה הסר את הנעליים שלך."
+ },
+ "rent": {
+  "s": "We want to {rent} a small house.",
+  "he": "אנחנו רוצים לשכור בית קטן."
+ },
+ "reply": {
+  "s": "Please {reply} to my message.",
+  "he": "בבקשה השב להודעה שלי."
+ },
+ "request": {
+  "s": "You can {request} a new key.",
+  "he": "אפשר לבקש מפתח חדש."
+ },
+ "rescue": {
+  "s": "The firefighters will {rescue} the cat.",
+  "he": "הכבאים יצילו את החתול."
+ },
+ "ride": {
+  "s": "I {ride} my bike to school.",
+  "he": "אני רוכב על האופניים לבית הספר."
+ },
+ "rise": {
+  "s": "The sun will {rise} at six.",
+  "he": "השמש תעלה בשש."
+ },
+ "roll": {
+  "s": "The ball can {roll} down the hill.",
+  "he": "הכדור יכול להתגלגל במורד הגבעה."
+ },
+ "save": {
+  "s": "I {save} a little money every month.",
+  "he": "אני חוסך קצת כסף בכל חודש."
+ },
+ "say": {
+  "s": "What did you {say}?",
+  "he": "מה אמרת?"
+ },
+ "sell": {
+  "s": "They {sell} fresh fruit here.",
+  "he": "הם מוכרים כאן פירות טריים."
+ },
+ "send": {
+  "s": "Please {send} me the address.",
+  "he": "בבקשה שלח לי את הכתובת."
+ },
+ "serve": {
+  "s": "They {serve} dinner at eight.",
+  "he": "הם מגישים ארוחת ערב בשמונה."
+ },
+ "shake": {
+  "s": "Please {shake} the bottle.",
+  "he": "בבקשה נער את הבקבוק."
+ },
+ "shine": {
+  "s": "The stars {shine} at night.",
+  "he": "הכוכבים זורחים בלילה."
+ },
+ "shout": {
+  "s": "Do not {shout} in the house.",
+  "he": "אל תצעק בבית."
+ },
+ "sit": {
+  "s": "Please {sit} next to me.",
+  "he": "בבקשה שב לידי."
+ },
+ "sleep": {
+  "s": "I {sleep} eight hours every night.",
+  "he": "אני ישן שמונה שעות כל לילה."
+ },
+ "slide": {
+  "s": "Children {slide} down the hill.",
+  "he": "ילדים מחליקים במורד הגבעה."
+ },
+ "smile": {
+  "s": "She likes to {smile} at everyone.",
+  "he": "היא אוהבת לחייך לכולם."
+ },
+ "spend": {
+  "s": "I do not want to {spend} too much.",
+  "he": "אני לא רוצה להוציא יותר מדי."
+ },
+ "spread": {
+  "s": "Please {spread} butter on the bread.",
+  "he": "בבקשה מרח חמאה על הלחם."
+ },
+ "stand": {
+  "s": "Please {stand} in line.",
+  "he": "בבקשה עמוד בתור."
+ },
+ "steal": {
+  "s": "Never {steal} from others.",
+  "he": "לעולם אל תגנוב מאחרים."
+ },
+ "stop": {
+  "s": "Please {stop} the car here.",
+  "he": "בבקשה עצור את המכונית כאן."
+ },
+ "study": {
+  "s": "I {study} English every evening.",
+  "he": "אני לומד אנגלית כל ערב."
+ },
+ "succeed": {
+  "s": "If you work hard, you will {succeed}.",
+  "he": "אם תעבוד קשה, תצליח."
+ },
+ "suggest": {
+  "s": "I {suggest} we leave now.",
+  "he": "אני מציע שנצא עכשיו."
+ },
+ "support": {
+  "s": "We {support} our local team.",
+  "he": "אנחנו תומכים בקבוצה המקומית שלנו."
+ },
+ "suppose": {
+  "s": "I {suppose} he is at home.",
+  "he": "אני משער שהוא בבית."
+ },
+ "swim": {
+  "s": "I like to {swim} in the sea.",
+  "he": "אני אוהב לשחות בים."
+ },
+ "take": {
+  "s": "Please {take} a seat.",
+  "he": "בבקשה קח מקום ישיבה."
+ },
+ "tear": {
+  "s": "Be careful not to {tear} the page.",
+  "he": "היזהר לא לקרוע את הדף."
+ },
+ "tell": {
+  "s": "Please {tell} me the truth.",
+  "he": "בבקשה ספר לי את האמת."
+ },
+ "thank": {
+  "s": "I want to {thank} you for your help.",
+  "he": "אני רוצה להודות לך על העזרה."
+ },
+ "throw": {
+  "s": "Please {throw} the ball to me.",
+  "he": "בבקשה זרוק לי את הכדור."
+ },
+ "touch": {
+  "s": "Please do not {touch} the wet paint.",
+  "he": "בבקשה אל תיגע בצבע הרטוב."
+ },
+ "travel": {
+  "s": "We love to {travel} by train.",
+  "he": "אנחנו אוהבים לנסוע ברכבת."
+ },
+ "try": {
+  "s": "Please {try} this soup.",
+  "he": "בבקשה נסה את המרק הזה."
+ },
+ "turn": {
+  "s": "Please {turn} left at the corner.",
+  "he": "בבקשה פנה שמאלה בפינה."
+ },
+ "type": {
+  "s": "I can {type} very fast.",
+  "he": "אני יכול להקליד מהר מאוד."
+ },
+ "walk": {
+  "s": "We {walk} to school together.",
+  "he": "אנחנו הולכים לבית הספר יחד."
+ },
+ "warn": {
+  "s": "I must {warn} you about the ice.",
+  "he": "אני חייב להזהיר אותך מהקרח."
+ },
+ "wash": {
+  "s": "Please {wash} your hands.",
+  "he": "בבקשה רחץ את הידיים."
+ },
+ "wish": {
+  "s": "I {wish} you a happy year.",
+  "he": "אני מאחל לך שנה טובה."
+ },
+ "wonder": {
+  "s": "I {wonder} what time it is.",
+  "he": "אני תוהה מה השעה."
+ },
+ "write": {
+  "s": "Please {write} your name here.",
+  "he": "בבקשה כתוב כאן את שמך."
+ },
+ "contribute": {
+  "s": "Everyone can {contribute} to the project.",
+  "he": "כולם יכולים לתרום לפרויקט."
+ },
+ "depend": {
+  "s": "Prices {depend} on the season.",
+  "he": "המחירים תלויים בעונה."
+ },
+ "maintain": {
+  "s": "We must {maintain} the garden.",
+  "he": "אנחנו חייבים לתחזק את הגינה."
+ },
+ "predict": {
+  "s": "No one can {predict} the weather.",
+  "he": "אף אחד לא יכול לחזות את מזג האוויר."
+ },
+ "reveal": {
+  "s": "He did not {reveal} the secret.",
+  "he": "הוא לא חשף את הסוד."
+ },
+ "survive": {
+  "s": "Some plants {survive} without water.",
+  "he": "יש צמחים ששורדים בלי מים."
+ },
+ "vary": {
+  "s": "Prices {vary} from shop to shop.",
+  "he": "המחירים משתנים מחנות לחנות."
+ },
+ "require": {
+  "s": "This job will {require} patience.",
+  "he": "העבודה הזאת תדרוש סבלנות."
+ },
+ "indicate": {
+  "s": "The sign will {indicate} the way.",
+  "he": "השלט יצביע על הדרך."
+ },
+ "treat": {
+  "s": "Always {treat} people with respect.",
+  "he": "תמיד התייחס לאנשים בכבוד."
+ },
+ "belong": {
+  "s": "This book does not {belong} to me.",
+  "he": "הספר הזה לא שייך לי."
+ },
+ "bless": {
+  "s": "May God {bless} you and keep you.",
+  "he": "שה' יברך אותך וישמור עליך."
+ },
+ "break": {
+  "s": "Be careful not to {break} the plate.",
+  "he": "היזהר לא לשבור את הצלחת."
+ },
+ "chase": {
+  "s": "The dog likes to {chase} the ball.",
+  "he": "הכלב אוהב לרדוף אחרי הכדור."
+ },
+ "clap": {
+  "s": "Let us {clap} for the singer.",
+  "he": "בוא נמחא כפיים לזמר."
+ },
+ "decorate": {
+  "s": "We will {decorate} the room.",
+  "he": "נקשט את החדר."
+ },
+ "deserve": {
+  "s": "You {deserve} a rest.",
+  "he": "אתה ראוי למנוחה."
+ },
+ "disappear": {
+  "s": "The stars {disappear} at sunrise.",
+  "he": "הכוכבים נעלמים עם הזריחה."
+ },
+ "encourage": {
+  "s": "Teachers {encourage} their students.",
+  "he": "מורים מעודדים את התלמידים שלהם."
+ },
+ "evaluate": {
+  "s": "We need to {evaluate} the results.",
+  "he": "אנחנו צריכים להעריך את התוצאות."
+ },
+ "fasten": {
+  "s": "Please {fasten} your seat belt.",
+  "he": "בבקשה חגור את החגורה."
+ },
+ "imply": {
+  "s": "His words {imply} that he is tired.",
+  "he": "דבריו רומזים שהוא עייף."
+ },
+ "inform": {
+  "s": "Please {inform} me of any change.",
+  "he": "בבקשה הודע לי על כל שינוי."
+ },
+ "judge": {
+  "s": "Do not {judge} people too fast.",
+  "he": "אל תשפוט אנשים מהר מדי."
+ },
+ "mention": {
+  "s": "Did he {mention} the meeting?",
+  "he": "האם הוא הזכיר את הפגישה?"
+ },
+ "offend": {
+  "s": "I did not want to {offend} you.",
+  "he": "לא רציתי להעליב אותך."
+ },
+ "raise": {
+  "s": "Please {raise} your hand.",
+  "he": "בבקשה הרם את היד."
+ },
+ "reflect": {
+  "s": "The lake can {reflect} the trees.",
+  "he": "האגם יכול להשתקף את העצים."
+ },
+ "satisfy": {
+  "s": "Nothing can {satisfy} him.",
+  "he": "שום דבר לא יכול לספק אותו."
+ },
+ "shrink": {
+  "s": "Wool can {shrink} in hot water.",
+  "he": "צמר יכול להצטמק במים חמים."
+ },
+ "sweep": {
+  "s": "Please {sweep} the floor.",
+  "he": "בבקשה טאטא את הרצפה."
+ },
+ "tie": {
+  "s": "Can you {tie} your shoes?",
+  "he": "אתה יכול לקשור את הנעליים שלך?"
+ },
+ "wander": {
+  "s": "We like to {wander} in the old city.",
+  "he": "אנחנו אוהבים לשוטט בעיר העתיקה."
+ },
+ "wrap": {
+  "s": "Please {wrap} the gift.",
+  "he": "בבקשה עטוף את המתנה."
+ },
+ "absorb": {
+  "s": "A sponge can {absorb} water.",
+  "he": "ספוג יכול לספוג מים."
+ },
+ "accuse": {
+  "s": "Do not {accuse} him without proof.",
+  "he": "אל תאשים אותו בלי הוכחה."
+ },
+ "adjust": {
+  "s": "Please {adjust} the chair.",
+  "he": "בבקשה התאם את הכיסא."
+ },
+ "admire": {
+  "s": "I {admire} your patience.",
+  "he": "אני מעריץ את הסבלנות שלך."
+ },
+ "adopt": {
+  "s": "They want to {adopt} a puppy.",
+  "he": "הם רוצים לאמץ גור."
+ },
+ "alter": {
+  "s": "We may {alter} the plan.",
+  "he": "אולי נשנה את התוכנית."
+ },
+ "amaze": {
+  "s": "The view will {amaze} you.",
+  "he": "הנוף יהדהים אותך."
+ },
+ "annoy": {
+  "s": "Loud music can {annoy} the neighbors.",
+  "he": "מוזיקה רועשת יכולה לעצבן את השכנים."
+ },
+ "assemble": {
+  "s": "We need to {assemble} the table.",
+  "he": "אנחנו צריכים להרכיב את השולחן."
+ },
+ "assign": {
+  "s": "The teacher will {assign} homework.",
+  "he": "המורה יקצה שיעורי בית."
+ },
+ "attempt": {
+  "s": "Do not {attempt} to lift it alone.",
+  "he": "אל תנסה להרים את זה לבד."
+ },
+ "attract": {
+  "s": "Flowers {attract} bees.",
+  "he": "פרחים מושכים דבורים."
+ },
+ "beg": {
+  "s": "The little dog will {beg} for food.",
+  "he": "הכלב הקטן יתחנן לאוכל."
+ },
+ "blame": {
+  "s": "Do not {blame} your brother.",
+  "he": "אל תאשים את אחיך."
+ },
+ "blend": {
+  "s": "Please {blend} the fruit.",
+  "he": "בבקשה ערבב את הפירות במטחנה."
+ },
+ "bounce": {
+  "s": "The ball will {bounce} on the floor.",
+  "he": "הכדור יקפוץ על הרצפה."
+ },
+ "capture": {
+  "s": "The camera can {capture} the moment.",
+  "he": "המצלמה יכולה ללכוד את הרגע."
+ },
+ "cheat": {
+  "s": "Do not {cheat} on the test.",
+  "he": "אל תרמה במבחן."
+ },
+ "collapse": {
+  "s": "The old wall may {collapse}.",
+  "he": "הקיר הישן עלול להתמוטט."
+ },
+ "commit": {
+  "s": "Do not {commit} to anything yet.",
+  "he": "אל תתחייב לשום דבר עדיין."
+ },
+ "communicate": {
+  "s": "We {communicate} by phone.",
+  "he": "אנחנו מתקשרים בטלפון."
+ },
+ "compete": {
+  "s": "Many schools {compete} in the game.",
+  "he": "בתי ספר רבים מתחרים במשחק."
+ },
+ "confirm": {
+  "s": "Please {confirm} your seat.",
+  "he": "בבקשה אשר את המושב שלך."
+ },
+ "consume": {
+  "s": "Cars {consume} a lot of fuel.",
+  "he": "מכוניות צורכות הרבה דלק."
+ },
+ "convert": {
+  "s": "You can {convert} the file to PDF.",
+  "he": "אפשר להמיר את הקובץ ל-PDF."
+ },
+ "crawl": {
+  "s": "The baby will {crawl} to the door.",
+  "he": "התינוק יזחל אל הדלת."
+ },
+ "damage": {
+  "s": "The rain can {damage} the books.",
+  "he": "הגשם יכול לפגוע בספרים."
+ },
+ "declare": {
+  "s": "They will {declare} the winner.",
+  "he": "הם יכריזו על המנצח."
+ },
+ "defeat": {
+  "s": "Our team will {defeat} them.",
+  "he": "הקבוצה שלנו תביס אותם."
+ },
+ "defend": {
+  "s": "Soldiers {defend} the country.",
+  "he": "חיילים מגנים על המדינה."
+ },
+ "depart": {
+  "s": "The train will {depart} at noon.",
+  "he": "הרכבת תצא בצהריים."
+ },
+ "design": {
+  "s": "She will {design} a new bag.",
+  "he": "היא תעצב תיק חדש."
+ },
+ "doubt": {
+  "s": "I {doubt} he will come.",
+  "he": "אני מפקפק שהוא יבוא."
+ },
+ "employ": {
+  "s": "The factory will {employ} fifty workers.",
+  "he": "המפעל יעסיק חמישים עובדים."
+ },
+ "encounter": {
+  "s": "We may {encounter} some problems.",
+  "he": "אולי ניתקל בכמה בעיות."
+ },
+ "end": {
+  "s": "The movie will {end} at ten.",
+  "he": "הסרט יסתיים בעשר."
+ },
+ "ensure": {
+  "s": "Please {ensure} the door is closed.",
+  "he": "בבקשה הבטח שהדלת סגורה."
+ },
+ "entertain": {
+  "s": "Clowns {entertain} the children.",
+  "he": "ליצנים מבדרים את הילדים."
+ },
+ "establish": {
+  "s": "They want to {establish} a school.",
+  "he": "הם רוצים להקים בית ספר."
+ },
+ "exclude": {
+  "s": "Do not {exclude} anyone from the game.",
+  "he": "אל תוציא אף אחד מהמשחק."
+ },
+ "excuse": {
+  "s": "Please {excuse} my mistake.",
+  "he": "בבקשה סלח לטעות שלי."
+ },
+ "exhibit": {
+  "s": "The museum will {exhibit} old coins.",
+  "he": "המוזיאון יציג מטבעות עתיקים."
+ },
+ "export": {
+  "s": "The country will {export} fruit.",
+  "he": "המדינה תייצא פירות."
+ },
+ "express": {
+  "s": "It is hard to {express} my thanks.",
+  "he": "קשה לבטא את תודתי."
+ },
+ "fetch": {
+  "s": "Please {fetch} some water.",
+  "he": "בבקשה הבא קצת מים."
+ },
+ "film": {
+  "s": "We will {film} the party.",
+  "he": "נצלם את המסיבה."
+ },
+ "flow": {
+  "s": "The river will {flow} to the sea.",
+  "he": "הנהר יזרום אל הים."
+ },
+ "forbid": {
+  "s": "The law will {forbid} it.",
+  "he": "החוק יאסור את זה."
+ },
+ "force": {
+  "s": "Do not {force} him to eat.",
+  "he": "אל תאלץ אותו לאכול."
+ },
+ "form": {
+  "s": "Birds {form} a line in the sky.",
+  "he": "ציפורים יוצרות שורה בשמיים."
+ },
+ "glow": {
+  "s": "The lamp will {glow} all night.",
+  "he": "המנורה תאיר כל הלילה."
+ },
+ "grab": {
+  "s": "Please {grab} a chair.",
+  "he": "בבקשה חטוף כיסא."
+ },
+ "greet": {
+  "s": "We {greet} guests at the door.",
+  "he": "אנחנו מקבלים אורחים בדלת בברכת שלום."
+ },
+ "hesitate": {
+  "s": "Do not {hesitate} to ask.",
+  "he": "אל תהסס לשאול."
+ },
+ "honor": {
+  "s": "We {honor} our teachers.",
+  "he": "אנחנו מכבדים את המורים שלנו."
+ },
+ "ignore": {
+  "s": "Do not {ignore} the warning.",
+  "he": "אל תתעלם מהאזהרה."
+ },
+ "influence": {
+  "s": "Friends can {influence} us.",
+  "he": "חברים יכולים להשפיע עלינו."
+ },
+ "inspect": {
+  "s": "They will {inspect} the car.",
+  "he": "הם יבדקו את המכונית."
+ },
+ "intend": {
+  "s": "I {intend} to leave early.",
+  "he": "אני מתכוון לצאת מוקדם."
+ },
+ "interrupt": {
+  "s": "Please do not {interrupt} me.",
+  "he": "בבקשה אל תפריע לי."
+ },
+ "introduce": {
+  "s": "Let me {introduce} my friend.",
+  "he": "תן לי להציג את חברי."
+ },
+ "lack": {
+  "s": "Some villages {lack} clean water.",
+  "he": "בכפרים מסוימים חסרים מים נקיים."
+ },
+ "launch": {
+  "s": "They will {launch} the rocket today.",
+  "he": "הם ישגרו את הטיל היום."
+ },
+ "lean": {
+  "s": "Do not {lean} on the wall.",
+  "he": "אל תישען על הקיר."
+ },
+ "match": {
+  "s": "These two socks do not {match}.",
+  "he": "שתי הגרביים האלה לא מתאימות."
+ },
+ "memorize": {
+  "s": "I need to {memorize} ten words.",
+  "he": "אני צריך לשנן עשר מילים."
+ },
+ "migrate": {
+  "s": "Birds {migrate} in the winter.",
+  "he": "ציפורים נודדות בחורף."
+ },
+ "mumble": {
+  "s": "Please do not {mumble}.",
+  "he": "בבקשה אל תמלמל."
+ },
+ "neglect": {
+  "s": "Do not {neglect} your homework.",
+  "he": "אל תזניח את שיעורי הבית."
+ },
+ "observe": {
+  "s": "We {observe} the birds from the window.",
+  "he": "אנחנו מתבוננים בציפורים מהחלון."
+ },
+ "obtain": {
+  "s": "You can {obtain} a ticket here.",
+  "he": "אפשר להשיג כרטיס כאן."
+ },
+ "operate": {
+  "s": "Do you know how to {operate} this machine?",
+  "he": "אתה יודע איך להפעיל את המכונה הזאת?"
+ },
+ "oppose": {
+  "s": "Some people {oppose} the plan.",
+  "he": "יש אנשים שמתנגדים לתוכנית."
+ },
+ "own": {
+  "s": "They {own} a small shop.",
+  "he": "יש להם חנות קטנה בבעלותם."
+ },
+ "perceive": {
+  "s": "Dogs can {perceive} small sounds.",
+  "he": "כלבים יכולים לתפוס קולות קטנים."
+ },
+ "persuade": {
+  "s": "I will {persuade} him to come.",
+  "he": "אשכנע אותו לבוא."
+ },
+ "pity": {
+  "s": "I {pity} anyone who is lost.",
+  "he": "אני מרחם על כל מי שאבד."
+ },
+ "polish": {
+  "s": "Please {polish} the shoes.",
+  "he": "בבקשה צחצח את הנעליים."
+ },
+ "possess": {
+  "s": "He does not {possess} a car.",
+  "he": "אין ברשותו מכונית."
+ },
+ "postpone": {
+  "s": "We have to {postpone} the meeting.",
+  "he": "אנחנו צריכים לדחות את הפגישה."
+ },
+ "proceed": {
+  "s": "Please {proceed} to the gate.",
+  "he": "בבקשה המשך אל השער."
+ },
+ "produce": {
+  "s": "This farm can {produce} a lot of milk.",
+  "he": "החווה הזאת יכולה לייצר הרבה חלב."
+ },
+ "propose": {
+  "s": "I {propose} a short break.",
+  "he": "אני מציע הפסקה קצרה."
+ },
+ "pursue": {
+  "s": "He will {pursue} his dream.",
+  "he": "הוא ירדוף אחרי החלום שלו."
+ },
+ "qualify": {
+  "s": "You must {qualify} for the next round.",
+  "he": "עליך להתאים לסיבוב הבא."
+ },
+ "realize": {
+  "s": "I did not {realize} it was late.",
+  "he": "לא הבנתי שהיה מאוחר."
+ },
+ "receive": {
+  "s": "I will {receive} the package today.",
+  "he": "אקבל את החבילה היום."
+ },
+ "recommend": {
+  "s": "I {recommend} this book.",
+  "he": "אני ממליץ על הספר הזה."
+ },
+ "refer": {
+  "s": "Please {refer} to page ten.",
+  "he": "בבקשה היעזר בעמוד עשר."
+ },
+ "register": {
+  "s": "You can {register} online.",
+  "he": "אפשר להירשם באינטרנט."
+ },
+ "release": {
+  "s": "They will {release} the bird.",
+  "he": "הם ישחררו את הציפור."
+ },
+ "remind": {
+  "s": "Please {remind} me to call him.",
+  "he": "בבקשה הזכר לי להתקשר אליו."
+ },
+ "resist": {
+  "s": "It is hard to {resist} sweets.",
+  "he": "קשה לעמוד בפני ממתקים."
+ },
+ "restore": {
+  "s": "They will {restore} the old house.",
+  "he": "הם ישחזרו את הבית הישן."
+ },
+ "reward": {
+  "s": "We will {reward} the best student.",
+  "he": "נתגמל את התלמיד הטוב ביותר."
+ },
+ "rinse": {
+  "s": "Please {rinse} the cups.",
+  "he": "בבקשה שטוף את הכוסות."
+ },
+ "scatter": {
+  "s": "The wind can {scatter} the leaves.",
+  "he": "הרוח יכולה לפזר את העלים."
+ },
+ "select": {
+  "s": "Please {select} one answer.",
+  "he": "בבקשה בחר תשובה אחת."
+ },
+ "settle": {
+  "s": "They want to {settle} in a small town.",
+  "he": "הם רוצים להתיישב בעיירה קטנה."
+ },
+ "sip": {
+  "s": "I like to {sip} hot tea.",
+  "he": "אני אוהב לגמוע תה חם."
+ },
+ "skip": {
+  "s": "Do not {skip} breakfast.",
+  "he": "אל תדלג על ארוחת הבוקר."
+ },
+ "slip": {
+  "s": "Be careful not to {slip} on the ice.",
+  "he": "היזהר לא להחליק על הקרח."
+ },
+ "soak": {
+  "s": "Please {soak} the beans overnight.",
+  "he": "בבקשה השרה את השעועית ללילה."
+ },
+ "stare": {
+  "s": "It is rude to {stare}.",
+  "he": "זה לא מנומס לבהות."
+ },
+ "stretch": {
+  "s": "Please {stretch} your arms.",
+  "he": "בבקשה מתח את הידיים."
+ },
+ "surround": {
+  "s": "Trees {surround} the house.",
+  "he": "עצים מקיפים את הבית."
+ },
+ "swallow": {
+  "s": "Please {swallow} the water slowly.",
+  "he": "בבקשה בלע את המים לאט."
+ },
+ "swing": {
+  "s": "Children {swing} in the park.",
+  "he": "ילדים מתנדנדים בפארק."
+ },
+ "tend": {
+  "s": "Prices {tend} to rise in summer.",
+  "he": "המחירים נוטים לעלות בקיץ."
+ },
+ "threaten": {
+  "s": "Do not {threaten} the children.",
+  "he": "אל תאיים על הילדים."
+ },
+ "tolerate": {
+  "s": "I cannot {tolerate} loud noise.",
+  "he": "אני לא יכול לסבול רעש חזק."
+ },
+ "transfer": {
+  "s": "You can {transfer} money by phone.",
+  "he": "אפשר להעביר כסף בטלפון."
+ },
+ "translate": {
+  "s": "Can you {translate} this word?",
+  "he": "אתה יכול לתרגם את המילה הזאת?"
+ },
+ "trap": {
+  "s": "They set a box to {trap} the mouse.",
+  "he": "הם הציבו קופסה כדי ללכוד את העכבר."
+ },
+ "twist": {
+  "s": "Please {twist} the cap.",
+  "he": "בבקשה סובב את המכסה."
+ },
+ "unite": {
+  "s": "We must {unite} to help them.",
+  "he": "אנחנו חייבים להתאחד כדי לעזור להם."
+ },
+ "vanish": {
+  "s": "The fog will {vanish} by noon.",
+  "he": "הערפל ייעלם עד הצהריים."
+ },
+ "vote": {
+  "s": "Everyone can {vote} in the class.",
+  "he": "כולם יכולים להצביע בכיתה."
+ },
+ "weigh": {
+  "s": "Please {weigh} the fruit.",
+  "he": "בבקשה שקול את הפירות."
+ },
+ "withdraw": {
+  "s": "You can {withdraw} money from the bank.",
+  "he": "אפשר למשוך כסף מהבנק."
+ },
+ "yell": {
+  "s": "Do not {yell} at the dog.",
+  "he": "אל תצעק על הכלב."
+ },
+ "yield": {
+  "s": "The trees will {yield} many apples.",
+  "he": "העצים יניבו הרבה תפוחים."
+ },
+ "breakfast": {
+  "s": "We eat {breakfast} at seven.",
+  "he": "אנחנו אוכלים ארוחת בוקר בשבע."
+ },
+ "banana": {
+  "s": "He eats a {banana} every morning.",
+  "he": "הוא אוכל בננה כל בוקר."
+ },
+ "grape": {
+  "s": "Every {grape} on this branch is sweet.",
+  "he": "כל ענב על הענף הזה מתוק."
+ },
+ "peach": {
+  "s": "This {peach} is soft and sweet.",
+  "he": "האפרסק הזה רך ומתוק."
+ },
+ "strawberry": {
+  "s": "I put a {strawberry} on the cake.",
+  "he": "שמתי תות על העוגה."
+ },
+ "watermelon": {
+  "s": "A cold {watermelon} is great in summer.",
+  "he": "אבטיח קר מצוין בקיץ."
+ },
+ "cherry": {
+  "s": "Each {cherry} has a small seed.",
+  "he": "בכל דובדבן יש גרעין קטן."
+ },
+ "fig": {
+  "s": "A ripe {fig} is very sweet.",
+  "he": "תאנה בשלה מתוקה מאוד."
+ },
+ "pomegranate": {
+  "s": "We eat a {pomegranate} on the holiday.",
+  "he": "אנחנו אוכלים רימון בחג."
+ },
+ "olive": {
+  "s": "I like an {olive} on my bread.",
+  "he": "אני אוהב זית על הלחם שלי."
+ },
+ "tomato": {
+  "s": "Please slice a {tomato} for the salad.",
+  "he": "בבקשה פרוס עגבנייה לסלט."
+ },
+ "carrot": {
+  "s": "The rabbit ate a {carrot}.",
+  "he": "הארנב אכל גזר."
+ },
+ "onion": {
+  "s": "Chop the {onion} into small pieces.",
+  "he": "קצץ את הבצל לחתיכות קטנות."
+ },
+ "pepper": {
+  "s": "Add a little {pepper} to the soup.",
+  "he": "הוסף קצת פלפל למרק."
+ },
+ "lettuce": {
+  "s": "Wash the {lettuce} well.",
+  "he": "שטוף את החסה היטב."
+ },
+ "cabbage": {
+  "s": "My grandmother cooks {cabbage} soup.",
+  "he": "סבתא שלי מבשלת מרק כרוב."
+ },
+ "corn": {
+  "s": "We grill {corn} in the summer.",
+  "he": "אנחנו צולים תירס בקיץ."
+ },
+ "pea": {
+  "s": "There is one {pea} on the plate.",
+  "he": "יש אפונה אחת בצלחת."
+ },
+ "mushroom": {
+  "s": "This {mushroom} grows in the forest.",
+  "he": "הפטרייה הזאת גדלה ביער."
+ },
+ "nut": {
+  "s": "The squirrel found a {nut}.",
+  "he": "הסנאי מצא אגוז."
+ },
+ "almond": {
+  "s": "I snack on an {almond} in the afternoon.",
+  "he": "אני מנשנש שקד אחר הצהריים."
+ },
+ "soup": {
+  "s": "Hot {soup} is nice on a cold day.",
+  "he": "מרק חם נעים ביום קר."
+ },
+ "salad": {
+  "s": "We eat {salad} with every meal.",
+  "he": "אנחנו אוכלים סלט בכל ארוחה."
+ },
+ "sandwich": {
+  "s": "He made a {sandwich} for school.",
+  "he": "הוא הכין כריך לבית הספר."
+ },
+ "cake": {
+  "s": "She baked a {cake} for the holiday.",
+  "he": "היא אפתה עוגה לחג."
+ },
+ "cookie": {
+  "s": "The child ate a {cookie}.",
+  "he": "הילד אכל עוגייה."
+ },
+ "candy": {
+  "s": "Do not eat too much {candy}.",
+  "he": "אל תאכל יותר מדי ממתקים."
+ },
+ "ice cream": {
+  "s": "The children want {ice cream}.",
+  "he": "הילדים רוצים גלידה."
+ },
+ "tea": {
+  "s": "I drink hot {tea} at night.",
+  "he": "אני שותה תה חם בלילה."
+ },
+ "oil": {
+  "s": "Pour a little {oil} in the pan.",
+  "he": "שפוך מעט שמן למחבת."
+ },
+ "vinegar": {
+  "s": "Add {vinegar} to the salad.",
+  "he": "הוסף חומץ לסלט."
+ },
+ "spice": {
+  "s": "This {spice} smells wonderful.",
+  "he": "התבלין הזה מריח נפלא."
+ },
+ "jam": {
+  "s": "I like {jam} on my bread.",
+  "he": "אני אוהב ריבה על הלחם שלי."
+ },
+ "yogurt": {
+  "s": "He eats {yogurt} for breakfast.",
+  "he": "הוא אוכל יוגורט לארוחת בוקר."
+ },
+ "cream": {
+  "s": "We put {cream} on the cake.",
+  "he": "שמנו שמנת על העוגה."
+ },
+ "meat": {
+  "s": "We eat {meat} on the holiday.",
+  "he": "אנחנו אוכלים בשר בחג."
+ },
+ "meal": {
+  "s": "The {meal} was delicious.",
+  "he": "הארוחה הייתה טעימה."
+ },
+ "dessert": {
+  "s": "What is for {dessert} today?",
+  "he": "מה יש לקינוח היום?"
+ },
+ "taste": {
+  "s": "Please {taste} the soup.",
+  "he": "בבקשה טעם את המרק."
+ },
+ "sweet": {
+  "s": "The cake is very {sweet}.",
+  "he": "העוגה מתוקה מאוד."
+ },
+ "sour": {
+  "s": "This lemon is very {sour}.",
+  "he": "הלימון הזה חמוץ מאוד."
+ },
+ "bitter": {
+  "s": "The coffee is too {bitter}.",
+  "he": "הקפה מר מדי."
+ },
+ "spicy": {
+  "s": "I do not like {spicy} food.",
+  "he": "אני לא אוהב אוכל חריף."
+ },
+ "delicious": {
+  "s": "The soup is {delicious}.",
+  "he": "המרק טעים."
+ },
+ "raw": {
+  "s": "Do not eat {raw} potatoes.",
+  "he": "אל תאכל תפוחי אדמה חיים."
+ },
+ "ripe": {
+  "s": "The apple is {ripe} now.",
+  "he": "התפוח בשל עכשיו."
+ },
+ "bowl": {
+  "s": "Put the fruit in a {bowl}.",
+  "he": "שים את הפירות בקערה."
+ },
+ "cup": {
+  "s": "I want a {cup} of tea.",
+  "he": "אני רוצה כוס תה."
+ },
+ "glass": {
+  "s": "The window is made of {glass}.",
+  "he": "החלון עשוי זכוכית."
+ },
+ "spoon": {
+  "s": "Use a {spoon} to eat the soup.",
+  "he": "השתמש בכף כדי לאכול את המרק."
+ },
+ "pot": {
+  "s": "The soup is cooking in a {pot}.",
+  "he": "המרק מתבשל בסיר."
+ },
+ "pan": {
+  "s": "Heat the {pan} first.",
+  "he": "חמם קודם את המחבת."
+ },
+ "fridge": {
+  "s": "Put the milk in the {fridge}.",
+  "he": "שים את החלב במקרר."
+ },
+ "stove": {
+  "s": "Do not touch the hot {stove}.",
+  "he": "אל תיגע בכיריים החמות."
+ },
+ "napkin": {
+  "s": "Please give me a {napkin}.",
+  "he": "בבקשה תן לי מפית."
+ },
+ "bottle": {
+  "s": "He drank a {bottle} of water.",
+  "he": "הוא שתה בקבוק מים."
+ },
+ "tray": {
+  "s": "She carried a {tray} of cups.",
+  "he": "היא נשאה מגש כוסות."
+ },
+ "menu": {
+  "s": "May I see the {menu}, please?",
+  "he": "אפשר לראות את התפריט, בבקשה?"
+ },
+ "recipe": {
+  "s": "My mother gave me the {recipe}.",
+  "he": "אמא שלי נתנה לי את המתכון."
+ },
+ "ingredient": {
+  "s": "Flour is the main {ingredient}.",
+  "he": "קמח הוא המרכיב העיקרי."
+ },
+ "dough": {
+  "s": "Let the {dough} rest for an hour.",
+  "he": "תן לבצק לנוח שעה."
+ },
+ "grapefruit": {
+  "s": "I eat a {grapefruit} in the morning.",
+  "he": "אני אוכל אשכולית בבוקר."
+ },
+ "pumpkin": {
+  "s": "We made soup from a {pumpkin}.",
+  "he": "הכנו מרק מדלעת."
+ },
+ "eggplant": {
+  "s": "She fried an {eggplant} for lunch.",
+  "he": "היא טיגנה חציל לארוחת צהריים."
+ },
+ "zucchini": {
+  "s": "Cut the {zucchini} into slices.",
+  "he": "חתוך את הקישוא לפרוסות."
+ },
+ "radish": {
+  "s": "A {radish} is good in salad.",
+  "he": "צנון טוב בסלט."
+ },
+ "celery": {
+  "s": "Add {celery} to the soup.",
+  "he": "הוסף סלרי למרק."
+ },
+ "parsley": {
+  "s": "Put fresh {parsley} on the fish.",
+  "he": "שים פטרוזיליה טרייה על הדג."
+ },
+ "herb": {
+  "s": "Every {herb} in the garden smells nice.",
+  "he": "כל עשב תיבול בגינה מריח נעים."
+ },
+ "cinnamon": {
+  "s": "I like {cinnamon} in my tea.",
+  "he": "אני אוהב קינמון בתה שלי."
+ },
+ "lentil": {
+  "s": "Mom cooked a {lentil} soup.",
+  "he": "אמא בישלה מרק עדשים."
+ },
+ "oats": {
+  "s": "He eats {oats} for breakfast.",
+  "he": "הוא אוכל שיבולת שועל לארוחת בוקר."
+ },
+ "cereal": {
+  "s": "The kids eat {cereal} every morning.",
+  "he": "הילדים אוכלים דגנים כל בוקר."
+ },
+ "crumb": {
+  "s": "There is a {crumb} on the table.",
+  "he": "יש פירור על השולחן."
+ },
+ "portion": {
+  "s": "This {portion} is too big for me.",
+  "he": "המנה הזאת גדולה לי מדי."
+ },
+ "kettle": {
+  "s": "Fill the {kettle} with water.",
+  "he": "מלא את הקומקום במים."
+ },
+ "blender": {
+  "s": "Use the {blender} to make juice.",
+  "he": "השתמש בבלנדר כדי להכין מיץ."
+ },
+ "peel": {
+  "s": "Please {peel} the potatoes.",
+  "he": "בבקשה קלף את תפוחי האדמה."
+ },
+ "chop": {
+  "s": "Please {chop} the onions.",
+  "he": "בבקשה קצץ את הבצלים."
+ },
+ "stir": {
+  "s": "{Stir} the soup slowly.",
+  "he": "ערבב את המרק לאט."
+ },
+ "roast": {
+  "s": "We will {roast} the chicken tonight.",
+  "he": "נצלה את העוף הלילה."
+ },
+ "squeeze": {
+  "s": "{Squeeze} a lemon into the tea.",
+  "he": "סחט לימון לתוך התה."
+ },
+ "simmer": {
+  "s": "Let the sauce {simmer} for ten minutes.",
+  "he": "תן לרוטב להתבשל על אש קטנה עשר דקות."
+ },
+ "freezer": {
+  "s": "Put the ice in the {freezer}.",
+  "he": "שים את הקרח במקפיא."
+ },
+ "leftovers": {
+  "s": "We ate the {leftovers} for lunch.",
+  "he": "אכלנו את השאריות לארוחת צהריים."
+ },
+ "appetite": {
+  "s": "I have a good {appetite} today.",
+  "he": "יש לי תיאבון טוב היום."
+ },
+ "apricot": {
+  "s": "This {apricot} is sweet and soft.",
+  "he": "המשמש הזה מתוק ורך."
+ },
+ "raspberry": {
+  "s": "She picked a {raspberry} from the bush.",
+  "he": "היא קטפה פטל מהשיח."
+ },
+ "coconut": {
+  "s": "We drank water from a {coconut}.",
+  "he": "שתינו מים מקוקוס."
+ },
+ "lime": {
+  "s": "Add a slice of {lime} to the water.",
+  "he": "הוסף פרוסת ליים למים."
+ },
+ "mango": {
+  "s": "A ripe {mango} is very sweet.",
+  "he": "מנגו בשל מתוק מאוד."
+ },
+ "melon": {
+  "s": "We ate {melon} after dinner.",
+  "he": "אכלנו מלון אחרי ארוחת הערב."
+ },
+ "pineapple": {
+  "s": "I like {pineapple} juice.",
+  "he": "אני אוהב מיץ אננס."
+ },
+ "persimmon": {
+  "s": "A {persimmon} is orange and sweet.",
+  "he": "אפרסמון הוא כתום ומתוק."
+ },
+ "raisin": {
+  "s": "She put a {raisin} on each cookie.",
+  "he": "היא שמה צימוק על כל עוגייה."
+ },
+ "tangerine": {
+  "s": "I peeled a {tangerine}.",
+  "he": "קילפתי קלמנטינה."
+ },
+ "mandarin": {
+  "s": "A {mandarin} is easy to peel.",
+  "he": "מנדרינה קלה לקילוף."
+ },
+ "berry": {
+  "s": "Each {berry} is small and sweet.",
+  "he": "כל גרגיר יער קטן ומתוק."
+ },
+ "broccoli": {
+  "s": "The children do not like {broccoli}.",
+  "he": "הילדים לא אוהבים ברוקולי."
+ },
+ "spinach": {
+  "s": "Add {spinach} to the omelet.",
+  "he": "הוסף תרד לחביתה."
+ },
+ "turnip": {
+  "s": "My grandmother cooked a {turnip}.",
+  "he": "סבתא שלי בישלה לפת."
+ },
+ "sweet potato": {
+  "s": "We baked a {sweet potato}.",
+  "he": "אפינו בטטה."
+ },
+ "artichoke": {
+  "s": "An {artichoke} takes time to cook.",
+  "he": "ארטישוק לוקח זמן לבישול."
+ },
+ "okra": {
+  "s": "{Okra} is common in this dish.",
+  "he": "במיה נפוצה במנה הזאת."
+ },
+ "chili": {
+  "s": "Add a little {chili} to the dish.",
+  "he": "הוסף מעט צ'ילי למנה."
+ },
+ "mint": {
+  "s": "I put {mint} in my tea.",
+  "he": "אני שם נענע בתה שלי."
+ },
+ "basil": {
+  "s": "Fresh {basil} smells great.",
+  "he": "בזיליקום טרי מריח נהדר."
+ },
+ "oregano": {
+  "s": "Add {oregano} to the sauce.",
+  "he": "הוסף אורגנו לרוטב."
+ },
+ "turmeric": {
+  "s": "{Turmeric} makes the rice yellow.",
+  "he": "כורכום הופך את האורז לצהוב."
+ },
+ "paprika": {
+  "s": "Sprinkle {paprika} on the eggs.",
+  "he": "פזר פפריקה על הביצים."
+ },
+ "walnut": {
+  "s": "He cracked a {walnut}.",
+  "he": "הוא פיצח אגוז מלך."
+ },
+ "pistachio": {
+  "s": "A {pistachio} is green inside.",
+  "he": "פיסטוק ירוק מבפנים."
+ },
+ "hazelnut": {
+  "s": "The cake has a {hazelnut} on top.",
+  "he": "על העוגה יש אגוז לוז."
+ },
+ "cashew": {
+  "s": "He bought a bag of {cashew} nuts.",
+  "he": "הוא קנה שקית אגוזי קשיו."
+ },
+ "tahini": {
+  "s": "We eat {tahini} with bread.",
+  "he": "אנחנו אוכלים טחינה עם לחם."
+ },
+ "falafel": {
+  "s": "I bought {falafel} in the market.",
+  "he": "קניתי פלאפל בשוק."
+ },
+ "pita": {
+  "s": "He filled the {pita} with salad.",
+  "he": "הוא מילא את הפיתה בסלט."
+ },
+ "toast": {
+  "s": "I eat {toast} for breakfast.",
+  "he": "אני אוכל טוסט לארוחת בוקר."
+ },
+ "croissant": {
+  "s": "She ate a {croissant} with coffee.",
+  "he": "היא אכלה קרואסון עם קפה."
+ },
+ "pastry": {
+  "s": "This {pastry} is fresh from the oven.",
+  "he": "המאפה הזה טרי מהתנור."
+ },
+ "muffin": {
+  "s": "The child wants a {muffin}.",
+  "he": "הילד רוצה מאפין."
+ },
+ "waffle": {
+  "s": "We had a {waffle} for dessert.",
+  "he": "אכלנו וופל לקינוח."
+ },
+ "biscuit": {
+  "s": "He dipped the {biscuit} in tea.",
+  "he": "הוא טבל את הביסקוויט בתה."
+ },
+ "pretzel": {
+  "s": "A {pretzel} is salty.",
+  "he": "בייגלה מלוח."
+ },
+ "popcorn": {
+  "s": "We ate {popcorn} at the movie.",
+  "he": "אכלנו פופקורן בסרט."
+ },
+ "chips": {
+  "s": "He ordered fish and {chips}.",
+  "he": "הוא הזמין דג וצ'יפס."
+ },
+ "fries": {
+  "s": "The children love {fries}.",
+  "he": "הילדים אוהבים צ'יפס."
+ },
+ "burger": {
+  "s": "He ate a {burger} for lunch.",
+  "he": "הוא אכל המבורגר לארוחת צהריים."
+ },
+ "steak": {
+  "s": "The {steak} was well cooked.",
+  "he": "הסטייק היה עשוי היטב."
+ },
+ "beef": {
+  "s": "We cooked {beef} soup.",
+  "he": "בישלנו מרק בקר."
+ },
+ "veal": {
+  "s": "The {veal} is soft.",
+  "he": "העגל רך."
+ },
+ "schnitzel": {
+  "s": "My son loves {schnitzel}.",
+  "he": "הבן שלי אוהב שניצל."
+ },
+ "casserole": {
+  "s": "She baked a vegetable {casserole}.",
+  "he": "היא אפתה פשטידת ירקות."
+ },
+ "omelet": {
+  "s": "He made an {omelet} for breakfast.",
+  "he": "הוא הכין חביתה לארוחת בוקר."
+ },
+ "scrambled eggs": {
+  "s": "I like {scrambled eggs} with bread.",
+  "he": "אני אוהב ביצים מקושקשות עם לחם."
+ },
+ "boiled egg": {
+  "s": "I ate a {boiled egg} for breakfast.",
+  "he": "אכלתי ביצה קשה לארוחת בוקר."
+ },
+ "fried egg": {
+  "s": "A {fried egg} is on the plate.",
+  "he": "ביצת עין בצלחת."
+ },
+ "salmon": {
+  "s": "We baked {salmon} for dinner.",
+  "he": "אפינו סלמון לארוחת ערב."
+ },
+ "tuna": {
+  "s": "She made a {tuna} sandwich.",
+  "he": "היא הכינה כריך טונה."
+ },
+ "herring": {
+  "s": "My grandfather loves {herring}.",
+  "he": "סבא שלי אוהב הרינג."
+ },
+ "soda": {
+  "s": "He drank a glass of {soda}.",
+  "he": "הוא שתה כוס משקה מוגז."
+ },
+ "sparkling water": {
+  "s": "I prefer {sparkling water}.",
+  "he": "אני מעדיף מים מוגזים."
+ },
+ "mineral water": {
+  "s": "Please bring {mineral water}.",
+  "he": "בבקשה הבא מים מינרליים."
+ },
+ "beverage": {
+  "s": "Which {beverage} would you like?",
+  "he": "איזה משקה תרצה?"
+ },
+ "milkshake": {
+  "s": "The child ordered a {milkshake}.",
+  "he": "הילד הזמין מילקשייק."
+ },
+ "syrup": {
+  "s": "Pour {syrup} on the pancakes.",
+  "he": "שפוך סירופ על הפנקייק."
+ },
+ "molasses": {
+  "s": "The cake has {molasses} in it.",
+  "he": "בעוגה יש מולסה."
+ },
+ "baking powder": {
+  "s": "Add {baking powder} to the flour.",
+  "he": "הוסף אבקת אפייה לקמח."
+ },
+ "cornstarch": {
+  "s": "Mix the {cornstarch} with water.",
+  "he": "ערבב את עמילן התירס עם מים."
+ },
+ "margarine": {
+  "s": "Spread {margarine} on the bread.",
+  "he": "מרח מרגרינה על הלחם."
+ },
+ "mayonnaise": {
+  "s": "He added {mayonnaise} to the salad.",
+  "he": "הוא הוסיף מיונז לסלט."
+ },
+ "mustard": {
+  "s": "I like {mustard} on my sandwich.",
+  "he": "אני אוהב חרדל על הכריך שלי."
+ },
+ "pickle": {
+  "s": "He ate a {pickle} with his meal.",
+  "he": "הוא אכל מלפפון חמוץ עם הארוחה."
+ },
+ "dressing": {
+  "s": "Pour the {dressing} on the salad.",
+  "he": "שפוך את רוטב הסלט על הסלט."
+ },
+ "gravy": {
+  "s": "She poured {gravy} on the meat.",
+  "he": "היא שפכה רוטב על הבשר."
+ },
+ "topping": {
+  "s": "Which {topping} do you want?",
+  "he": "איזו תוספת אתה רוצה?"
+ },
+ "side dish": {
+  "s": "Rice is a good {side dish}.",
+  "he": "אורז הוא תוספת טובה."
+ },
+ "main course": {
+  "s": "The {main course} is chicken.",
+  "he": "המנה העיקרית היא עוף."
+ },
+ "starter": {
+  "s": "The {starter} is a small salad.",
+  "he": "המנה הראשונה היא סלט קטן."
+ },
+ "appetizer": {
+  "s": "We ordered an {appetizer}.",
+  "he": "הזמנו פתיחה."
+ },
+ "buffet": {
+  "s": "The hotel has a big {buffet}.",
+  "he": "במלון יש בופה גדול."
+ },
+ "banquet": {
+  "s": "They held a {banquet} for the guests.",
+  "he": "הם ערכו משתה לאורחים."
+ },
+ "picnic": {
+  "s": "We had a {picnic} in the park.",
+  "he": "ערכנו פיקניק בפארק."
+ },
+ "take-away": {
+  "s": "We ordered {take-away} for dinner.",
+  "he": "הזמנו אוכל לקחת לארוחת ערב."
+ },
+ "chef": {
+  "s": "The {chef} cooks very well.",
+  "he": "השף מבשל מצוין."
+ },
+ "tip": {
+  "s": "We left a {tip} for the waiter.",
+  "he": "השארנו טיפ למלצר."
+ },
+ "tablecloth": {
+  "s": "She put a white {tablecloth} on the table.",
+  "he": "היא פרשה מפה לבנה על השולחן."
+ },
+ "chopsticks": {
+  "s": "He eats with {chopsticks}.",
+  "he": "הוא אוכל במקלות אכילה."
+ },
+ "tablespoon": {
+  "s": "Add one {tablespoon} of oil.",
+  "he": "הוסף כף גדולה אחת של שמן."
+ },
+ "ladle": {
+  "s": "Use the {ladle} to serve the soup.",
+  "he": "השתמש במצקת כדי להגיש את המרק."
+ },
+ "spatula": {
+  "s": "Turn the eggs with a {spatula}.",
+  "he": "הפוך את הביצים עם מרית."
+ },
+ "whisk": {
+  "s": "Use a {whisk} to mix the eggs.",
+  "he": "השתמש במקצף כדי לערבב את הביצים."
+ },
+ "colander": {
+  "s": "Drain the pasta in a {colander}.",
+  "he": "סנן את הפסטה במסננת."
+ },
+ "strainer": {
+  "s": "Pour the tea through a {strainer}.",
+  "he": "שפוך את התה דרך מסננת."
+ },
+ "rolling pin": {
+  "s": "She flattened the dough with a {rolling pin}.",
+  "he": "היא שטחה את הבצק במערוך."
+ },
+ "cutting board": {
+  "s": "Cut the bread on a {cutting board}.",
+  "he": "חתוך את הלחם על קרש חיתוך."
+ },
+ "frying pan": {
+  "s": "Heat the {frying pan} on the stove.",
+  "he": "חמם את המחבת על הכיריים."
+ },
+ "saucepan": {
+  "s": "Cook the rice in a {saucepan}.",
+  "he": "בשל את האורז בקדירה."
+ },
+ "baking tray": {
+  "s": "Put the cookies on the {baking tray}.",
+  "he": "שים את העוגיות על תבנית האפייה."
+ },
+ "teapot": {
+  "s": "She poured tea from the {teapot}.",
+  "he": "היא מזגה תה מקנקן התה."
+ },
+ "pitcher": {
+  "s": "Fill the {pitcher} with water.",
+  "he": "מלא את הקנקן במים."
+ },
+ "canned": {
+  "s": "We bought {canned} corn.",
+  "he": "קנינו תירס משומר."
+ },
+ "stale": {
+  "s": "This bread is {stale}.",
+  "he": "הלחם הזה לא טרי."
+ },
+ "rotten": {
+  "s": "Do not eat a {rotten} apple.",
+  "he": "אל תאכל תפוח רקוב."
+ },
+ "burnt": {
+  "s": "The toast is {burnt}.",
+  "he": "הטוסט שרוף."
+ },
+ "boiled": {
+  "s": "I like {boiled} potatoes.",
+  "he": "אני אוהב תפוחי אדמה מבושלים."
+ },
+ "grilled": {
+  "s": "We ate {grilled} chicken.",
+  "he": "אכלנו עוף צלוי על הגריל."
+ },
+ "baked": {
+  "s": "She served {baked} fish.",
+  "he": "היא הגישה דג אפוי."
+ },
+ "roasted": {
+  "s": "We ate {roasted} vegetables.",
+  "he": "אכלנו ירקות צלויים."
+ },
+ "steamed": {
+  "s": "He likes {steamed} rice.",
+  "he": "הוא אוהב אורז מאודה."
+ },
+ "pickled": {
+  "s": "She made {pickled} cucumbers.",
+  "he": "היא הכינה מלפפונים כבושים."
+ },
+ "juicy": {
+  "s": "The orange is very {juicy}.",
+  "he": "התפוז עסיסי מאוד."
+ },
+ "crispy": {
+  "s": "The bread is {crispy}.",
+  "he": "הלחם פריך."
+ },
+ "tender": {
+  "s": "The meat is soft and {tender}.",
+  "he": "הבשר רך ועדין."
+ },
+ "bland": {
+  "s": "The soup is {bland}.",
+  "he": "המרק תפל."
+ },
+ "tasty": {
+  "s": "The cake looks {tasty}.",
+  "he": "העוגה נראית טעימה."
+ },
+ "nutritious": {
+  "s": "Vegetables are {nutritious}.",
+  "he": "ירקות הם מזינים."
+ },
+ "vegetarian": {
+  "s": "My friend is {vegetarian}.",
+  "he": "החבר שלי צמחוני."
+ },
+ "vegan": {
+  "s": "This cake is {vegan}.",
+  "he": "העוגה הזאת טבעונית."
+ },
+ "organic": {
+  "s": "We buy {organic} vegetables.",
+  "he": "אנחנו קונים ירקות אורגניים."
+ },
+ "starving": {
+  "s": "I am {starving} after the long walk.",
+  "he": "אני גווע ברעב אחרי ההליכה הארוכה."
+ },
+ "munch": {
+  "s": "The horse likes to {munch} on hay.",
+  "he": "הסוס אוהב ללעוס חציר בקול."
+ },
+ "nibble": {
+  "s": "The mouse will {nibble} the cheese.",
+  "he": "העכבר ינשנש את הגבינה."
+ },
+ "gulp": {
+  "s": "He will {gulp} the water.",
+  "he": "הוא יבלע את המים בלגימה."
+ },
+ "set the table": {
+  "s": "Please {set the table} for dinner.",
+  "he": "בבקשה ערוך את השולחן לארוחת ערב."
+ },
+ "clear the table": {
+  "s": "Please {clear the table} after the meal.",
+  "he": "בבקשה פנה את השולחן אחרי הארוחה."
+ },
+ "attic": {
+  "s": "The old boxes are in the {attic}.",
+  "he": "הקופסאות הישנות בעליית הגג."
+ },
+ "balcony": {
+  "s": "We drink tea on the {balcony}.",
+  "he": "אנחנו שותים תה במרפסת."
+ },
+ "bedroom": {
+  "s": "The {bedroom} is quiet.",
+  "he": "חדר השינה שקט."
+ },
+ "living room": {
+  "s": "The guests sit in the {living room}.",
+  "he": "האורחים יושבים בסלון."
+ },
+ "hallway": {
+  "s": "The coats are in the {hallway}.",
+  "he": "המעילים במסדרון."
+ },
+ "yard": {
+  "s": "The children play in the {yard}.",
+  "he": "הילדים משחקים בחצר."
+ },
+ "gate": {
+  "s": "Please close the {gate}.",
+  "he": "בבקשה סגור את השער."
+ },
+ "key": {
+  "s": "I lost my {key}.",
+  "he": "איבדתי את המפתח שלי."
+ },
+ "lock": {
+  "s": "Please {lock} the door.",
+  "he": "בבקשה נעל את הדלת."
+ },
+ "carpet": {
+  "s": "The {carpet} is soft.",
+  "he": "השטיח רך."
+ },
+ "blanket": {
+  "s": "Take a {blanket} when it is cold.",
+  "he": "קח שמיכה כשקר."
+ },
+ "sheet": {
+  "s": "Change the {sheet} on the bed.",
+  "he": "החלף את הסדין על המיטה."
+ },
+ "cabinet": {
+  "s": "The cups are in the {cabinet}.",
+  "he": "הכוסות בארון."
+ },
+ "heater": {
+  "s": "Turn on the {heater}, it is cold.",
+  "he": "הדלק את תנור החימום, קר."
+ },
+ "air conditioner": {
+  "s": "Turn on the {air conditioner}.",
+  "he": "הדלק את המזגן."
+ },
+ "light bulb": {
+  "s": "We need a new {light bulb}.",
+  "he": "אנחנו צריכים נורה חדשה."
+ },
+ "socket": {
+  "s": "Plug it into the {socket}.",
+  "he": "חבר את זה לשקע."
+ },
+ "cable": {
+  "s": "The {cable} is too short.",
+  "he": "הכבל קצר מדי."
+ },
+ "broom": {
+  "s": "Use the {broom} to sweep the floor.",
+  "he": "השתמש במטאטא כדי לטאטא את הרצפה."
+ },
+ "bucket": {
+  "s": "Fill the {bucket} with water.",
+  "he": "מלא את הדלי במים."
+ },
+ "soap": {
+  "s": "Wash your hands with {soap}.",
+  "he": "רחץ את הידיים בסבון."
+ },
+ "comb": {
+  "s": "He has a small {comb}.",
+  "he": "יש לו מסרק קטן."
+ },
+ "brush": {
+  "s": "She cleaned it with a {brush}.",
+  "he": "היא ניקתה את זה במברשת."
+ },
+ "trash": {
+  "s": "Take out the {trash}.",
+  "he": "הוצא את האשפה."
+ },
+ "pipe": {
+  "s": "The {pipe} is leaking.",
+  "he": "הצינור דולף."
+ },
+ "paint": {
+  "s": "We will {paint} the wall.",
+  "he": "נצבע את הקיר."
+ },
+ "wood": {
+  "s": "The table is made of {wood}.",
+  "he": "השולחן עשוי עץ."
+ },
+ "metal": {
+  "s": "The door is made of {metal}.",
+  "he": "הדלת עשויה מתכת."
+ },
+ "plastic": {
+  "s": "This cup is made of {plastic}.",
+  "he": "הכוס הזאת עשויה פלסטיק."
+ },
+ "ladder": {
+  "s": "He climbed the {ladder}.",
+  "he": "הוא טיפס על הסולם."
+ },
+ "hammer": {
+  "s": "Use a {hammer} to knock in the nail.",
+  "he": "השתמש בפטיש כדי לדפוק את המסמר."
+ },
+ "nail": {
+  "s": "He hit the {nail} with a hammer.",
+  "he": "הוא היכה במסמר בפטיש."
+ },
+ "screwdriver": {
+  "s": "I need a {screwdriver}.",
+  "he": "אני צריך מברג."
+ },
+ "saw": {
+  "s": "Use a {saw} to cut the wood.",
+  "he": "השתמש במסור כדי לחתוך את העץ."
+ },
+ "drill": {
+  "s": "He used a {drill} to make a hole.",
+  "he": "הוא השתמש במקדחה כדי לעשות חור."
+ },
+ "toolbox": {
+  "s": "The hammer is in the {toolbox}.",
+  "he": "הפטיש בארגז הכלים."
+ },
+ "furniture": {
+  "s": "We bought new {furniture}.",
+  "he": "קנינו ריהוט חדש."
+ },
+ "ceiling": {
+  "s": "There is a lamp on the {ceiling}.",
+  "he": "יש מנורה על התקרה."
+ },
+ "repair": {
+  "s": "The {repair} will take two days.",
+  "he": "התיקון ייקח יומיים."
+ },
+ "ironing board": {
+  "s": "The iron is on the {ironing board}.",
+  "he": "המגהץ על קרש הגיהוץ."
+ },
+ "washing machine": {
+  "s": "The {washing machine} is broken.",
+  "he": "מכונת הכביסה מקולקלת."
+ },
+ "dishwasher": {
+  "s": "Put the cups in the {dishwasher}.",
+  "he": "שים את הכוסות במדיח הכלים."
+ },
+ "vacuum cleaner": {
+  "s": "Use the {vacuum cleaner} on the carpet.",
+  "he": "השתמש בשואב האבק על השטיח."
+ },
+ "doorbell": {
+  "s": "The {doorbell} rang.",
+  "he": "פעמון הדלת צלצל."
+ },
+ "mattress": {
+  "s": "The {mattress} is very soft.",
+  "he": "המזרן רך מאוד."
+ },
+ "bookshelf": {
+  "s": "The books are on the {bookshelf}.",
+  "he": "הספרים על מדף הספרים."
+ },
+ "coffee table": {
+  "s": "The cups are on the {coffee table}.",
+  "he": "הכוסות על שולחן הסלון."
+ },
+ "frame": {
+  "s": "The picture has a gold {frame}.",
+  "he": "לתמונה יש מסגרת זהב."
+ },
+ "candle": {
+  "s": "We lit a {candle}.",
+  "he": "הדלקנו נר."
+ },
+ "matches": {
+  "s": "Where are the {matches}?",
+  "he": "איפה הגפרורים?"
+ },
+ "flashlight": {
+  "s": "Take a {flashlight} with you.",
+  "he": "קח איתך פנס."
+ },
+ "garbage can": {
+  "s": "Put it in the {garbage can}.",
+  "he": "שים את זה בפח האשפה."
+ },
+ "detergent": {
+  "s": "Add {detergent} to the machine.",
+  "he": "הוסף חומר ניקוי למכונה."
+ },
+ "dust": {
+  "s": "There is a lot of {dust} on the shelf.",
+  "he": "יש הרבה אבק על המדף."
+ },
+ "stain": {
+  "s": "There is a {stain} on the shirt.",
+  "he": "יש כתם על החולצה."
+ },
+ "rust": {
+  "s": "The old gate has {rust}.",
+  "he": "על השער הישן יש חלודה."
+ },
+ "shutters": {
+  "s": "Close the {shutters}, the sun is strong.",
+  "he": "סגור את התריסים, השמש חזקה."
+ },
+ "roof tile": {
+  "s": "A {roof tile} fell down.",
+  "he": "רעף נפל."
+ },
+ "foundation": {
+  "s": "The house has a strong {foundation}.",
+  "he": "לבית יש יסוד חזק."
+ },
+ "kitchen sink": {
+  "s": "The dishes are in the {kitchen sink}.",
+  "he": "הכלים בכיור המטבח."
+ },
+ "faucet": {
+  "s": "Turn off the {faucet}.",
+  "he": "סגור את הברז."
+ },
+ "bathtub": {
+  "s": "The children sit in the {bathtub}.",
+  "he": "הילדים יושבים באמבטיה."
+ },
+ "toilet paper": {
+  "s": "We need more {toilet paper}.",
+  "he": "אנחנו צריכים עוד נייר טואלט."
+ },
+ "extension cord": {
+  "s": "I need an {extension cord}.",
+  "he": "אני צריך כבל מאריך."
+ },
+ "meter": {
+  "s": "The electric {meter} is outside.",
+  "he": "מונה החשמל בחוץ."
+ },
+ "hall": {
+  "s": "The meeting is in the big {hall}.",
+  "he": "הפגישה באולם הגדול."
+ },
+ "entrance hall": {
+  "s": "The coats are in the {entrance hall}.",
+  "he": "המעילים בלובי."
+ },
+ "terrace": {
+  "s": "We eat dinner on the {terrace}.",
+  "he": "אנחנו אוכלים ארוחת ערב בטרסה."
+ },
+ "patio": {
+  "s": "We sit on the {patio}.",
+  "he": "אנחנו יושבים בפטיו."
+ },
+ "shed": {
+  "s": "The tools are in the {shed}.",
+  "he": "הכלים במחסן הגינה."
+ },
+ "guest room": {
+  "s": "The {guest room} is ready.",
+  "he": "חדר האורחים מוכן."
+ },
+ "dining room": {
+  "s": "We eat in the {dining room}.",
+  "he": "אנחנו אוכלים בפינת האוכל."
+ },
+ "laundry room": {
+  "s": "The machine is in the {laundry room}.",
+  "he": "המכונה בחדר הכביסה."
+ },
+ "storage room": {
+  "s": "Put the boxes in the {storage room}.",
+  "he": "שים את הקופסאות בחדר האחסון."
+ },
+ "first floor": {
+  "s": "We live on the {first floor}.",
+  "he": "אנחנו גרים בקומה הראשונה."
+ },
+ "ground floor": {
+  "s": "The shop is on the {ground floor}.",
+  "he": "החנות בקומת הקרקע."
+ },
+ "top floor": {
+  "s": "Their apartment is on the {top floor}.",
+  "he": "הדירה שלהם בקומה העליונה."
+ },
+ "stairway": {
+  "s": "The {stairway} is dark.",
+  "he": "חדר המדרגות חשוך."
+ },
+ "staircase": {
+  "s": "The {staircase} is very long.",
+  "he": "גרם המדרגות ארוך מאוד."
+ },
+ "handrail": {
+  "s": "Hold the {handrail}.",
+  "he": "החזק במעקה."
+ },
+ "doorknob": {
+  "s": "The {doorknob} is broken.",
+  "he": "ידית הדלת שבורה."
+ },
+ "doorframe": {
+  "s": "He leaned on the {doorframe}.",
+  "he": "הוא נשען על המשקוף."
+ },
+ "door lock": {
+  "s": "The {door lock} is new.",
+  "he": "מנעול הדלת חדש."
+ },
+ "window sill": {
+  "s": "The cat sits on the {window sill}.",
+  "he": "החתול יושב על אדן החלון."
+ },
+ "windowpane": {
+  "s": "The {windowpane} is dirty.",
+  "he": "שמשת החלון מלוכלכת."
+ },
+ "rug": {
+  "s": "There is a small {rug} by the bed.",
+  "he": "יש שטיח קטן ליד המיטה."
+ },
+ "cushion": {
+  "s": "Put a {cushion} on the chair.",
+  "he": "שים כרית נוי על הכיסא."
+ },
+ "bedsheet": {
+  "s": "Change the {bedsheet} every week.",
+  "he": "החלף את הסדין כל שבוע."
+ },
+ "bunk bed": {
+  "s": "The boys sleep in a {bunk bed}.",
+  "he": "הבנים ישנים במיטת קומתיים."
+ },
+ "crib": {
+  "s": "The baby sleeps in a {crib}.",
+  "he": "התינוק ישן בעריסה."
+ },
+ "dresser": {
+  "s": "The clothes are in the {dresser}.",
+  "he": "הבגדים בשידה."
+ },
+ "stool": {
+  "s": "Sit on the {stool}.",
+  "he": "שב על השרפרף."
+ },
+ "bench": {
+  "s": "We sat on a {bench} in the park.",
+  "he": "ישבנו על ספסל בפארק."
+ },
+ "armchair": {
+  "s": "Grandfather sits in the {armchair}.",
+  "he": "סבא יושב בכורסה."
+ },
+ "rocking chair": {
+  "s": "The old man sits in the {rocking chair}.",
+  "he": "הזקן יושב בכיסא הנדנדה."
+ },
+ "desk lamp": {
+  "s": "Turn on the {desk lamp}.",
+  "he": "הדלק את מנורת השולחן."
+ },
+ "candlestick": {
+  "s": "There is a silver {candlestick} on the table.",
+  "he": "יש פמוט כסף על השולחן."
+ },
+ "wall clock": {
+  "s": "The {wall clock} is slow.",
+  "he": "שעון הקיר מאחר."
+ },
+ "picture": {
+  "s": "There is a {picture} on the wall.",
+  "he": "יש תמונה על הקיר."
+ },
+ "painting": {
+  "s": "The {painting} is beautiful.",
+  "he": "הציור יפה."
+ },
+ "hook": {
+  "s": "Hang your coat on the {hook}.",
+  "he": "תלה את המעיל על הוו."
+ },
+ "hanger": {
+  "s": "Put the shirt on a {hanger}.",
+  "he": "שים את החולצה על קולב."
+ },
+ "coat rack": {
+  "s": "The coats are on the {coat rack}.",
+  "he": "המעילים על מתלה המעילים."
+ },
+ "laundry basket": {
+  "s": "Put the shirts in the {laundry basket}.",
+  "he": "שים את החולצות בסל הכביסה."
+ },
+ "clothesline": {
+  "s": "The clothes are on the {clothesline}.",
+  "he": "הבגדים על חבל הכביסה."
+ },
+ "clothespin": {
+  "s": "Use a {clothespin} to hang the sock.",
+  "he": "השתמש בקטפרס כדי לתלות את הגרב."
+ },
+ "coffee maker": {
+  "s": "The {coffee maker} is new.",
+  "he": "מכונת הקפה חדשה."
+ },
+ "rice cooker": {
+  "s": "I cook rice in the {rice cooker}.",
+  "he": "אני מבשל אורז בסיר האורז."
+ },
+ "cooker hood": {
+  "s": "Turn on the {cooker hood}.",
+  "he": "הפעל את קולט האדים."
+ },
+ "countertop": {
+  "s": "Wipe the {countertop}.",
+  "he": "נגב את משטח העבודה."
+ },
+ "drain": {
+  "s": "The {drain} is blocked.",
+  "he": "הניקוז סתום."
+ },
+ "shower curtain": {
+  "s": "Close the {shower curtain}.",
+  "he": "סגור את וילון המקלחת."
+ },
+ "bath mat": {
+  "s": "Put the {bath mat} on the floor.",
+  "he": "שים את שטיחון האמבטיה על הרצפה."
+ },
+ "hair dryer": {
+  "s": "The {hair dryer} is loud.",
+  "he": "מייבש השיער רועש."
+ },
+ "razor": {
+  "s": "He bought a new {razor}.",
+  "he": "הוא קנה סכין גילוח חדשה."
+ },
+ "trash bag": {
+  "s": "Put it in a {trash bag}.",
+  "he": "שים את זה בשקית אשפה."
+ },
+ "recycling bin": {
+  "s": "Put the paper in the {recycling bin}.",
+  "he": "שים את הנייר בפח המיחזור."
+ },
+ "dustpan": {
+  "s": "Use the {dustpan} to pick up the dirt.",
+  "he": "השתמש ביעה כדי לאסוף את הלכלוך."
+ },
+ "feather duster": {
+  "s": "Use a {feather duster} on the books.",
+  "he": "השתמש במנופה אבק על הספרים."
+ },
+ "scrubbing brush": {
+  "s": "Clean the floor with a {scrubbing brush}.",
+  "he": "נקה את הרצפה במברשת קרצוף."
+ },
+ "rubber gloves": {
+  "s": "Wear {rubber gloves} to wash the dishes.",
+  "he": "לבש כפפות גומי כדי לשטוף כלים."
+ },
+ "bleach": {
+  "s": "Do not mix {bleach} with soap.",
+  "he": "אל תערבב אקונומיקה עם סבון."
+ },
+ "air freshener": {
+  "s": "She bought an {air freshener}.",
+  "he": "היא קנתה מטהר אוויר."
+ },
+ "light switch": {
+  "s": "Press the {light switch}.",
+  "he": "לחץ על מפסק האור."
+ },
+ "power outlet": {
+  "s": "Where is the {power outlet}?",
+  "he": "איפה שקע החשמל?"
+ },
+ "power strip": {
+  "s": "Plug it into the {power strip}.",
+  "he": "חבר את זה למפצל החשמל."
+ },
+ "circuit breaker": {
+  "s": "The {circuit breaker} is in the hall.",
+  "he": "מפסק הזרם בפרוזדור."
+ },
+ "bulb": {
+  "s": "The {bulb} is broken.",
+  "he": "הנורה שבורה."
+ },
+ "ceiling fan": {
+  "s": "Turn on the {ceiling fan}.",
+  "he": "הדלק את מאוורר התקרה."
+ },
+ "radiator": {
+  "s": "The {radiator} is warm.",
+  "he": "הרדיאטור חם."
+ },
+ "thermostat": {
+  "s": "Set the {thermostat} to twenty degrees.",
+  "he": "כוון את התרמוסטט לעשרים מעלות."
+ },
+ "smoke detector": {
+  "s": "The {smoke detector} is loud.",
+  "he": "גלאי העשן רועש."
+ },
+ "fire extinguisher": {
+  "s": "The {fire extinguisher} is in the kitchen.",
+  "he": "מטף הכיבוי במטבח."
+ },
+ "alarm system": {
+  "s": "They have an {alarm system}.",
+  "he": "יש להם מערכת אזעקה."
+ },
+ "mailbox": {
+  "s": "There is a letter in the {mailbox}.",
+  "he": "יש מכתב בתיבת הדואר."
+ },
+ "letterbox": {
+  "s": "Put the letter in the {letterbox}.",
+  "he": "שים את המכתב בתיבת המכתבים."
+ },
+ "doorstep": {
+  "s": "The package is on the {doorstep}.",
+  "he": "החבילה על המפתן."
+ },
+ "front door": {
+  "s": "Please lock the {front door}.",
+  "he": "בבקשה נעל את דלת הכניסה."
+ },
+ "back door": {
+  "s": "The {back door} is open.",
+  "he": "הדלת האחורית פתוחה."
+ },
+ "garden hose": {
+  "s": "Use the {garden hose} to water the flowers.",
+  "he": "השתמש בצינור הגינה כדי להשקות את הפרחים."
+ },
+ "watering can": {
+  "s": "Fill the {watering can}.",
+  "he": "מלא את המשפך."
+ },
+ "lawn mower": {
+  "s": "He pushes the {lawn mower}.",
+  "he": "הוא דוחף את מכסחת הדשא."
+ },
+ "flower bed": {
+  "s": "There are roses in the {flower bed}.",
+  "he": "יש ורדים בערוגה."
+ },
+ "rake": {
+  "s": "Use a {rake} to collect the leaves.",
+  "he": "השתמש במגרפה כדי לאסוף את העלים."
+ },
+ "spade": {
+  "s": "He dug a hole with a {spade}.",
+  "he": "הוא חפר בור באת."
+ },
+ "plant pot": {
+  "s": "Put the flower in a {plant pot}.",
+  "he": "שים את הפרח בעציץ."
+ },
+ "greenhouse": {
+  "s": "Tomatoes grow in the {greenhouse}.",
+  "he": "עגבניות גדלות בחממה."
+ },
+ "swimming pool": {
+  "s": "The hotel has a {swimming pool}.",
+  "he": "במלון יש בריכת שחייה."
+ },
+ "neighbourhood": {
+  "s": "We live in a quiet {neighbourhood}.",
+  "he": "אנחנו גרים בשכונה שקטה."
+ },
+ "housing": {
+  "s": "{Housing} is expensive in the city.",
+  "he": "דיור יקר בעיר."
+ },
+ "lease": {
+  "s": "We signed a {lease} for one year.",
+  "he": "חתמנו על חוזה שכירות לשנה."
+ },
+ "furnished": {
+  "s": "We rented a {furnished} apartment.",
+  "he": "שכרנו דירה מרוהטת."
+ },
+ "unfurnished": {
+  "s": "The apartment is {unfurnished}.",
+  "he": "הדירה לא מרוהטת."
+ },
+ "damp": {
+  "s": "The wall is {damp}.",
+  "he": "הקיר לח."
+ },
+ "moldy": {
+  "s": "The bread is {moldy}.",
+  "he": "הלחם מעופש."
+ },
+ "leaky": {
+  "s": "The roof is {leaky}.",
+  "he": "הגג דולף."
+ },
+ "broken": {
+  "s": "The window is {broken}.",
+  "he": "החלון שבור."
+ },
+ "renovate": {
+  "s": "We want to {renovate} the kitchen.",
+  "he": "אנחנו רוצים לשפץ את המטבח."
+ },
+ "plaster": {
+  "s": "The workers put {plaster} on the wall.",
+  "he": "הפועלים שמו טיח על הקיר."
+ },
+ "tile": {
+  "s": "There is one {tile} missing.",
+  "he": "חסר אריח אחד."
+ },
+ "tiles": {
+  "s": "The {tiles} on the floor are clean.",
+  "he": "האריחים על הרצפה נקיים."
+ },
+ "cement": {
+  "s": "They mix {cement} with water.",
+  "he": "הם מערבבים מלט עם מים."
+ },
+ "glue": {
+  "s": "Use {glue} to fix the chair.",
+  "he": "השתמש בדבק כדי לתקן את הכיסא."
+ },
+ "tape": {
+  "s": "Close the box with {tape}.",
+  "he": "סגור את הקופסה בסרט הדבקה."
+ },
+ "spanner": {
+  "s": "He used a {spanner} to fix the pipe.",
+  "he": "הוא השתמש במפתח ברגים כדי לתקן את הצינור."
+ },
+ "wrench": {
+  "s": "Hand me the {wrench}.",
+  "he": "תן לי את המפתח השוודי."
+ },
+ "pliers": {
+  "s": "He held the nail with {pliers}.",
+  "he": "הוא החזיק את המסמר בפלייר."
+ },
+ "scissors": {
+  "s": "Use {scissors} to cut the paper.",
+  "he": "השתמש במספריים כדי לחתוך את הנייר."
+ },
+ "sandpaper": {
+  "s": "Use {sandpaper} on the wood.",
+  "he": "השתמש בנייר זכוכית על העץ."
+ },
+ "paintbrush": {
+  "s": "He cleaned the {paintbrush}.",
+  "he": "הוא ניקה את מברשת הצבע."
+ },
+ "roller": {
+  "s": "Use a {roller} to paint the wall.",
+  "he": "השתמש ברולר כדי לצבוע את הקיר."
+ },
+ "measuring tape": {
+  "s": "Use a {measuring tape} to measure the wall.",
+  "he": "השתמש במטר מדידה כדי למדוד את הקיר."
  }
 }
